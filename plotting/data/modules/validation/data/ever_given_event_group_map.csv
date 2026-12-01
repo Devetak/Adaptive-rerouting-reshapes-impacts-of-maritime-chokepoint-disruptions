@@ -1,0 +1,1654 @@
+portwatch_id,port_id,portwatch_name,longitude,latitude,red_sea_protocol_member,full_mediterranean_protocol_member,event_group
+0,36187,Abbot Point,148.0776204,-19.89375525,False,False,Other
+1,36992,Aabenraa,9.428136552,55.04254248,False,False,Other
+2,36469,Aberdeen,-123.8477525,46.96598223,False,False,Other
+3,36365,Aberdeen,-2.076616768,57.13992912,False,False,Other
+4,36122,Abidjan,-4.010908317,5.283956223,False,False,Other
+5,36134,Abu Dhabi,54.563683,24.61243288,False,False,Other
+6,36176,Acajutla,-89.82967226,13.57544007,False,False,Other
+7,36179,Acapulco,-99.8724081,16.84281811,False,False,Other
+9,36267,Aden,44.95494325,12.78186553,False,False,Other
+10,36273,Agadir,-9.649161718,30.43857835,False,False,Other
+11,36304,Ahus,14.31794342,55.92880026,False,False,Other
+12,36558,Aiyion,21.84996534,38.33552308,False,True,Mediterranean
+13,36136,Ajman,55.45367849,25.41978684,False,False,Other
+14,36529,Akita,140.0561992,39.75669293,False,False,Other
+15,36530,Ako,134.3616138,34.74741074,False,False,Other
+16,36130,Aktau Port,51.22857007,43.60236745,False,False,Other
+17,36135,Akureyri,-18.09587949,65.69501582,False,False,Other
+18,36269,Hudaydah (Hodeidah),42.94343741,14.8331155,True,False,Red Sea
+19,36143,Aqaba,34.95864074,29.45171189,True,False,Red Sea
+20,36159,Al Basrah,47.79778641,30.55796288,False,False,Other
+21,36163,Ras Lanuf (Al Burayqah),19.59836261,30.40706634,False,True,Mediterranean
+22,36138,Al Hamriyah LPG Terminal,55.49501172,25.46752849,False,False,Other
+23,36096,Alexandria,29.83759053,31.15536502,False,True,Mediterranean
+24,36544,Jubail,49.6603903,27.05573014,False,False,Other
+25,36939,Shuwaikh,47.92389677,29.35210588,False,False,Other
+26,36165,Latakia,35.77044914,35.52359965,False,True,Mediterranean
+27,36271,Mukalla,49.15123019,14.52061091,False,False,Other
+28,36546,Albany,117.8971538,-35.03402477,False,False,Other
+29,36996,Aalborg,9.991278757,57.05441309,False,False,Other
+30,36182,Alesund,6.154027256,62.4728339,False,False,Other
+31,36420,Algeciras,-5.414266528,36.16592191,False,True,Mediterranean
+32,36199,Alger,3.06628765,36.76668624,False,True,Mediterranean
+33,36288,Aliaga,26.93499829,38.80383336,False,True,Mediterranean
+34,36425,Alicante,-0.491278006,38.33230794,False,True,Mediterranean
+35,36430,Almeria,-2.473846781,36.83346066,False,True,Mediterranean
+37,36437,Alotau,150.4560247,-10.31565513,False,False,Other
+38,36194,Altamira,-97.88500212,22.48409602,False,False,Other
+39,36188,Alvika,6.371692045,62.47917202,False,False,Other
+40,36531,Amagasaki-Nishinomiya-Ashiya,135.3677953,34.70213108,False,False,Other
+41,36521,Amamapare,136.8030903,-4.806828832,False,False,Other
+42,36522,Port Ambon,128.1755216,-3.677535195,False,False,Other
+43,36903,Amirabad Port,53.36527113,36.85068189,False,False,Other
+44,36523,Ampenan,116.0732049,-8.664698797,False,False,Other
+45,36102,Amsterdam,4.819634112,52.41036165,False,False,Other
+46,36261,Amuay (Bahia De Amuay),-70.20535531,11.74458594,False,False,Other
+47,36413,Anacortes,-122.5688457,48.486777,False,False,Other
+48,36473,Anchorage (Alaska),-149.8743286,61.23279292,False,False,Other
+49,36351,Ancona,13.50209791,43.62166393,False,True,Mediterranean
+50,36246,Andoany,48.21470202,-13.40261812,False,False,Other
+51,36379,Caucedo,-69.63329978,18.41885296,False,False,Other
+52,36409,Anguilla,-63.09072719,18.19750881,False,False,Other
+53,36221,Annaba,7.76762179,36.89622629,False,True,Mediterranean
+54,36289,Port Akdeniz,30.60620066,36.83889937,False,True,Mediterranean
+55,36283,Antsiranana (Diego Suarez),49.28869019,-12.26905591,False,False,Other
+56,36434,Antofagasta,-70.40489792,-23.65094409,False,False,Other
+57,36762,Antwerp,4.317802311,51.27935494,False,False,Other
+58,36909,Anzali,49.46995908,37.47515153,False,False,Other
+59,36532,Aomori,140.7603068,40.84225958,False,False,Other
+60,36774,Apia,-171.7602318,-13.82606943,False,False,Other
+61,36777,Apra Harbor,144.6753643,13.4602817,False,False,Other
+62,36781,Aratu,-38.48799058,-12.78345046,False,False,Other
+63,36674,Arawak,-59.64823157,13.28676153,False,False,Other
+64,36208,Ardalstangen,7.709705946,61.2355915,False,False,Other
+65,36223,Ardal,6.170705035,59.14645139,False,False,Other
+66,36629,Argentia,-53.93354604,47.33890642,False,False,Other
+67,37001,Aarhus,10.2292507,56.15113463,False,False,Other
+68,36676,Arkhangelsk,40.67633317,64.52521694,False,False,Other
+69,36441,Arrecife,-13.52807182,28.9693625,False,False,Other
+70,36224,Arzew,-0.267622305,35.81923502,False,True,Mediterranean
+71,36101,As Suways,32.53063921,29.95100833,True,False,Red Sea
+72,36140,Sharjah,55.37623329,25.36312735,False,False,Other
+73,36900,Ashdod,34.66849998,31.83630909,False,True,Mediterranean
+74,36904,Ashkelon,34.53913441,31.64077392,False,True,Mediterranean
+75,36778,Aspropyrgos,23.59851111,38.02421337,False,True,Mediterranean
+76,36677,Astrakhan Port,48.02158851,46.38467723,False,False,Other
+77,36524,Atapupu,124.8626215,-8.995671716,False,False,Other
+79,36943,Auckland,174.773952,-36.84280038,False,False,Other
+80,36387,Augusta,15.1839322,37.19392264,False,True,Mediterranean
+81,36716,Avatiu,-159.7842743,-21.20386458,False,False,Other
+82,36721,Aveiro,-8.719994046,40.62981431,False,False,Other
+83,36446,Aviles,-5.894390535,43.5642594,False,False,Other
+84,36411,Bristol,-2.708767368,51.49812082,False,False,Other
+85,36164,Az Zawiyah,12.70000845,32.78550356,False,True,Mediterranean
+86,36788,La Habana,-82.33371675,23.12766955,False,False,Other
+87,36864,Bahia De Las Minas,-79.82035594,9.389723107,False,False,Other
+88,36984,Matarani,-72.10778779,-17.00463341,False,False,Other
+89,36747,Bahia De Valparaiso,-71.62773895,-33.03324381,False,False,Other
+90,36748,Bahia Quintero (Ventanas),-71.48395104,-32.76696313,False,False,Other
+91,36989,San Nicolas,-75.23949267,-15.25817877,False,False,Other
+92,36749,San Vicente,-73.1219987,-36.74287699,False,False,Other
+93,36641,Baie Comeau,-68.14136189,49.24803552,False,False,Other
+94,36424,Baie De Kouaoua,165.8330009,-21.4003154,False,False,Other
+95,36463,Marigot,-63.08309292,18.08221302,False,False,Other
+97,36429,Baie Ugue,165.5568822,-21.1475174,False,False,Other
+98,36348,Bajo Grande,-71.58177702,10.45828887,False,False,Other
+99,36468,Bakar,14.54213224,45.28954046,False,True,Mediterranean
+100,36492,Baku Port,49.73252397,40.28461052,False,False,Other
+101,36952,Balboa,-79.56547193,8.95532195,False,False,Other
+102,36525,Balikpapan,116.79598,-1.202534486,False,False,Other
+103,36478,Baltimore,-76.5569733,39.25976037,False,False,Other
+104,36678,Baltiysk,19.92401592,54.63771376,False,False,Other
+105,36914,Bandar-E Pars Terminal,52.51242998,27.56361956,False,False,Other
+106,36919,Bandar Shahid Rajaee,56.06282679,27.13960482,False,False,Other
+107,36928,Bandar Abbas,56.20294512,27.14750008,False,False,Other
+108,36935,Bandar Khomeini,49.06761425,30.4356647,False,False,Other
+109,36290,Bandirma,27.95774334,40.35306462,False,False,Other
+110,36166,Benghazi,20.04737392,32.1115254,False,True,Mediterranean
+111,36497,Bangkok,100.5725844,13.68350932,False,False,Other
+112,36526,Banjarmasin,114.562927,-3.288021408,False,False,Other
+113,36836,Banjul,-16.57415168,13.44443552,False,False,Other
+114,36527,Banten,105.9675676,-6.016931808,False,False,Other
+115,36840,Bizerte,9.873087666,37.25993301,False,True,Mediterranean
+116,37033,Bar,19.08454828,42.08849912,False,True,Mediterranean
+117,36484,Barbor's Point,-158.1040287,21.3105197,False,False,Other
+118,36451,Barcelona,2.146489899,41.33797839,False,True,Mediterranean
+119,36415,Bari,16.86739093,41.13754542,False,True,Mediterranean
+120,37036,Barranquilla,-74.77946097,10.99598314,False,False,Other
+121,36422,Barry,-3.247119292,51.40467255,False,False,Other
+122,37061,Basseterre,-62.70846699,17.28735648,False,False,Other
+123,36889,Basuo,108.6293529,19.07869612,False,False,Other
+124,36265,Bata,9.739146968,1.825625916,False,False,Other
+125,36272,Batangas City,121.0239173,13.74477092,False,False,Other
+126,36489,Baton Rouge,-91.20632261,30.43704677,False,False,Other
+127,36336,Batumi,41.66863523,41.64860022,False,False,Other
+128,36528,Baubau,122.5843796,-5.486087462,False,False,Other
+129,36132,Bautino,50.25897914,44.55577479,False,False,Other
+130,36494,Bay City,-83.85025342,43.62580592,False,False,Other
+131,36352,Bayonne,-1.497927789,43.52825322,False,False,Other
+132,37157,Beirut,35.52852626,33.90234183,False,True,Mediterranean
+133,36891,Bayuquan,122.0668421,40.26513,False,False,Other
+134,36500,Beaumont,-94.03028275,30.02582322,False,False,Other
+135,37166,Berdyansk,36.77656918,46.75247146,False,False,Other
+136,36894,Beihai,109.0671522,21.47255148,False,False,Other
+137,37187,Beira,34.83983895,-19.8110704,False,False,Other
+138,36244,Bejaia,5.082295103,36.74560772,False,True,Mediterranean
+139,36790,Belawan,98.70736598,3.78854271,False,False,Other
+140,36787,Belem,-48.6598586,-1.500690215,False,False,Other
+141,36426,Belfast,-5.892479602,54.62301838,False,False,Other
+142,37199,Belize City,-88.20242778,17.48149658,False,False,Other
+143,36505,Bellingham,-122.500255,48.75638842,False,False,Other
+144,36773,Benicia,-122.1319218,38.0520371,False,False,Other
+145,36794,Benoa,115.3534602,-8.631208267,False,False,Other
+146,37205,Berbera,44.9969791,10.4329427,False,False,Other
+147,36255,Bergen,5.227007273,60.4016113,False,False,Other
+148,37202,Big Creek,-88.403639,16.51539604,False,False,Other
+149,37340,Bintulu,113.077426,3.271023549,False,False,Other
+150,37394,Bissau,-15.5761805,11.85997214,False,False,Other
+151,36802,Bitung,125.1768685,1.440344333,False,False,Other
+152,36806,Blanglancang,97.06571881,5.230939806,False,False,Other
+153,36086,Bluff Harbor,168.360216,-46.59012995,False,False,Other
+154,36899,Huanghua,117.8672445,38.32313123,False,False,Other
+155,37397,Bonny,7.157020932,4.420690388,False,False,Other
+156,36811,Bontang LNG Terminal,117.4925674,0.096886557,False,False,Other
+157,37334,Bosaso,49.18112783,11.2906123,False,False,Other
+158,36356,Bordeaux,-0.533966695,44.90197412,False,False,Other
+159,36797,Boston,-71.03617154,42.37717521,False,False,Other
+160,36431,Boston,-0.014253256,52.96306208,False,False,Other
+161,36552,Port Botany,151.2158952,-33.98153451,False,False,Other
+162,36291,Botas,35.91857273,36.87671576,False,True,Mediterranean
+163,36292,Botas Natural Gas Terminal,27.96150412,40.9957964,False,False,Other
+164,37419,Brades,-62.20515712,16.80337933,False,False,Other
+165,37425,Brake,8.489910106,53.34359213,False,False,Other
+166,36789,Porto do Acu,-41.01992427,-21.85065621,False,False,Other
+167,37429,Bremen,8.777095691,53.09476546,False,False,Other
+168,37432,Bremerhaven,8.555056667,53.54944124,False,False,Other
+169,36322,Brevik,9.692281148,59.06385806,False,False,Other
+170,36819,Bridgeport,-73.16965077,41.16904771,False,False,Other
+171,36675,Bridgetown,-59.62744791,13.10661495,False,False,Other
+172,37448,Brighton,-61.62976162,10.24717124,False,False,Other
+173,36421,Brindisi,17.98109688,40.64050446,False,True,Mediterranean
+174,36557,Brisbane,153.1455832,-27.40850097,False,False,Other
+175,36306,Brofjorden,11.42568914,58.34819267,False,False,Other
+176,36218,Broome,122.2067394,-18.0005002,False,False,Other
+177,36833,Brownsville,-97.38156647,25.95858285,False,False,Other
+178,36763,Bruges,3.213400884,51.24504093,False,False,Other
+179,37435,Brunsbuettel,9.185432327,53.90367488,False,False,Other
+180,36839,Brunswick,-81.51967886,31.13185217,False,False,Other
+181,37455,Buchanan,-10.04409801,5.865644367,False,False,Other
+182,36274,Buco,124.752947,8.517492767,False,False,Other
+183,37040,Buenaventura,-77.06649613,3.894388566,False,False,Other
+184,37457,Buenos Aires,-58.35237171,-34.61975015,False,False,Other
+185,36843,Buffington,-87.41011484,41.64111669,False,False,Other
+186,36508,Buka,154.6717326,-5.432204414,False,False,Other
+187,36679,Vanino,140.3006312,49.09019681,False,False,Other
+189,37216,Bullen Baai,-69.02057948,12.18941721,False,False,Other
+190,36235,Bunbury,115.6645375,-33.32230005,False,False,Other
+191,36115,Safaga,33.9422311,26.72555551,True,False,Red Sea
+192,36123,Port Said,32.30771942,31.24958629,False,True,Mediterranean
+193,37219,Burgas,27.48226628,42.46948481,False,False,Other
+194,36254,Burnie,145.9106378,-41.05338929,False,False,Other
+195,36847,Burns Harbor,-87.14127024,41.63256448,False,False,Other
+196,36940,Bushehr,50.83467263,28.99153747,False,False,Other
+197,37221,Butinge Oil Terminal,21.10657671,56.05982885,False,False,Other
+198,36276,Butuan City,125.5093629,9.276185803,False,False,Other
+200,36628,Cabedelo,-34.83954753,-6.969397877,False,False,Other
+201,36456,Cadiz,-6.263758649,36.52041019,False,False,Other
+202,36278,Cagayan de Oro,124.7083013,8.486794083,False,False,Other
+203,36427,Cagliari,9.084687019,39.23143383,False,True,Mediterranean
+204,36890,Cairns,145.7731995,-16.94121568,False,False,Other
+205,37400,Calabar,8.325139169,5.007882924,False,False,Other
+206,36361,Calais,1.876083662,50.96799703,False,False,Other
+207,37223,Kolkata (Syama Prasad Mookerje Port),88.29958111,22.53574401,False,False,Other
+208,36750,Caleta Patillos,-70.19493411,-20.78654051,False,False,Other
+209,36860,Calumet Harbor,-87.55852758,41.68270148,False,False,Other
+210,37458,Campana,-58.94803117,-34.15942511,False,False,Other
+211,36647,Canaport (St. John),-65.98533043,45.21338638,False,False,Other
+212,37023,Canaveral Harbor,-80.61594935,28.41097835,False,False,Other
+213,37082,Dung Quat,108.8018653,15.40466501,False,False,Other
+214,37092,Cap Haitien,-72.19569507,19.75954418,False,False,Other
+215,37096,Cape Town,18.4482289,-33.91543197,False,False,Other
+216,37217,Caracas Bay,-68.86187968,12.07258785,False,False,Other
+217,36443,Cardiff,-3.154129894,51.46428975,False,False,Other
+218,37044,Cartagena,-75.51291158,10.33500602,False,False,Other
+219,36459,Cartagena,-0.945398357,37.57548974,False,True,Mediterranean
+220,36275,Casablanca,-7.578850396,33.6066001,False,False,Other
+221,37103,Castries,-61.00927372,13.99444111,False,False,Other
+222,36432,Catania,15.09248239,37.49462808,False,True,Mediterranean
+223,36810,Moa,-74.90892689,20.65247128,False,False,Other
+224,36279,Cebu,123.9369534,10.31413032,False,False,Other
+225,37449,Chaguaramas,-61.64037575,10.68085281,False,False,Other
+226,36944,Chabahar,60.61107983,25.2960398,False,False,Other
+227,36906,Suzhou (Changshu),120.9642729,31.75778041,False,False,Other
+228,36913,Changzhou,119.9982754,31.9742313,False,False,Other
+229,36918,Chaozhou,117.1093332,23.56807273,False,False,Other
+230,36957,Charco Azul,-82.87824453,8.206367894,False,False,Other
+231,37027,Charleston,-79.92115799,32.8992962,False,False,Other
+232,37064,Charlestown,-62.6229819,17.10979491,False,False,Other
+233,37106,Charlotte,-64.93840481,18.33384953,False,False,Other
+234,36448,Chatham,0.546949486,51.4009573,False,False,Other
+235,37224,Chennai (Madras),80.29425074,13.10046724,False,False,Other
+236,36767,Cherry Point,-122.7139354,48.85252005,False,False,Other
+237,37032,Chester,-75.34091924,39.8528822,False,False,Other
+238,37113,Keelung,121.7520059,25.14717994,False,False,Other
+239,36533,Chiba,140.0523392,35.52513992,False,False,Other
+240,36962,Chiriqui Grande,-82.12102129,8.954239787,False,False,Other
+241,37131,Chittagong,91.81385427,22.2812458,False,False,Other
+242,36925,Chiwan,110.0339897,19.96273734,False,False,Other
+244,36634,Cienfuegos,-80.4996107,22.17631285,False,False,Other
+245,36814,Cilacap,109.0388343,-7.710107441,False,False,Other
+246,36818,Cirebon,108.5915104,-6.73590951,False,False,Other
+247,36438,Civitavecchia,11.77923168,42.10236806,False,True,Mediterranean
+248,36784,Clarkson,-79.61775485,43.4976782,False,False,Other
+249,37037,Cleveland,-81.67511756,41.47381881,False,False,Other
+251,37149,Clifton Pier,-77.54462513,25.00515191,False,False,Other
+252,36197,Coatzacoalcos,-94.40048653,18.12075961,False,False,Other
+253,37167,Coles Bay Oil Terminal,-63.08061627,18.02424968,False,False,Other
+254,37173,Colombo,79.8397869,6.949982173,False,False,Other
+255,37182,Yap,138.125052,9.515369659,False,False,Other
+256,36803,Whiffen Head,-54.00048293,47.78874083,False,False,Other
+257,37459,Comodoro Rivadavia,-67.44977008,-45.83393149,False,False,Other
+258,37194,Conakry,-13.71524095,9.51414336,False,False,Other
+259,36994,Conchan Oil Terminal,-76.92678342,-12.2489924,False,False,Other
+260,37200,Constanta,28.64843862,44.13174253,False,False,Other
+261,37206,Corinto,-87.16901027,12.48100933,False,False,Other
+262,37338,Cork,-8.360436822,51.87249837,False,False,Other
+263,36751,Coronel,-73.16219888,-37.02546917,False,False,Other
+264,37041,Corpus Christi,-97.37990791,27.84122725,False,False,Other
+265,37362,Cotonou,2.422923872,6.345724287,False,False,Other
+266,37048,Covenas Offshore Term.,-75.69862757,9.404219878,False,False,Other
+267,36464,Ceuta,-5.316014758,35.89549311,False,True,Mediterranean
+268,37438,Cuxhaven,8.721034288,53.85279364,False,False,Other
+269,37083,Da Nang,108.2296467,16.11513801,False,False,Other
+270,37365,Daesan,126.4036728,37.01322694,False,False,Other
+271,37225,Dahej,72.57511466,21.70299817,False,False,Other
+272,37393,Dakar,-17.42610193,14.6834604,False,False,Other
+273,36931,Dalian,121.770301,38.9870355,False,False,Other
+274,36129,Damietta,31.75947248,31.46213686,False,True,Mediterranean
+275,36551,Dammam,50.19439715,26.47626701,False,False,Other
+276,36895,Dampier,116.7424761,-20.6266866,False,False,Other
+277,36942,Dandong,124.1468591,39.81024914,False,False,Other
+278,37396,Dar Es Salaam,39.29619624,-6.843548595,False,False,Other
+279,36509,Daru,143.2094952,-9.065995282,False,False,Other
+280,36901,Darwin,130.9019044,-12.49794668,False,False,Other
+281,36280,Davao,125.6594664,7.17898108,False,False,Other
+282,37045,Davisville Depot,-71.41914669,41.60836202,False,False,Other
+283,36680,De Kastri,140.7782411,51.46889483,False,False,Other
+284,37402,Degrad Des Cannes,-52.27523014,4.857107667,False,False,Other
+285,36121,Delfzijl,6.964153498,53.31497835,False,False,Other
+286,36293,Delta Terminal,36.15048769,36.86084344,False,True,Mediterranean
+287,36294,Derince (Izmit-Kocaeli),29.77991916,40.75824677,False,False,Other
+288,36908,Devonport,146.3659077,-41.1826581,False,False,Other
+289,37134,Dhaka,90.44870639,23.6624176,False,False,Other
+290,37226,Dhamra Port,86.9595015,20.82773698,False,False,Other
+291,37408,Vassiliko,33.31349019,34.72313086,False,True,Mediterranean
+292,37418,Dili,125.561537,-8.548699467,False,False,Other
+293,36259,Djen-Djen,5.886895265,36.82059245,False,True,Mediterranean
+294,37424,Djibouti,43.10371866,11.59746443,False,False,Other
+295,36137,Djupivogur,-14.28688965,64.66058562,False,False,Other
+296,36353,Djupviken,11.30506543,63.75286522,False,False,Other
+297,36820,Donggala,119.8288951,-0.745020664,False,False,Other
+298,36200,Dos Bocas Terminal,-93.18303296,18.4321946,False,False,Other
+299,37426,Douala,9.683368801,4.052880865,False,False,Other
+301,36454,Dover,1.324304804,51.12045226,False,False,Other
+302,36702,Drammen,10.2396018,59.73742492,False,False,Other
+303,37341,Drogheda,-6.339268261,53.71699842,False,False,Other
+304,36556,Duba (Port of Neom),35.5465967,27.55991231,True,False,Red Sea
+305,36228,Duba Bulk Plant Tanker Terminal,35.73491023,27.32760527,True,False,Red Sea
+306,36142,Dubai,55.290821,25.27337362,False,False,Other
+307,37344,Dublin,-6.204935593,53.34632538,False,False,Other
+308,36681,Dudinka,86.17703837,69.40312102,False,False,Other
+309,36822,Dumai,101.4188235,1.717388504,False,False,Other
+310,36366,Dunkirk,2.266776649,51.020683,False,False,Other
+311,37098,Durban,31.02302243,-29.88212961,False,False,Other
+312,37431,Durres,19.4439999,41.34064126,False,True,Mediterranean
+314,37049,EL Segundo,-118.4019797,33.91490744,False,False,Other
+315,37099,East London,27.90088104,-33.02810636,False,False,Other
+316,36168,Eemshaven,6.841979621,53.44141225,False,False,Other
+317,36474,Castellon,0.008932348,39.95923639,False,True,Mediterranean
+318,36700,El Guamache,-64.02942039,10.87732409,False,False,Other
+319,36277,Jorf Lasfar,-8.609401598,33.11351891,False,False,Other
+320,36705,El Palito,-68.13572968,10.48339577,False,False,Other
+321,36133,Al Adabiyah,32.46211563,29.90416291,True,False,Red Sea
+322,36782,Eleusis,23.53340774,38.04219308,False,True,Mediterranean
+323,37439,Emden,7.18370007,53.34580452,False,False,Other
+324,37053,Empire,-124.2592301,43.42715709,False,False,Other
+325,36825,Ende,121.6538749,-8.850508971,False,False,Other
+326,36202,Ensenada,-116.6245993,31.84956467,False,False,Other
+327,36295,Eregli,31.41680907,41.26435669,False,False,Other
+328,37007,Esbjerg,8.467057901,55.46312208,False,False,Other
+329,36139,Eskifjordhur,-14.08675648,65.04291822,False,False,Other
+330,37247,Esmeraldas,-79.65069729,0.990456202,False,False,Other
+331,36910,Esperance,121.9007373,-33.87217366,False,False,Other
+332,37259,Gibraltar,-5.359921567,36.13663072,False,True,Mediterranean
+333,37057,Everett,-122.2236917,47.97713083,False,False,Other
+334,36167,Ez Zueitina,20.08311579,30.89542737,False,True,Mediterranean
+335,36308,Falkenberg,12.46702899,56.89932293,False,False,Other
+336,37261,Falmouth,-77.64899659,18.493441,False,False,Other
+337,36460,Falmouth Harbour,-5.054148128,50.15300321,False,False,Other
+338,36298,Famagusta,33.96802252,35.23242113,False,True,Mediterranean
+339,36084,Fangcheng,108.3643393,21.61420534,False,False,Other
+340,36329,Ehoala,46.96379773,-25.06680991,False,False,Other
+342,36465,Fawley,-1.355244911,50.83981228,False,False,Other
+343,36470,Felixstowe,1.29314837,51.95411087,False,False,Other
+344,36479,Ferrol,-8.235886284,43.47534572,False,False,Other
+345,36726,Figueira Da Foz,-8.846579476,40.14727686,False,False,Other
+346,36477,Finnart Oil Terminal,-4.833893636,56.1138324,False,False,Other
+347,36708,Finnsnes,18.08090404,69.22178649,False,False,Other
+348,36713,Flekkefjord,6.889601003,58.27633255,False,False,Other
+349,36717,Floro,5.05720418,61.60373536,False,False,Other
+350,37274,Fort De France,-61.04695623,14.60175429,False,False,Other
+351,36371,Fos,4.887000029,43.4375649,False,True,Mediterranean
+352,37060,Fourchon,-90.20534334,29.13034343,False,False,Other
+353,37347,Shannon Foynes,-9.073834332,52.61827216,False,False,Other
+354,37012,Fredericia,9.746943976,55.55789496,False,False,Other
+355,37017,Frederikshavn,10.54588059,57.4384782,False,False,Other
+356,36723,Fredrikstad,10.95743329,59.18636416,False,False,Other
+357,37152,Freeport,-78.76266581,26.52451521,False,False,Other
+358,37063,Freeport,-95.32605,28.94393738,False,False,Other
+359,36330,Frederiksvaerk,12.01281698,55.96279548,False,False,Other
+360,37276,Freetown,-13.20186719,8.486640908,False,False,Other
+361,36915,Fremantle,115.7705242,-32.15203252,False,False,Other
+362,36146,Al Fujayrah,56.35942059,25.20017278,False,False,Other
+363,36534,Fukui,136.115139,36.18520937,False,False,Other
+364,36535,Fukuyama,133.4385467,34.46287853,False,False,Other
+365,36536,Funabashi,139.9681077,35.67485206,False,False,Other
+366,37278,Funafuti,179.1953024,-8.502722899,False,False,Other
+367,36732,Canical,-16.73220974,32.74157142,False,False,Other
+368,37279,Turku,22.18746959,60.44475295,False,False,Other
+369,36537,Fushiki-Toyama,137.1423732,36.76864401,False,False,Other
+370,36117,Fuzhou,119.4743241,25.77760491,False,False,Other
+371,36844,Gabes,10.08893967,33.91881609,False,True,Mediterranean
+372,37450,Galeota Point Terminal,-61.00209707,10.13808371,False,False,Other
+373,37066,Galveston,-94.80456985,29.30976119,False,False,Other
+374,37350,Galway,-9.04415906,53.26969446,False,False,Other
+375,36162,Gaogang,119.8111009,32.31346734,False,False,Other
+376,36482,Garston,-2.893067214,53.29145841,False,False,Other
+377,37068,Gary,-87.33955446,41.61965319,False,False,Other
+378,36682,Vysotsk,28.56339825,60.60392223,False,False,Other
+379,36310,Gavle,17.24581526,60.68762643,False,False,Other
+380,37105,Gdansk,18.69364423,54.37579704,False,False,Other
+381,37107,Gdynia,18.52451098,54.53556218,False,False,Other
+382,36630,Gebig,-44.23521542,-23.05700966,False,False,Other
+383,36920,Geelong,144.3653725,-38.09529265,False,False,Other
+384,36440,Gela,14.28098405,37.05185811,False,True,Mediterranean
+385,36318,Gemlik,29.10348004,40.41272035,False,False,Other
+386,36281,General Santos,125.1478439,6.060167101,False,False,Other
+387,36444,Genova,8.858680068,44.41310049,False,True,Mediterranean
+388,37155,Georgetown,-75.76789417,23.50673765,False,False,Other
+389,37111,Georgetown,-81.38380906,19.29629306,False,False,Other
+390,37114,Georgetown,-58.1695519,6.798369039,False,False,Other
+391,36926,Geraldton,114.5941933,-28.77609449,False,False,Other
+392,36263,Ghazaouet,-1.862537591,35.1021977,False,True,Mediterranean
+393,36764,Ghent,3.766941707,51.1302898,False,False,Other
+394,36485,Gijon,-5.694793057,43.56033387,False,False,Other
+395,36449,Gioia Tauro,15.91363921,38.46339878,False,True,Mediterranean
+396,36108,Gisborne,178.0277769,-38.67590403,False,False,Other
+398,36933,Gladstone,151.2155277,-23.81907969,False,False,Other
+399,36483,Glasgow,-4.367557997,55.87832297,False,False,Other
+400,36728,Glomfjord,13.93684706,66.81004693,False,False,Other
+401,36321,Golcuk,29.86667264,40.71919647,False,False,Other
+402,37138,Golfito,-83.16710592,8.63699262,False,False,Other
+403,36439,Gomen,164.4042797,-20.75973976,False,False,Other
+404,36488,Goole,-0.884905633,53.70030449,False,False,Other
+405,36631,Goose Bay,-60.39999748,53.34292072,False,False,Other
+406,36941,Gorgon LNG,115.4597616,-20.79232174,False,False,Other
+407,36828,Gorontalo,123.0648939,0.505022857,False,False,Other
+408,36312,Gothenburg,11.88959944,57.70859887,False,False,Other
+410,36184,Gourd Shanzui,121.2982468,39.53469957,False,False,Other
+411,36945,Gove,136.7166954,-12.19695558,False,False,Other
+412,37071,Grand Haven,-86.21280848,43.05103116,False,False,Other
+414,37148,Grand Turk,-71.14781935,21.43520362,False,False,Other
+415,36493,Grangemouth,-3.689615924,56.02124608,False,False,Other
+416,36499,Gravesend,0.348941363,51.4505275,False,False,Other
+417,36503,Great Yarmouth,1.732218299,52.58819977,False,False,Other
+418,37073,Green Bay,-88.02002332,44.52266572,False,False,Other
+419,36360,Grenaa,10.92704029,56.41625529,False,False,Other
+420,36831,Gresik,112.644235,-7.140468238,False,False,Other
+421,36670,Grimsby,-0.076657928,53.57779578,False,False,Other
+422,36636,Guaiba Island Terminal,-43.78307644,-22.91555492,False,False,Other
+423,36198,Guangdong Yangjiang Port,111.8415794,21.69554902,False,False,Other
+424,36220,Guangxi Beibu Gulf Port,109.5385338,21.51087873,False,False,Other
+425,36242,Guangzhou (Nansha),113.4836,23.02754052,False,False,Other
+426,37250,Guayaquil,-79.91891512,-2.261145668,False,False,Other
+427,36207,Guaymas,-110.8673642,27.92331318,False,False,Other
+428,37074,Gulfport,-89.0929267,30.35563981,False,False,Other
+429,36324,Gulluk,27.60607436,37.25373921,False,True,Mediterranean
+430,37154,Gustavia,-62.85264581,17.90299026,False,False,Other
+431,37156,Gwadar,62.33856519,25.10895254,False,False,Other
+432,37368,Gwangyang (Kwangyang),127.7165533,34.87669716,False,False,Other
+433,36538,Hachinohe,141.5108448,40.54513127,False,False,Other
+434,37084,Hai Phong,106.7474848,20.84406939,False,False,Other
+435,36921,Haifa,35.0350231,32.81051127,False,True,Mediterranean
+436,36262,Haifeng power,115.0438556,22.75341512,False,False,Other
+437,36325,Haikou,110.2808268,20.03232283,False,False,Other
+438,36358,Taizhou (Haimen),121.5625881,28.83311121,False,False,Other
+439,36539,Hakata,130.3976497,33.63170193,False,False,Other
+440,36540,Hakodate,140.6982447,41.79882813,False,False,Other
+441,36733,Halden,11.37549555,59.11500065,False,False,Other
+442,37227,Haldia,88.10419444,22.0577906,False,False,Other
+443,36648,Halifax,-63.57185138,44.66623193,False,False,Other
+444,36314,Halmstad,12.86634913,56.65646298,False,False,Other
+445,36542,Hamada,132.0517356,34.87940375,False,False,Other
+446,37440,Hamburg,9.964294338,53.51640056,False,False,Other
+447,36799,Hamilton,-79.81043226,43.27190232,False,False,Other
+448,37281,Hamina,27.16309587,60.53317456,False,False,Other
+449,36739,Hammerfest,23.62907682,70.66196977,False,False,Other
+450,37283,Hanko,22.92974015,59.82011054,False,False,Other
+452,36545,Hannan,135.3469588,34.45631451,False,False,Other
+453,36704,Harbor Yeweiju,118.9452626,38.0891947,False,False,Other
+454,36186,Harlingen,5.428138301,53.1828773,False,False,Other
+455,36826,Harmac,-123.8657233,49.14104031,False,False,Other
+456,36744,Haroysundet,7.062589196,62.86216178,False,False,Other
+457,36327,Haydarpasa,29.01540042,41.00022011,False,False,Other
+458,36105,Hay Point,149.287454,-21.28124079,False,False,Other
+459,36317,Helsingborg,12.73910204,55.98575725,False,False,Other
+460,37285,Helsinki,25.04678893,60.1858635,False,False,Other
+461,37421,Hera port,125.6890104,-8.536869778,False,False,Other
+462,36795,Heysham,-2.913479036,54.0346648,False,False,Other
+463,36547,Higashiharima,134.8134693,34.73068083,False,False,Other
+464,37076,Hilo,-155.0556259,19.72773724,False,False,Other
+465,36553,Himeji,134.637859,34.77579915,False,False,Other
+466,36560,Hiroshima,132.4557751,34.34744658,False,False,Other
+467,36396,Hirtshals,9.978419259,57.59160796,False,False,Other
+468,36561,Hitachi,140.6158282,36.45195306,False,False,Other
+469,36125,Hobart,147.3220197,-42.84702725,False,False,Other
+470,36419,Hobro,9.801145659,56.63960347,False,False,Other
+471,36562,Mitajiri-Nakanoseki,131.5737176,34.02251033,False,False,Other
+472,36563,Himekawa,137.8443843,37.03543689,False,False,Other
+473,37085,Hon Gai (Cai Lan),107.0548395,20.99454236,False,False,Other
+474,37165,Hong Kong,114.0966519,22.33510926,False,False,Other
+475,37123,Honiara,159.994644,-9.422319397,False,False,Other
+476,37077,Honolulu,-157.9035129,21.32896919,False,False,Other
+477,36332,Hopa,41.43080033,41.41066171,False,False,Other
+478,36737,Horta,-28.6215437,38.53302196,False,False,Other
+479,36418,Horten,10.4900465,59.41280583,False,False,Other
+480,36564,Hososhima,131.6706901,32.48242792,False,False,Other
+481,37079,Houston,-95.13978774,29.72023114,False,False,Other
+482,37115,Hualien,121.6278977,23.98211049,False,False,Other
+483,36491,Huelva,-6.914657869,37.19312891,False,False,Other
+484,36709,Huizhou,114.5982287,22.73482063,False,False,Other
+485,37441,Husum,9.036434712,54.47157026,False,False,Other
+486,36320,Husum,19.16519768,63.32298859,False,False,Other
+487,36206,IJmuiden,4.617278256,52.47671569,False,False,Other
+488,36284,Iligan,124.2274677,8.232619905,False,False,Other
+489,37169,Chornomorsk,30.65656622,46.33159947,False,False,Other
+490,36565,Imabari,133.0189335,34.06015622,False,False,Other
+491,37287,Imatra,28.83198598,61.23687322,False,False,Other
+492,36639,Imbituba,-48.65333432,-28.23079391,False,False,Other
+493,36812,Immingham,-0.226276065,53.64188521,False,False,Other
+494,37371,Incheon,126.6200824,37.44435778,False,False,Other
+495,36856,Indiana Harbor,-87.44841938,41.66731564,False,False,Other
+496,36849,Indonesia Morowali Industrial Park,122.1691428,-2.821666592,False,False,Other
+497,37289,Inkoo,23.92754542,60.01761237,False,False,Other
+498,36827,Ipswich,1.161808504,52.03702132,False,False,Other
+499,36752,Iquique,-70.15848484,-20.20600679,False,False,Other
+500,36785,Heraklion,25.14697526,35.34423683,False,True,Mediterranean
+501,36566,Ishikariwan-Shinko,141.2923188,43.20096262,False,False,Other
+502,36567,Ishinomaki,141.2776946,38.41415253,False,False,Other
+503,36335,Iskenderun,36.19312026,36.60077591,False,True,Mediterranean
+504,36338,Istanbul,28.73553234,40.96999344,False,False,Other
+505,36642,Itajai,-48.66739363,-26.89391722,False,False,Other
+506,36644,Itaqui,-44.35349287,-2.627113568,False,False,Other
+507,36837,Inverness,-4.232214132,57.49032353,False,False,Other
+508,36568,Iwakuni,132.2369598,34.20374226,False,False,Other
+509,36683,Izhevskoye,20.17492729,54.68428825,False,False,Other
+510,36343,Izmir,27.15610909,38.4431577,False,True,Mediterranean
+511,37228,Jaigad Port,73.21867272,17.29523509,False,False,Other
+512,36148,Jabal Az Zannah-Ruways,52.71021364,24.12697586,False,False,Other
+513,36898,Jacksonville,-81.58303357,30.3833261,False,False,Other
+514,36853,Tanjung Priok,106.9054876,-6.100544627,False,False,Other
+515,37291,Jakobstad,22.70384732,63.7070198,False,False,Other
+516,36859,Jayapura,140.7191664,-2.535491567,False,False,Other
+517,36714,Jiangyin,120.1593407,31.93240385,False,False,Other
+518,36251,Jeddah,39.16640594,21.46079659,True,False,Red Sea
+519,36896,Shoaiba,39.54249452,20.65258296,True,False,Red Sea
+520,36299,Jimenez,123.8533364,8.260336175,False,False,Other
+521,36719,Jinzhou,121.0180678,40.77754887,False,False,Other
+522,37293,Joensuu,29.75262891,62.58351672,False,False,Other
+523,37343,Johor,103.9199042,1.457450535,False,False,Other
+524,36710,Jose Terminal,-64.86795016,10.06758499,False,False,Other
+525,37296,Joutseno,28.46124009,61.13348446,False,False,Other
+526,36902,Juaymah,49.97698013,26.80319051,False,False,Other
+527,36349,Gebze,29.54451527,40.76656465,False,False,Other
+528,36569,Kagoshima,130.5424733,31.53284272,False,False,Other
+529,37229,Kakinada,82.27189263,16.98707395,False,False,Other
+530,36684,Kaliningrad,20.45289748,54.6972233,False,False,Other
+531,36323,Kalmar,16.36932542,56.65789386,False,False,Other
+532,36423,Kalundborg,11.10060398,55.66586747,False,False,Other
+533,36570,Kamaishi,141.8897679,39.26776264,False,False,Other
+534,37230,Kamarajar Port,80.33854581,13.27933099,False,False,Other
+535,37168,Sihanoukville (Kompong Som),103.5274566,10.67900004,False,False,Other
+536,37197,Kamsar,-14.60681317,10.64818175,False,False,Other
+537,36571,Kanazawa,136.6143047,36.61653903,False,False,Other
+538,36572,Kanda,130.9928633,33.82174515,False,False,Other
+539,36685,Kandalaksha,32.40908464,67.1371914,False,False,Other
+540,37231,Deendayal (Kandla),70.21565487,23.0091192,False,False,Other
+541,37118,Kaohsiung,120.3226847,22.5615278,False,False,Other
+542,36357,Karabiga,27.17613452,40.43477315,False,False,Other
+543,37159,Karachi,66.98321718,24.82327471,False,False,Other
+544,37232,Karaikal,79.84255847,10.84053369,False,False,Other
+545,36573,Karatsu,129.9549216,33.47638831,False,False,Other
+546,36326,Karlshamn,14.79940067,56.16106721,False,False,Other
+547,36638,Karsto,5.50523818,59.27511179,False,False,Other
+548,36574,Kashima-Ibaraki,140.6899198,35.91656249,False,False,Other
+549,36862,Kasim Terminal,131.0264411,-1.313951861,False,False,Other
+550,37298,Kaskinen,21.21897575,62.35643769,False,False,Other
+551,37300,Kaukas,28.2371602,61.06932264,False,False,Other
+552,36791,Kavala,24.49991079,40.95415861,False,True,Mediterranean
+553,36510,Kavieng Harbor,150.7887674,-2.587475462,False,False,Other
+554,36686,Kavkaz,36.66778576,45.33614508,False,False,Other
+555,36575,Kawasaki,139.7484705,35.50702517,False,False,Other
+556,37346,Kemaman Harbor,103.4591111,4.257503129,False,False,Other
+557,37302,Kemi,24.52414249,65.66568485,False,False,Other
+558,36865,Kendari,122.6045044,-3.978833534,False,False,Other
+559,37172,Kerch,36.46393399,45.33753599,False,False,Other
+561,36150,Khor Fakkan,56.36875484,25.35368858,False,False,Other
+562,36169,Khoms,14.24506823,32.67784227,False,True,Mediterranean
+563,36090,Khorramshahr,48.15439964,30.44360334,False,False,Other
+564,37442,Kiel,10.15896988,54.3251823,False,False,Other
+565,36511,Kieta,155.638399,-6.218768247,False,False,Other
+566,36576,Kiire,130.5485535,31.38796044,False,False,Other
+567,36577,Kikuma,132.8621211,34.05365926,False,False,Other
+569,36512,Kimbe,150.1472487,-5.550273176,False,False,Other
+570,36907,King Fahd Port,38.27170365,23.95087468,True,False,Red Sea
+571,36842,King's Lynn,0.392431366,52.76469449,False,False,Other
+572,37263,Kingston,-76.80443675,17.98290381,False,False,Other
+573,36846,Hull,-0.263784773,53.74056585,False,False,Other
+574,37145,Kingstown,-61.23551139,13.1589419,False,False,Other
+575,36578,Kinuura,136.9534366,34.87387974,False,False,Other
+576,37180,Kiritimati,-157.486216,2.007167486,False,False,Other
+577,37348,Kirteh Oil Terminal,103.452834,4.574618296,False,False,Other
+578,36579,Kisarazu,139.8681078,35.35902147,False,False,Other
+579,37222,Klaipeda,21.13812098,55.6842213,False,False,Other
+581,36580,Kobe,135.2293271,34.67293989,False,False,Other
+582,36428,Copenhagen,12.61533352,55.69510322,False,False,Other
+583,37233,Cochin (Kochi),76.25922208,9.969351911,False,False,Other
+584,36581,Kochi,133.5700824,33.52614791,False,False,Other
+585,36433,Koge,12.19832421,55.46040403,False,False,Other
+586,37304,Kokkola,23.03928255,63.85519828,False,False,Other
+587,37403,Koko,5.460395648,5.999492393,False,False,Other
+588,36442,Kolding,9.491712357,55.49132293,False,False,Other
+589,36582,Komatsushima,134.6015754,34.04871279,False,False,Other
+590,36687,Kondopoga,34.26992148,62.18407331,False,False,Other
+591,36180,Koolan,123.7504541,-16.14294107,False,False,Other
+592,37186,Koper,13.74846693,45.55731693,False,True,Mediterranean
+594,36688,Korsakov,142.8501019,46.62667555,False,False,Other
+595,36866,Kota Baru,116.2294128,-3.245141628,False,False,Other
+596,37351,Kota Kinabalu,116.081712,5.994756636,False,False,Other
+597,37306,Kotka,26.92644204,60.46241713,False,False,Other
+598,37144,Kralendijk,-68.27703344,12.14853793,False,False,Other
+599,37234,Krishnapatnam Port,80.11792197,14.26065023,False,False,Other
+600,36653,Kristiansand,8.000787388,58.14563334,False,False,Other
+601,36772,Kristiansund,7.75619225,63.10839135,False,False,Other
+603,37354,Kuantan,103.3931808,3.981726241,False,False,Other
+604,37357,Kuching,110.4216778,1.566258403,False,False,Other
+605,36583,Kudamatsu,131.8683017,33.99810448,False,False,Other
+606,36341,Kulevi Oil Terminal,41.63981523,42.26971683,False,False,Other
+607,37198,Kunda,26.54450791,59.52036316,False,False,Other
+608,37374,Gunsan,126.5946012,35.97369768,False,False,Other
+609,36867,Kupang,123.5282089,-10.19659728,False,False,Other
+610,36584,Kure,132.5652197,34.22708409,False,False,Other
+611,36585,Kushiro,144.351317,42.99054096,False,False,Other
+612,37339,Ebeye,167.7360696,8.728953524,False,False,Other
+614,36868,LNG Tangguh,133.1287574,-2.439776422,False,False,Other
+615,36852,La Baie (Port Alfred),-70.85540004,48.3648556,False,False,Other
+617,36496,La Coruna,-8.453196365,43.34262513,False,False,Other
+618,36715,La Guaira,-66.9454799,10.60102215,False,False,Other
+619,37252,La Libertad,-80.9004573,-2.222869498,False,False,Other
+620,36376,La Pallice,-1.213359172,46.16013916,False,False,Other
+621,37208,La Plata,-57.9076772,-34.87191068,False,False,Other
+622,36455,La Spezia,9.845731126,44.09958063,False,True,Mediterranean
+624,36513,Lae,146.9873906,-6.736625768,False,False,Other
+625,36869,Lafarge,95.24432071,5.452012951,False,False,Other
+626,37406,Lagos-Apapa-Tin Can Island,3.334134321,6.447337,False,False,Other
+628,37360,Lahad Datu,118.3600911,5.021070498,False,False,Other
+629,36905,Lake Charles,-93.31148796,30.19064745,False,False,Other
+630,36798,Lakselv,15.5868724,67.36277744,False,False,Other
+631,37174,Lamu,40.91448117,-2.196462578,False,False,Other
+632,36724,Lanqiao Port,119.35685,35.11048268,False,False,Other
+633,37412,Larnaca,33.64155775,34.92954956,False,True,Mediterranean
+634,36548,Larvik,10.04804178,59.03994928,False,False,Other
+635,36502,Las Palmas (de Gran Canaria),-15.41136132,28.14804985,False,False,Other
+636,37355,Lautoka,177.4412092,-17.60674719,False,False,Other
+637,36211,Lazaro Cardenas,-102.1843711,17.94425213,False,False,Other
+638,36378,Saint Brieuc,-2.725249362,48.52821971,False,False,Other
+639,36854,Leith,-3.17422235,55.98291752,False,False,Other
+640,37185,Kosrae,162.9563918,5.35152142,False,False,Other
+642,36382,Les Sables D' Olonne,-1.791610533,46.49899037,False,False,Other
+643,37358,Levuka,178.8367224,-17.68633414,False,False,Other
+644,36729,Lianyungang,119.4359663,34.74133017,False,False,Other
+646,37373,Liepaja,21.01765515,56.5355915,False,False,Other
+647,37415,Limassol,33.01521264,34.65066808,False,True,Mediterranean
+648,37353,Limerick,-8.647990868,52.65618894,False,False,Other
+649,37110,St Croix,-64.75672295,17.70567396,False,False,Other
+650,37116,Linden,-58.30264842,5.999990699,False,False,Other
+651,36870,Lingkas,117.5934411,3.286518484,False,False,Other
+652,36753,Lirquen,-72.98212943,-36.71789667,False,False,Other
+653,36742,Lisbon,-9.120570469,38.67789058,False,False,Other
+654,37021,Liverpool,-3.009155853,53.42928626,False,False,Other
+655,36461,Livorno,10.31567022,43.57138602,False,True,Mediterranean
+656,37383,Lobito,13.56555783,-12.34349429,False,False,Other
+657,37398,Lome,1.282708954,6.144824676,False,False,Other
+658,37025,London,0.154356441,51.48682241,False,False,Other
+659,37029,London Gateway,0.516336392,51.51025908,False,False,Other
+660,37034,Londonderry,-7.253793152,55.03992055,False,False,Other
+661,36734,Longkou Gang,120.2821825,37.6597629,False,False,Other
+662,36740,Longyan Port,122.6554029,37.40722471,False,False,Other
+663,36384,Lorient,-3.357400125,47.73876259,False,False,Other
+664,36911,Los Angeles-Long Beach,-118.2437881,33.75569193,False,False,Other
+665,37386,Luanda,13.28810369,-8.781235499,False,False,Other
+666,36268,Luba,8.546939103,3.463105583,False,False,Other
+667,37443,Lubeck-Travemunde,10.8560553,53.94223397,False,False,Other
+668,37401,Luderitz Bay,15.15325258,-26.64124097,False,False,Other
+669,37407,Luganville (Santo),167.1900857,-15.51471654,False,False,Other
+670,36331,Lulea,22.25011654,65.55560307,False,False,Other
+671,37192,Lumut,114.4727127,4.672209645,False,False,Other
+672,37363,Lumut,100.6433762,4.227365727,False,False,Other
+673,36646,Macae,-41.7686552,-22.38617458,False,False,Other
+674,37414,Macau,113.5578462,22.15538395,False,False,Other
+675,36190,Mackay,149.222819,-21.10734084,False,False,Other
+676,36514,Madang,145.8016793,-5.208767409,False,False,Other
+677,36649,Madre De Deus,-38.62015066,-12.74806227,False,False,Other
+678,37176,Hambantota,81.09465896,6.128669137,False,False,Other
+679,37235,Magdalla,72.67743533,21.13429214,False,False,Other
+680,36363,Majunga,46.31131115,-15.72612557,False,False,Other
+681,37121,Mailiao,120.1959404,23.79148547,False,False,Other
+682,36586,Maizuru,135.3547219,35.47492079,False,False,Other
+683,37342,Majuro,171.3650739,7.084937245,False,False,Other
+684,36689,Makhachkala,47.47258052,43.00807675,False,False,Other
+685,36270,Malabo,8.734459388,3.769523972,False,False,Other
+686,36627,Malaga,-4.421415559,36.70820113,False,True,Mediterranean
+687,37361,Malau,179.3629264,-16.36408559,False,False,Other
+688,37189,Malakal,134.4564328,7.332261621,False,False,Other
+689,37417,Male,73.49198324,4.188648639,False,False,Other
+690,36334,Malmo,13.02682828,55.62686072,False,False,Other
+691,37389,Malongo,12.20437817,-5.39313631,False,False,Other
+692,36640,Maloy,5.136930061,61.93640348,False,False,Other
+693,36652,Manaus,-59.96029805,-3.134152922,False,False,Other
+694,36301,Manila,120.8723998,14.59160879,False,False,Other
+695,36916,Manitowoc,-87.66330562,44.09318552,False,False,Other
+696,36871,Manokwari Road,134.0531939,-0.915338044,False,False,Other
+697,37254,Manta,-80.72399912,-0.936619925,False,False,Other
+698,37308,Pori,21.4540934,61.61259472,False,False,Other
+699,36215,Manzanillo,-104.2876609,19.05626745,False,False,Other
+700,36968,Manzanillo,-79.88215481,9.367894427,False,False,Other
+701,36498,Map Ta Phut,101.1421513,12.68571375,False,False,Other
+702,37190,Maputo,32.52103798,-25.95563087,False,False,Other
+703,36720,Maracaibo,-71.60888008,10.62424131,False,False,Other
+704,36654,Mariel,-82.75527869,23.00539885,False,False,Other
+705,36783,Marin,-8.69703222,42.39926144,False,False,Other
+706,36466,Marina Di Carrara,10.0428152,44.03290973,False,True,Mediterranean
+707,37175,Mariupol,37.50507939,47.05435393,False,False,Other
+708,36796,Markenes,19.35902448,69.23450096,False,False,Other
+709,37236,Mormugao,73.80153102,15.40731887,False,False,Other
+710,36170,Mellitah (Marsa Sabratah),12.23806372,32.85456191,False,True,Mediterranean
+711,37420,Marsaxlokk,14.53796169,35.821634,False,True,Mediterranean
+712,36393,Marseille,5.347777517,43.33147923,False,True,Mediterranean
+714,36587,Marugame,133.7615703,34.28925968,False,False,Other
+715,37377,Masan,128.645445,35.20010332,False,False,Other
+716,36303,Masao,125.8400651,9.527274017,False,False,Other
+717,37427,Matadi,13.44436672,-5.827041369,False,False,Other
+718,36792,Matanzas,-81.54256705,23.06290735,False,False,Other
+719,36588,Matsusaka,136.5503469,34.64920701,False,False,Other
+720,36589,Matsuyama,132.6990996,33.81872817,False,False,Other
+721,37158,Matthew Town,-73.64616407,21.04685691,False,False,Other
+722,36872,Maumere,122.2412169,-8.624805573,False,False,Other
+723,36222,Mazatlan,-106.41681,23.19306025,False,False,Other
+724,37126,Mbulo,160.6376964,-9.643438343,False,False,Other
+726,37038,Medway,0.746922127,51.42671953,False,False,Other
+727,37042,Medway City,0.514237808,51.39262543,False,False,Other
+728,36754,Mejillones,-70.39596391,-23.08182757,False,False,Other
+729,36213,Melbourne,144.9175597,-37.82817816,False,False,Other
+730,36922,Menominee,-87.60249552,45.09677605,False,False,Other
+731,36873,Merak Mas Terminal,106.0960201,-5.93656194,False,False,Other
+732,36874,Merauke,140.3924246,-8.476708723,False,False,Other
+733,36851,Sfax,10.77188258,34.72756548,False,True,Mediterranean
+734,36172,Marsa Tobruk,23.98421662,32.06112409,False,True,Mediterranean
+735,36362,Mersin,34.65352386,36.80918666,False,True,Mediterranean
+736,36930,Miami,-80.1832659,25.77821728,False,False,Other
+737,37203,Midia,28.65923939,44.3416871,False,False,Other
+738,36590,Mikawa,137.2909093,34.73606977,False,False,Other
+739,36471,Milazzo,15.26293427,38.2063901,False,True,Mediterranean
+740,37046,Milford Haven,-5.023498674,51.70054285,False,False,Other
+741,36238,Milner Bay,136.4230736,-13.85877777,False,False,Other
+742,36936,Milwaukee,-87.90758406,43.01799491,False,False,Other
+743,36097,Mina Al Ahmadi,48.14514574,29.0455478,False,False,Other
+744,36152,Jebel Ali,55.07781687,24.99941947,False,False,Other
+745,37430,Port Sultan Qaboos,58.56595296,23.62884171,False,False,Other
+746,37433,Salalah,54.0083198,16.94229498,False,False,Other
+747,36154,Mina Saqr,56.06305892,25.96728647,False,False,Other
+748,36173,Tripoli,13.20058361,32.90465619,False,True,Mediterranean
+749,36591,Mishima,133.5551534,34.00594978,False,False,Other
+750,36089,Misrata,15.21512828,32.34398379,False,True,Mediterranean
+751,37249,Massawa,39.46163976,15.59947972,True,False,Red Sea
+752,36592,Mizushima,133.7242924,34.50033451,False,False,Other
+753,36829,Mo i Rana,14.13848724,66.3086432,False,False,Other
+754,36947,Mobile,-88.06673452,30.66503638,False,False,Other
+755,37188,Chuuk,151.8403104,7.445425405,False,False,Other
+756,36282,Mohammedia,-7.395453829,33.719245,False,False,Other
+757,37177,Mombasa,39.6344671,-4.048091983,False,False,Other
+758,36475,Monfalcone,13.55137535,45.79262537,False,True,Mediterranean
+759,37137,Mongla,89.58968406,22.50341944,False,False,Other
+760,36855,Mongstad,5.044241787,60.82173558,False,False,Other
+761,36480,Monopoli,17.30506483,40.95763673,False,True,Mediterranean
+762,37456,Monrovia,-10.79402873,6.341981659,False,False,Other
+763,37266,Montego Bay,-77.93335097,18.46070857,False,False,Other
+764,37251,Montevideo,-56.213813,-34.88809074,False,False,Other
+765,36398,Montoir,-2.128279076,47.30270073,False,False,Other
+766,36949,Montreal,-73.53480189,45.54455368,False,False,Other
+767,36114,Morehead City,-76.69601781,34.71782416,False,False,Other
+769,37253,Moroni,43.2469507,-11.70541816,False,False,Other
+770,36340,Moss,10.66562711,59.44422932,False,False,Other
+771,36285,Mostaganem,0.076892121,35.93460181,False,True,Mediterranean
+772,36804,Motril,-3.521956091,36.7213301,False,True,Mediterranean
+773,37255,Mutsamudu,44.39240197,-12.16776101,False,False,Other
+774,37195,Muara,115.0902845,5.011106351,False,False,Other
+775,37162,Muhammad Bin Qasim,67.32181857,24.80838458,False,False,Other
+776,37237,Mumbai-Jawaharlal Nehru (Nhava Sheva),72.93965039,18.91732276,False,False,Other
+777,37238,Mundra,69.6220188,22.76296998,False,False,Other
+778,37337,Mogadishu,45.33463075,2.024425203,False,False,Other
+779,36690,Murmansk,33.0490027,68.98887419,False,False,Other
+780,36593,Muroran,140.9719408,42.34609537,False,False,Other
+781,37201,Muuga-Port of Tallinn,24.96895069,59.49390125,False,False,Other
+782,37178,Mykolaiv,32.01556028,46.93947485,False,False,Other
+783,37310,Naantali,22.06271566,60.45473146,False,False,Other
+784,37193,Nacala,40.65118404,-14.53535059,False,False,Other
+785,36594,Nagasaki,129.840702,32.71445214,False,False,Other
+786,36595,Nagoya,136.8500784,35.03618543,False,False,Other
+787,36691,Nakhodka,132.8873389,42.80369017,False,False,Other
+788,37392,Namibe,12.13506095,-15.15855926,False,False,Other
+789,36951,Namsos,11.5068927,64.4610397,False,False,Other
+790,36596,Nanao,136.9804201,37.0554277,False,False,Other
+791,37112,Nantes,-1.616274255,47.19235088,False,False,Other
+792,36745,Nantong,120.8374438,31.9862854,False,False,Other
+793,36597,Naoetsu,138.265671,37.1948875,False,False,Other
+794,36158,Napier,176.9179294,-39.47534995,False,False,Other
+795,36486,Napoli,14.27890855,40.83924659,False,True,Mediterranean
+796,36956,Narvik,17.41102647,68.42231695,False,False,Other
+797,36305,Nasipit Port,125.3368598,8.981512096,False,False,Other
+798,37161,Nassau,-77.34195784,25.08066367,False,False,Other
+799,36655,Natal,-35.20520421,-5.773025379,False,False,Other
+800,37257,Nauru,166.9108008,-0.530581175,False,False,Other
+801,37239,Navlakhi,70.45245138,22.95724298,False,False,Other
+802,37129,Ndora,157.5560072,-8.390354426,False,False,Other
+803,37258,Neiafu,-173.9849551,-18.65204266,False,False,Other
+804,36174,Nelson,173.2760081,-41.26122281,False,False,Other
+805,36367,Nemrut Bay,26.93150481,38.75643773,False,True,Mediterranean
+806,36447,Nepoui,164.988589,-21.33362493,False,False,Other
+807,37119,New Amsterdam,-57.51924758,6.228603762,False,False,Other
+808,36144,New Bedford,-70.91210615,41.62842538,False,False,Other
+809,36171,New Haven,-72.89315049,41.27574662,False,False,Other
+810,37051,New Holland,-0.359116194,53.70359433,False,False,Other
+811,37240,New Mangalore,74.81887955,12.93776393,False,False,Other
+812,36193,New Orleans,-90.13086772,29.93003343,False,False,Other
+813,36201,New Plymouth,174.0315698,-39.0583807,False,False,Other
+814,36955,New Westminster,-122.9775675,49.17510525,False,False,Other
+815,36210,New York-New Jersey,-74.17942126,40.63298387,False,False,Other
+816,36296,Newcastle,151.7577471,-32.89445588,False,False,Other
+817,37055,Newport,-2.978991429,51.56168472,False,False,Other
+818,36249,Newport News,-76.43537098,36.9838661,False,False,Other
+819,37086,Nghe Tinh,105.762275,19.21524656,False,False,Other
+820,37117,Nice,7.284023851,43.69433071,False,True,Mediterranean
+821,37164,Nicholls Town,-78.02701829,25.1757543,False,False,Other
+822,36598,Niigata,139.1700329,37.96561578,False,False,Other
+823,36599,Niihama,133.2185304,33.95565623,False,False,Other
+824,36746,Ningbo,121.8818408,29.92076897,False,False,Other
+826,36315,Norfolk,-76.33049228,36.84962748,False,False,Other
+827,36345,Norrkoping,16.22569715,58.61788863,False,False,Other
+828,36541,El Sokhna,32.35392159,29.64742882,True,False,Red Sea
+829,36600,Noshiro,139.9967391,40.20511241,False,False,Other
+830,37262,Nouadhibou,-17.04643501,20.84893872,False,False,Other
+831,37264,Nouakchott,-16.0255999,17.99243027,False,False,Other
+832,36452,Noumea,166.4275632,-22.25280878,False,False,Other
+833,36692,Novorossiysk,37.8087215,44.72345598,False,False,Other
+834,36093,Nowshahr Port,51.50857211,36.65505162,False,False,Other
+835,36823,Nuevitas Bay,-77.22955586,21.55374735,False,False,Other
+836,37260,Nuku'alofa,-175.1811695,-21.13871037,False,False,Other
+837,36445,Nyborg,10.78688682,55.30151728,False,False,Other
+838,36350,Nynashamn,17.96255364,58.91643073,False,False,Other
+839,36339,Oakland,-122.3088942,37.80816366,False,False,Other
+840,37268,Ocho Rios,-77.11482411,18.40948489,False,False,Other
+841,36961,Odda,6.535188651,60.08969455,False,False,Other
+842,36450,Odense,10.4587983,55.44129887,False,False,Other
+843,37181,Odesa,30.73807121,46.50128328,False,False,Other
+844,36601,Ofunato,141.7291447,39.06317108,False,False,Other
+845,36801,Agioi Oil Terminal,23.07403802,37.9212018,False,True,Mediterranean
+846,36602,Oita,131.6858125,33.25922967,False,False,Other
+847,37265,Okaram,53.83628132,38.04736897,False,False,Other
+848,36490,Olbia,9.528682131,40.92711908,False,True,Mediterranean
+849,36472,Omisalj,14.53428637,45.21979684,False,True,Mediterranean
+850,36603,Onahama,140.8835241,36.93593683,False,False,Other
+851,37409,Onne,7.158459417,4.688025553,False,False,Other
+852,36604,Onoda,131.1684456,33.9749585,False,False,Other
+853,36605,Onomichi-Itozaki,133.2208673,34.41539534,False,False,Other
+854,36333,Onslow,115.0017981,-21.69639497,False,False,Other
+855,36769,Oostende,2.963311389,51.21860953,False,False,Other
+856,36286,Oran,-0.638375154,35.71085451,False,True,Mediterranean
+857,37146,Oranjestad,-62.98630044,17.47773288,False,False,Other
+858,36307,Ormoc,124.6025404,11.00605657,False,False,Other
+859,36809,Ormos Aliveriou,24.06395338,38.37512451,False,True,Mediterranean
+860,36515,Oro Bay,148.4939832,-8.897889322,False,False,Other
+861,36495,Ortona,14.41338054,42.35331653,False,True,Mediterranean
+862,36606,Osaka,135.4300262,34.6449306,False,False,Other
+863,36354,Smalandshamnar,16.4672202,57.26745879,False,False,Other
+864,36971,Oslo,10.74298651,59.89670372,False,False,Other
+866,36607,Otaru,141.0121456,43.20089912,False,False,Other
+867,37312,Oulu,25.42524624,64.99817095,False,False,Other
+868,36359,Oxelosund,17.12574089,58.67437856,False,False,Other
+869,36875,PLTU Semen Tonasa,119.5000805,-4.815964628,False,False,Other
+870,36453,Paagoumene,164.1813198,-20.49254527,False,False,Other
+871,37269,Oranjestad-Barcadera,-70.01342292,12.49781601,False,False,Other
+872,37273,Pago Pago Harbor,-170.6831834,-14.28001556,False,False,Other
+873,36998,Paita,-81.10649294,-5.081938312,False,False,Other
+874,37204,Paldiski,24.06453297,59.34784057,False,False,Other
+875,36876,Palembang,104.8251794,-2.986159534,False,False,Other
+876,36699,Palm Beach,-80.05581497,26.76801713,False,False,Other
+877,37275,Palmeira,-22.98364675,16.75446077,False,False,Other
+878,36725,Palua,-62.70946006,8.347348578,False,False,Other
+879,36703,Panama City,-85.66532945,30.1558205,False,False,Other
+881,36877,Panjang,105.3301717,-5.493013574,False,False,Other
+882,36929,Papeete,-149.5738771,-17.53199754,False,False,Other
+883,37241,Paradip,86.64892168,20.28045307,False,False,Other
+884,37286,Paramaribo,-55.15777475,5.784349723,False,False,Other
+885,36656,Paranagua,-48.51713504,-25.50523872,False,False,Other
+886,36878,Parepare,119.6260057,-4.002997065,False,False,Other
+887,37207,Parnu,24.49398768,58.39560686,False,False,Other
+888,36707,Pascagoula,-88.52197837,30.34688293,False,False,Other
+889,36813,Patras,21.72775773,38.24088918,False,True,Mediterranean
+890,37141,Payra,90.30570117,21.99789333,False,False,Other
+891,37366,Sandakan,118.0602551,5.805288589,False,False,Other
+892,37369,Pelabuhan Sungai Udang,102.1357975,2.263627014,False,False,Other
+893,36879,Pelabuhan Tanjung Wangi,114.3975522,-8.141007884,False,False,Other
+894,36880,PelabuhanRatuCoalPowerPlant,106.2464415,-6.953376613,False,False,Other
+896,37196,Pemba,40.48677495,-12.96679021,False,False,Other
+897,36088,Penglai,120.7289755,37.79885005,False,False,Other
+898,36380,Pepillo Salcedo (Manzanillo),-71.74342548,19.70628311,False,False,Other
+899,37058,Peterhead,-1.786873448,57.49317555,False,False,Other
+901,36712,Philadelphia,-75.1375391,39.90437717,False,False,Other
+902,37170,Philipsburg,-63.04526569,18.01164829,False,False,Other
+903,37087,Cai Mep,107.02606,10.57169836,False,False,Other
+904,36504,Phuket,98.40475093,7.823681372,False,False,Other
+905,36226,Pichilingue,-110.3307462,24.27059407,False,False,Other
+906,36252,Picton,174.0027603,-41.28305426,False,False,Other
+907,37242,Pipavav,71.46568355,20.90789389,False,False,Other
+908,36817,Piraeus,23.60374677,37.95244597,False,True,Mediterranean
+909,36364,Pitea,21.56056745,65.25667411,False,False,Other
+910,37288,Guayanilla,-66.74920125,17.99604873,False,False,Other
+912,36476,Ploce,17.43011303,43.04161041,False,True,Mediterranean
+913,37422,Montserrat,-62.22183849,16.70433595,False,False,Other
+914,37062,Plymouth,-4.155978733,50.37787084,False,False,Other
+915,37379,Pohang,129.4087348,36.03523852,False,False,Other
+916,37451,Point Fortin,-61.6896661,10.18175591,False,False,Other
+917,37452,Point Lisas,-61.48116584,10.39707382,False,False,Other
+918,36410,Point Murat,114.1385188,-21.95777415,False,False,Other
+919,37294,Point Noire,11.83585414,-4.785478217,False,False,Other
+920,36718,"Richmond, CA",-122.377093,37.92353428,False,False,Other
+921,37453,Pointe A Pierre,-61.45449435,10.32409682,False,False,Other
+922,37295,Pointe A Pitre,-61.5486927,16.23054802,False,False,Other
+923,36881,Pomalaa,121.5893849,-4.12903305,False,False,Other
+924,36414,Ponta Delgada,-25.66554762,37.73642531,False,False,Other
+925,36882,Pontianak,109.294324,0.006325197,False,False,Other
+926,37065,Poole,-1.990203839,50.71636883,False,False,Other
+927,37191,Pohnpei,158.2021926,6.979563879,False,False,Other
+928,36977,Porsgrunn,9.595305249,59.11512823,False,False,Other
+929,36645,Port Adelaide,138.5057187,-34.81039638,False,False,Other
+930,36765,Port Alma,150.8601122,-23.58481222,False,False,Other
+931,36960,Port Angeles,-123.454329,48.12879898,False,False,Other
+932,36722,Port Aransas,-97.07149676,27.84668269,False,False,Other
+933,36727,Port Arthur,-93.93104818,29.88170301,False,False,Other
+934,37093,Port Au Prince,-72.35783182,18.62806777,False,False,Other
+935,36964,Channel-Port aux Basques,-59.1410866,47.58178167,False,False,Other
+936,36966,Bayside Charlotte,-67.13762395,45.16295904,False,False,Other
+937,36776,Port Bonython,137.7693538,-32.98889339,False,False,Other
+938,36970,Port Cartier,-66.80000199,50.02986924,False,False,Other
+939,37120,Ajaccio,8.741036419,41.92388712,False,True,Mediterranean
+940,36793,Bell Bay,146.8571601,-41.12937261,False,False,Other
+941,36657,Port De Aracaju,-36.94053183,-10.82536946,False,False,Other
+942,37122,Caen,-0.291330056,49.22460845,False,False,Other
+943,37428,Port De Kribi,9.861209106,2.724930864,False,False,Other
+944,36658,Port De Salvador,-38.50530504,-12.95652543,False,False,Other
+945,37372,Port Dickson,101.7895789,2.549916819,False,False,Other
+946,36975,Port Dover,-80.09860633,42.80815077,False,False,Other
+948,37100,Port Elizabeth,25.62262529,-33.90336755,False,False,Other
+949,37270,Port Esquivel,-77.13154378,17.89281983,False,False,Other
+950,37297,Port Est,55.30742425,-20.93088407,False,False,Other
+951,36731,Port Everglades,-80.12439561,26.0810509,False,False,Other
+952,37367,Port Gentil,8.771981264,-0.686920225,False,False,Other
+953,36507,Port Giles,137.7600461,-35.0215595,False,False,Other
+954,37411,Port Harcourt,7.006065503,4.765986905,False,False,Other
+955,36637,Port Hedland,118.5643416,-20.33066003,False,False,Other
+956,36736,Port Hueneme,-119.2094451,34.15605249,False,False,Other
+958,37124,Port Jerome,0.532279573,49.48181288,False,False,Other
+959,36779,Port Kembla,150.8844854,-34.46209936,False,False,Other
+960,37375,Port Klang,101.3403063,2.972594826,False,False,Other
+961,37299,Kyaukpyu,93.68246844,19.36256828,False,False,Other
+962,36816,Port Latta,145.3820495,-40.85183205,False,False,Other
+963,36741,Port Lavaca,-96.54433242,28.6755734,False,False,Other
+964,36848,Port Lincoln,135.8701998,-34.72199883,False,False,Other
+965,37303,Port Louis,57.49585987,-20.14941789,False,False,Other
+966,36319,Lyttelton,172.7240293,-43.60674767,False,False,Other
+967,36416,Port Manatee,-82.55715768,27.63344969,False,False,Other
+969,36287,Skikda (Port Methanier),6.950761304,36.87271664,False,True,Mediterranean
+970,36516,Port Moresby,147.0845337,-9.400125206,False,False,Other
+971,36297,Port Nador,-2.923755551,35.28304917,False,True,Mediterranean
+972,37132,Noro,157.1989919,-8.228420496,False,False,Other
+973,37370,Port Owendo,9.499877013,0.297269824,False,False,Other
+974,36861,Port Pirie,138.0094962,-33.16703826,False,False,Other
+976,37127,Port Saint Louis Du Rhone,4.836492074,43.41140572,False,True,Mediterranean
+977,37305,Port Sudan,37.23334445,19.603933,True,False,Red Sea
+978,36693,Taman,36.67567465,45.14006257,False,False,Other
+979,37277,Port Vale Knights,-24.50354708,14.92112319,False,False,Other
+980,37410,Port Vila,168.3019318,-17.75583988,False,False,Other
+981,36950,Port Walcott,117.1656515,-20.60828612,False,False,Other
+982,37437,Port de Longoni,45.16784536,-12.72484002,False,False,Other
+983,37088,Can Tho,105.7023004,10.11224068,False,False,Other
+984,37436,Duqm,57.71736119,19.67066724,False,False,Other
+985,37130,Le Havre,0.209381547,49.47206132,False,False,Other
+986,37133,Rouen,1.043595854,49.3977546,False,False,Other
+988,37246,Port of Sohar,56.6127179,24.51168743,False,False,Other
+989,37454,Port of Spain,-61.52018429,10.65273439,False,False,Other
+990,37136,Port-De-Bouc,5.009200025,43.38879043,False,True,Mediterranean
+991,37139,Port-La-Nouvelle,3.054141069,43.02315902,False,True,Mediterranean
+992,36953,Portland,141.6171851,-38.35404187,False,False,Other
+993,36633,"Portland, OR",-122.7355059,45.59523874,False,False,Other
+994,37067,Portland Harbour,-2.437413367,50.57057977,False,False,Other
+995,36643,"Portland, ME",-70.26948213,43.63649354,False,False,Other
+996,36766,Portmouth,-70.78807027,43.09303064,False,False,Other
+997,36659,Porto Alegre,-51.21938045,-29.96645881,False,False,Other
+998,37280,Porto Da Praia,-23.4996856,14.91004982,False,False,Other
+999,36559,Leixoes,-8.697575118,41.19448451,False,False,Other
+1000,36660,Porto De Maceio,-35.72300929,-9.679541135,False,False,Other
+1001,36661,Fortaleza (Mucuripe),-38.4715357,-3.713436299,False,False,Other
+1002,36662,Porto De Suape,-34.97291034,-8.389473356,False,False,Other
+1003,36501,Chioggia,12.26985918,45.21278514,False,True,Mediterranean
+1004,36506,Ravenna,12.25275668,44.45944499,False,True,Mediterranean
+1005,36775,Porto Di Lido-Venezia,12.24239331,45.45052227,False,True,Mediterranean
+1006,36800,Malamocco,12.32719834,45.33112972,False,True,Mediterranean
+1007,36815,Oristano,8.560153432,39.8641519,False,True,Mediterranean
+1008,36830,Palermo,13.36777406,38.1302104,False,True,Mediterranean
+1009,37282,Porto Grande,-24.99565966,16.89422079,False,False,Other
+1010,36663,Porto Pecem,-38.80469227,-3.538117253,False,False,Other
+1011,36838,Porto Torres,8.359909225,40.83365381,False,True,Mediterranean
+1012,36664,Portocel,-40.05809138,-19.8395104,False,False,Other
+1013,36924,Piombino,10.54495084,42.93701819,False,True,Mediterranean
+1014,37069,Portsmouth Harbour,-1.107423076,50.80555434,False,False,Other
+1015,37314,Skoldvik,25.53603861,60.31212422,False,False,Other
+1016,36346,Poti,41.65710885,42.15927035,False,False,Other
+1017,36932,Pozzuoli,14.11641496,40.82286509,False,True,Mediterranean
+1018,36635,Praia da Vitoria,-27.05278213,38.71152974,False,False,Other
+1019,36780,Presque Isle,-87.39431636,46.56113916,False,False,Other
+1020,36694,Primorsk,28.73119074,60.33694122,False,False,Other
+1021,36805,Prince Rupert,-130.3377598,54.26668285,False,False,Other
+1022,36883,Probolinggo,113.4157124,-7.71711305,False,False,Other
+1023,36230,Puerto Progreso,-89.67539375,21.34384604,False,False,Other
+1024,36632,Providence,-71.38334181,41.78624139,False,False,Other
+1025,37151,Providenciales,-72.279852,21.74055089,False,False,Other
+1026,37003,Bayovar,-81.05847886,-5.801063431,False,False,Other
+1027,37052,Puerto Bolivar,-71.96257031,12.25028035,False,False,Other
+1028,37256,Puerto Bolivar,-79.99877388,-3.259294792,False,False,Other
+1029,36730,Puerto Cabello,-67.99547311,10.47252732,False,False,Other
+1030,37335,Puerto Cabezas,-83.38873222,14.0223709,False,False,Other
+1031,36755,Puerto Caldera,-70.82743332,-27.05151454,False,False,Other
+1032,37140,Puerto Caldera,-84.71585362,9.91248316,False,False,Other
+1033,37345,Puerto Castilla,-85.96831037,16.00713483,False,False,Other
+1034,36756,Puerto Chanaral,-70.64246834,-26.35566524,False,False,Other
+1035,36973,Colon,-79.87879174,9.373324629,False,False,Other
+1036,37349,Puerto Cortes,-87.94856446,15.84451204,False,False,Other
+1037,36978,Puerto Cristobal,-79.90654356,9.345538334,False,False,Other
+1038,36821,Bilbao,-3.045961217,43.34131008,False,False,Other
+1039,36834,Carboneras,-1.907726358,36.9694298,False,True,Mediterranean
+1040,37010,Chimbote,-78.58851611,-9.085460638,False,False,Other
+1041,36835,Garrucha,-1.817859986,37.18231033,False,True,Mediterranean
+1042,36381,Haina,-70.02213412,18.41384253,False,False,Other
+1043,37352,San Lorenzo (Henecan),-87.42549031,13.40229522,False,False,Other
+1044,36841,Pasajes,-1.908167738,43.31889411,False,False,Other
+1045,37015,Callao,-77.14023094,-12.04730879,False,False,Other
+1046,36845,Puerto Del Rosario,-13.85621562,28.49501101,False,False,Other
+1047,37020,Ilo,-71.35768762,-17.61873151,False,False,Other
+1048,37209,Bahia Blanca,-62.28346451,-38.78214152,False,False,Other
+1049,36735,Puerto La Cruz,-64.61485225,10.2308185,False,False,Other
+1050,37210,Madryn,-65.04440497,-42.72883466,False,False,Other
+1051,36738,Puerto Miranda,-71.53725434,10.76438625,False,False,Other
+1052,37142,Puerto Moin,-83.08925317,10.00152272,False,False,Other
+1053,36757,Puerto Montt,-72.97479783,-41.49309766,False,False,Other
+1054,37056,Puerto Nuevo,-74.21920934,11.05031925,False,False,Other
+1055,36385,Puerto Plata,-70.69821992,19.79999101,False,False,Other
+1056,36309,Puerto Princesa,118.7327548,9.736639064,False,False,Other
+1057,37309,Puerto Quetzal,-90.79003767,13.92640929,False,False,Other
+1058,36758,Puerto San Antonio,-71.61885508,-33.59324528,False,False,Other
+1059,37211,San Martin,-60.75037431,-32.65666374,False,False,Other
+1060,37290,Puerto Yabucoa,-65.84150836,18.04780668,False,False,Other
+1061,36884,Pulau Baai,102.2899162,-3.912624289,False,False,Other
+1062,37378,Penang,100.3899815,5.379749741,False,False,Other
+1063,36743,Punta Cardon,-70.22457685,11.63012884,False,False,Other
+1064,36342,Punta Lobitos,-78.17935366,-10.10231349,False,False,Other
+1065,37381,Busan,128.9385952,35.08955067,False,False,Other
+1066,36517,Put Put,152.6509937,-3.121438197,False,False,Other
+1067,37384,Pyeongtaek,126.7846279,36.97512759,False,False,Other
+1068,37248,Qalhat LNG Terminal,59.41585249,22.65195684,False,False,Other
+1069,36094,Qingdao,120.2226181,36.02677905,False,False,Other
+1070,36100,Dongjiakou,119.763278,35.60931763,False,False,Other
+1071,36107,Qinzhou,108.6383226,21.67876784,False,False,Other
+1072,36109,Qinhuangdao,119.6500066,39.92645539,False,False,Other
+1073,36112,Qiwei,120.6176242,31.99831756,False,False,Other
+1074,36119,Quanzhou,118.7030793,24.84610329,False,False,Other
+1075,36980,Quebec,-71.20615815,46.79533437,False,False,Other
+1077,37212,Quequen,-58.70710219,-38.57504499,False,False,Other
+1078,37089,Quy Nhon,109.2444482,13.7761055,False,False,Other
+1079,37315,Raahe,24.40747643,64.65804796,False,False,Other
+1080,36518,Rabaul,152.1653674,-4.203391372,False,False,Other
+1081,36912,Rabigh,39.05376029,22.63873353,True,False,Red Sea
+1082,36759,Rada De Arica,-70.32285519,-18.47334815,False,False,Other
+1083,36937,Vado Ligure,8.437281339,44.27052527,False,True,Mediterranean
+1084,37143,Brest,-4.460255696,48.38534559,False,False,Other
+1085,36457,Randers,10.05302321,56.45831688,False,False,Other
+1086,37301,Yangon,96.21277607,16.71604961,False,False,Other
+1088,36917,Ras Al Mishab,48.81709477,27.88827937,False,False,Other
+1089,36923,Ras Al-Khair,49.18719288,27.54005494,False,False,Other
+1090,37313,Ras Laffan,51.59049926,25.90850676,False,False,Other
+1091,36927,Ras Tanura,50.12291543,26.67168923,False,False,Other
+1092,37317,Rauma,21.46092763,61.12113289,False,False,Other
+1093,36770,Rayong,101.3121055,12.65890283,False,False,Other
+1094,36665,Recife,-34.86850748,-8.050103675,False,False,Other
+1095,36695,Ust-Luga,28.40566475,59.68266556,False,False,Other
+1096,36392,Rethymnon,24.48015039,35.37005169,False,True,Mediterranean
+1098,36141,Reykjavik,-21.84320935,64.16372639,False,False,Other
+1099,37101,Richards Bay,32.03937272,-28.79239882,False,False,Other
+1100,37376,Riga,24.08662097,57.01806495,False,False,Other
+1101,36481,Rijeka,14.4314315,45.32801535,False,True,Mediterranean
+1102,37272,Rio Bueno,-77.43323066,18.46316958,False,False,Other
+1103,36666,Rio De Janeiro,-43.19949003,-22.88267673,False,False,Other
+1104,36667,Rio Grande,-52.10246586,-32.08860546,False,False,Other
+1105,36124,Rizhao,119.5325575,35.34890965,False,False,Other
+1106,37320,Road Harbor,-64.60402002,18.42260523,False,False,Other
+1107,36982,Rorvik,11.28243829,64.85936906,False,False,Other
+1108,37213,Rosario,-60.57348089,-33.04856538,False,False,Other
+1109,36233,Rosarito,-117.0700294,32.37533608,False,False,Other
+1110,37321,Roseau,-61.38909145,15.3119678,False,False,Other
+1111,37444,Rostock,12.11018087,54.13941739,False,False,Other
+1112,36696,Rostov-Na-Donu,39.67937527,47.19478382,False,False,Other
+1113,37322,Rota,145.1338618,14.13525179,False,False,Other
+1114,36217,Rotterdam,4.215144967,51.92228121,False,False,Other
+1115,36651,Detroit,-83.12895689,42.28431795,False,False,Other
+1116,36608,Rumoi,141.6401697,43.95875013,False,False,Other
+1117,37316,Al Ruwais,51.20530511,26.14559103,False,False,Other
+1118,36300,Safi,-9.246595804,32.308167,False,False,Other
+1119,36609,Saganoseki,131.8752029,33.25466589,False,False,Other
+1120,36857,Sagunto,-0.223272004,39.64480991,False,True,Mediterranean
+1123,37405,Saint-Laurent-du-Maroni,-54.03546538,5.494341708,False,False,Other
+1124,37147,Saint-Malo,-2.017868311,48.64519607,False,False,Other
+1125,37095,Saint-Marc,-72.70279036,19.10948777,False,False,Other
+1126,37323,Saipan,145.7349106,15.22514305,False,False,Other
+1127,36610,Sakai,133.2326172,35.53273365,False,False,Other
+1128,36611,Sakai-Semboku,135.4223815,34.5578402,False,False,Other
+1129,36612,Sakaide,133.8496122,34.34045119,False,False,Other
+1130,36613,Sakata,139.8219174,38.94531105,False,False,Other
+1131,37284,Sal Rei,-22.92482194,16.17932575,False,False,Other
+1132,36375,Salaverry,-78.98129178,-8.22602573,False,False,Other
+1133,37102,Saldanha Bay,18.00771256,-32.99778093,False,False,Other
+1135,36946,Salerno,14.74602948,40.67414577,False,True,Mediterranean
+1136,36237,Salina Cruz,-95.18846509,16.19017688,False,False,Other
+1137,36885,Samarinda,117.1922256,-0.551281498,False,False,Other
+1138,36886,Sampit,112.9748253,-2.50712718,False,False,Other
+1139,36370,Samsun,36.41526479,41.26087063,False,False,Other
+1140,36808,San Diego,-117.1471772,32.68538625,False,False,Other
+1141,36832,San Francisco,-122.3870814,37.75519022,False,False,Other
+1142,36111,San Giorgio,13.22900917,45.78711073,False,True,Mediterranean
+1143,37292,San Juan,-66.1159749,18.43781552,False,False,Other
+1144,36241,San Miguel De Cozumel,-87.13206904,20.57479256,False,False,Other
+1145,37214,San Nicolas,-60.12831101,-33.39126531,False,False,Other
+1146,36131,San Pedro,-6.618654452,4.744742838,False,False,Other
+1147,36389,San Pedro De Macoris,-69.31037894,18.44604634,False,False,Other
+1148,36987,Sandnessjoen,12.65364034,66.02360624,False,False,Other
+1149,36858,Sandusky,-82.72983385,41.45831439,False,False,Other
+1150,36697,Saint Petersburg,30.11218353,59.89971977,False,False,Other
+1151,36145,Sanshandaocun,119.9564727,37.41485613,False,False,Other
+1152,37022,Santa Cruz De La Palma,-17.76700891,28.67612458,False,False,Other
+1153,37026,Santa Cruz De Tenerife,-16.23572334,28.47777935,False,False,Other
+1154,37059,Santa Marta,-74.21500894,11.25145763,False,False,Other
+1155,37030,Santander,-3.821288327,43.42618793,False,False,Other
+1156,36850,Santiago De Cuba,-75.85638962,20.01383068,False,False,Other
+1158,36395,Santo Domingo,-69.88004306,18.47043993,False,False,Other
+1159,37311,Puerto Barrios,-88.60823053,15.70940032,False,False,Other
+1160,36668,Santos,-46.33656353,-23.91706787,False,False,Other
+1161,36669,Sao Francisco,-48.62047395,-26.210395,False,False,Other
+1162,36671,Sao Sebastiao,-45.40625029,-23.8024977,False,False,Other
+1163,37325,Sao Tome,6.652341024,0.352160125,False,False,Other
+1164,37382,Port of Sabah,116.1258948,6.074811315,False,False,Other
+1165,37413,Sapele,5.647356031,5.921430709,False,False,Other
+1166,36985,Sarnia,-82.41332422,42.95496401,False,False,Other
+1167,36160,Sarroch Oil Terminal,9.013000658,39.08586095,False,True,Mediterranean
+1168,37445,Sassnitz,13.58980771,54.4854516,False,False,Other
+1169,36991,Sauda,6.360780684,59.64619296,False,False,Other
+1170,36948,Savannah,-81.10052022,32.10402454,False,False,Other
+1171,36178,Savona,8.493827276,44.31020779,False,True,Mediterranean
+1172,37307,Suakin,37.34948178,19.1159604,True,False,Red Sea
+1173,37160,Saida,35.39507828,33.60355327,False,True,Mediterranean
+1174,36954,Searsport,-68.90260152,44.45613077,False,False,Other
+1175,36959,Seattle,-122.3457616,47.57185015,False,False,Other
+1176,37135,Seghe,157.9341434,-8.58688616,False,False,Other
+1177,37326,Sekondi,-1.702414171,4.938594581,False,False,Other
+1178,36887,Batu Ampar (Sekupang),103.9555474,1.130810535,False,False,Other
+1179,36888,Semarang (Tanjung Emas),110.4241286,-6.949628052,False,False,Other
+1180,36614,Sendai-Shiogama,141.0275541,38.28471956,False,False,Other
+1181,36990,Sept Iles,-66.41080854,50.17802481,False,False,Other
+1182,37329,Serangoon Harbor,104.0345309,1.358261773,False,False,Other
+1183,37150,Sete,3.727373723,43.41579621,False,True,Mediterranean
+1184,36650,Setubal,-8.842115098,38.49997283,False,False,Other
+1185,37035,Seville,-5.994782412,37.31910604,False,False,Other
+1186,36698,Shala Pristan,35.97607785,61.81211745,False,False,Other
+1187,36147,Shantou,116.6032633,23.39769643,False,False,Other
+1188,36149,Shanghai (Pudong),121.6441968,31.19179536,False,False,Other
+1189,36151,Shekou (Shenzhen),113.8103377,22.58146762,False,False,Other
+1190,36615,Shibushi,131.0670993,31.42327287,False,False,Other
+1191,36153,Shidao Newport,122.4025344,36.88099953,False,False,Other
+1192,36155,Shijing Longxiang,118.4382757,24.6609656,False,False,Other
+1193,36616,Shimizu,138.5038458,35.02052569,False,False,Other
+1194,37070,Shoreham Harbour,-0.22507695,50.82917772,False,False,Other
+1195,36157,Shougang Jingtang,118.4754927,39.00686524,False,False,Other
+1196,36177,Shui Dong,111.0730326,21.47648316,False,False,Other
+1197,36786,Laem Chabang,100.8999916,13.0887337,False,False,Other
+1198,36083,Sibolga,98.78171534,1.734969159,False,False,Other
+1199,37243,Sikka,69.80786454,22.36483725,False,False,Other
+1200,36768,Sines,-8.83041637,37.95680932,False,False,Other
+1201,37330,Singapore,103.7074816,1.271989257,False,False,Other
+1202,37271,Sint Nicolaas Baai,-69.90619664,12.43187931,False,False,Other
+1203,37171,Sitrah,50.66794163,26.18935646,False,False,Other
+1204,36462,Skagen,10.59426563,57.71782148,False,False,Other
+1205,36368,Skelleftehamn,21.26605932,64.67469283,False,False,Other
+1206,36863,Skhira,10.1445815,34.33734226,False,True,Mediterranean
+1207,36372,Skutskar,17.39737787,60.64852582,False,False,Other
+1208,36999,Slagentangen,10.51438098,59.31819836,False,False,Other
+1209,36377,Sodertalje,17.61919114,59.24029018,False,False,Other
+1210,36386,Solvesborg,14.57945022,56.03921167,False,False,Other
+1211,36807,Songkhla,100.5712733,7.228638224,False,False,Other
+1212,36394,Souda (Chania),24.06744474,35.5125421,False,True,Mediterranean
+1213,37024,Sousse,10.64508158,35.82451281,False,True,Mediterranean
+1214,36963,South Louisiana,-90.86781072,30.12379526,False,False,Other
+1216,37072,Southampton,-1.429531609,50.90206161,False,False,Other
+1217,37395,Soyo Angola LNG Terminal,12.33723744,-6.122821698,False,False,Other
+1218,36487,Split,16.45697144,43.53156754,False,True,Mediterranean
+1219,36995,Saint John,-66.03688907,45.2723998,False,False,Other
+1220,37000,Saint John's,-52.70436538,47.56031799,False,False,Other
+1221,37331,Port of Saint John's,-61.85103052,17.12392658,False,False,Other
+1222,37153,St Nazaire,-2.203072872,47.28306049,False,False,Other
+1223,37332,Saint George's,-61.7479609,12.04075574,False,False,Other
+1224,36092,Stagen,116.1224426,-3.279758294,False,False,Other
+1225,37004,Stavanger,5.726419355,58.94526233,False,False,Other
+1226,37009,Steinkjer,11.3360945,64.00404595,False,False,Other
+1227,36388,Stenungsund,11.82042199,58.08521924,False,False,Other
+1228,36391,Stockholm,18.10598896,59.32920519,False,False,Other
+1229,36967,Stockton,-121.3108829,37.94796903,False,False,Other
+1230,36399,Stora Jatterson,16.54645435,57.09271571,False,False,Other
+1231,37011,Stura,4.86580481,60.59355708,False,False,Other
+1232,36311,Subic Bay,120.2913574,14.80314981,False,False,Other
+1234,37075,Sunderland,-1.361674386,54.91039934,False,False,Other
+1235,36401,Sundsvall,17.3748299,62.39638003,False,False,Other
+1236,36972,Duluth,-92.09100101,46.71928735,False,False,Other
+1237,36103,Tanjung Perak,112.7216675,-7.200873409,False,False,Other
+1238,36313,Surigao City,125.4545559,9.815652287,False,False,Other
+1239,36617,Susaki,133.2915767,33.39265719,False,False,Other
+1240,37364,Suva,178.4249763,-18.11693144,False,False,Other
+1241,36976,Swanport,-146.3836034,61.08345856,False,False,Other
+1242,37108,Swinoujscie,14.27525427,53.90299121,False,False,Other
+1243,36958,Sydney,151.1856172,-33.85321045,False,False,Other
+1245,36983,Sydney,-60.21659641,46.17600891,False,False,Other
+1246,37109,Szczecin,14.5872664,53.43782148,False,False,Other
+1247,36618,Tachibana,134.6514005,33.87071976,False,False,Other
+1248,36988,Tacoma,-122.3912123,47.2535658,False,False,Other
+1249,36183,Taganrog,38.95006857,47.20266132,False,False,Other
+1250,36619,Tagonoura,138.6940491,35.14338652,False,False,Other
+1252,37125,Taichung,120.5049668,24.25457118,False,False,Other
+1253,36185,Suzhou (Taicang),121.137616,31.68751575,False,False,Other
+1254,36620,Takamatsu,134.0681264,34.35580893,False,False,Other
+1255,37327,Takoradi,-1.741934421,4.891730059,False,False,Other
+1256,36621,Takuma,133.6784882,34.23252565,False,False,Other
+1257,36412,Talara,-81.28140118,-4.581080585,False,False,Other
+1258,37336,Tallinn,24.71265827,59.44859983,False,False,Other
+1259,36993,Tampa,-82.41979139,27.89834075,False,False,Other
+1260,36245,Tampico,-97.82483356,22.24980975,False,False,Other
+1261,37128,Taipei,121.3807189,25.15663144,False,False,Other
+1262,36110,Tanah Merah,116.1567239,-1.820176741,False,False,Other
+1263,37016,Tananger (Risavika),5.591875675,58.92416802,False,False,Other
+1265,36302,Tangier-Mediterranean,-5.511023901,35.87985242,False,True,Mediterranean
+1266,36189,Tangshan (Jingtang),119.0212469,39.23528919,False,False,Other
+1267,36120,Tanjung Benete,116.7448775,-8.901785947,False,False,Other
+1268,36127,Tanjung Geren,105.9991515,-5.963722374,False,False,Other
+1269,37385,Tanjung Pelepas,103.5464032,1.349982803,False,False,Other
+1270,36191,Tanjung Sangata,117.6428356,0.534994857,False,False,Other
+1271,36543,Tanjung Sekong,106.0153659,-5.905540925,False,False,Other
+1272,36550,Tanjung Redeb,117.5010746,2.165959622,False,False,Other
+1273,36555,Tanjunguban,104.2025609,1.055761709,False,False,Other
+1274,37163,Tripoli,35.82667304,34.45398765,False,True,Mediterranean
+1275,36205,Taranto,17.19039046,40.50043567,False,True,Mediterranean
+1276,37183,Betio (Tarawa),172.9338362,1.363509834,False,False,Other
+1277,37039,Tarragona,1.202306235,41.10257906,False,True,Mediterranean
+1278,36344,Tauranga,176.1846333,-37.66048847,False,False,Other
+1279,37078,Teesport,-1.149996819,54.60371827,False,False,Other
+1280,36374,Tekirdag,27.48687073,40.93188863,False,False,Other
+1281,36196,Teluk Bayur,100.3880034,-1.021178175,False,False,Other
+1282,37328,Tema,0.000789623,5.626168215,False,False,Other
+1283,36549,Temryuk,37.3761941,45.32418556,False,False,Other
+1284,36234,Terneuzen,3.813210078,51.31267679,False,False,Other
+1285,36997,Texas City,-94.91276462,29.37581007,False,False,Other
+1286,37388,Tg Mani,111.3371532,2.150721317,False,False,Other
+1287,36214,Tg. Sorong,131.2494015,-0.876728719,False,False,Other
+1288,36824,Thathong,99.36651889,9.17586433,False,False,Other
+1289,37080,Thamesport,0.685666354,51.43787633,False,False,Other
+1290,36337,Thamshamm,9.852052612,63.31399096,False,False,Other
+1291,37090,Saigon,106.766152,10.73624058,False,False,Other
+1293,36397,Thessaloniki,22.90726579,40.64127027,False,True,Mediterranean
+1294,36965,Thevenard,133.64844,-32.14851384,False,False,Other
+1295,37005,Thunder Bay,-89.24340302,48.3841793,False,False,Other
+1296,36467,Thyboron,8.222266954,56.689866,False,False,Other
+1297,36192,Tianjin Xin Gang,117.7336149,38.9397259,False,False,Other
+1298,37081,Tilbury,0.34246757,51.45852614,False,False,Other
+1299,36701,Timaru,171.2560995,-44.38543068,False,False,Other
+1300,37324,Tinian,145.6203032,14.96507238,False,False,Other
+1301,36369,Toamasina,49.4263411,-18.15789697,False,False,Other
+1302,36760,Tocopilla,-70.21203912,-22.09465265,False,False,Other
+1303,36622,Tokachi,143.3231052,42.29889363,False,False,Other
+1304,36623,Tokuyama,131.7828868,34.03990671,False,False,Other
+1305,36624,Tokyo,139.7925781,35.60607114,False,False,Other
+1306,37002,Toledo,-83.46756215,41.679919,False,False,Other
+1307,36373,Tulear (Toliara),43.66993419,-23.37321861,False,False,Other
+1308,36625,Tomakomai,141.723129,42.63752185,False,False,Other
+1309,37387,Donghae,129.1384589,37.4880914,False,False,Other
+1310,36248,Topolobampo,-109.055862,25.58916703,False,False,Other
+1311,37319,Tornio,24.17036226,65.76808593,False,False,Other
+1312,37008,Toronto,-79.39048026,43.65153488,False,False,Other
+1313,36383,Toros Gubre,35.99101068,36.92590404,False,True,Mediterranean
+1314,37043,Torrevieja,-0.696812944,37.97481074,False,True,Mediterranean
+1315,36969,Townsville,146.8364116,-19.25646588,False,False,Other
+1316,36400,Trabzon,39.74137416,41.00369412,False,False,Other
+1317,36403,Trelleborg,13.15260406,55.37010002,False,False,Other
+1318,36227,Trieste,13.7898372,45.62262646,False,True,Mediterranean
+1319,37179,Trincomalee,81.1988085,8.562149056,False,False,Other
+1320,37014,Trois Rivieres,-72.55306824,46.33296537,False,False,Other
+1321,36355,Tromso,18.99273463,69.67410683,False,False,Other
+1322,36390,Trondheim,10.38391213,63.43889993,False,False,Other
+1323,36406,Tsingeli,22.85294808,39.16431643,False,True,Mediterranean
+1324,36626,Tsukumi,131.8599519,33.08238663,False,False,Other
+1325,36082,Tsuruga,136.0706107,35.66719379,False,False,Other
+1326,36554,Tuapse,39.08508651,44.09933265,False,False,Other
+1327,36240,Tuban,111.9012587,-6.80448666,False,False,Other
+1328,36672,Tubarao,-40.2378754,-20.25882714,False,False,Other
+1329,37028,Tunis,10.28334439,36.80638815,False,True,Mediterranean
+1330,37267,Turkmenbashi Port,53.00617704,40.00960239,False,False,Other
+1331,37244,V. O. Chidambaranar (Tuticorin),78.18889725,8.765928225,False,False,Other
+1332,36264,Tuxpan,-97.33341544,20.95612428,False,False,Other
+1333,37006,Two Harbors,-91.39263596,47.20061114,False,False,Other
+1334,36087,Tynemouth,-1.475073161,54.98616295,False,False,Other
+1335,36085,Ube,131.2131838,33.94487467,False,False,Other
+1336,36256,Makassar,119.4168045,-5.11187581,False,False,Other
+1337,36892,Uleelheue,95.52598222,5.59637662,False,False,Other
+1338,37390,Ulsan,129.3780838,35.48647294,False,False,Other
+1339,36405,Umea Hamn,20.33709393,63.69509074,False,False,Other
+1340,36156,Umm al Qaiwain,55.58024004,25.58810902,False,False,Other
+1341,36161,Umm Qasr,47.90182168,30.1137845,False,False,Other
+1342,37318,Doha-Umm Said,51.56713164,24.96358831,False,False,Other
+1343,36091,Uno,133.9734693,34.56607811,False,False,Other
+1344,36938,Uturoa,-151.440829,-16.73103838,False,False,Other
+1345,36095,Uwajima,132.5502829,33.2210061,False,False,Other
+1346,37094,Vaasa,21.56159548,63.08748865,False,False,Other
+1348,37047,Valencia,-0.322345205,39.44220953,False,True,Mediterranean
+1349,37423,Valletta,14.49900138,35.87751281,False,True,Mediterranean
+1350,37019,Vancouver,-123.0289044,49.28996399,False,False,Other
+1351,37013,Vancouver,-122.7274124,45.63802271,False,False,Other
+1352,36519,Vanimo,141.2970327,-2.68011134,False,False,Other
+1353,36407,Varberg,12.24396958,57.11530681,False,False,Other
+1354,37097,Varkaus,27.90646723,62.31449887,False,False,Other
+1355,37220,Varna,27.90808003,43.19226667,False,False,Other
+1356,36435,Vasteras,16.51549534,59.59426145,False,False,Other
+1357,37380,Ventspils,21.57705747,57.40540164,False,False,Other
+1358,36266,Veracruz,-96.15433676,19.22121795,False,False,Other
+1360,37391,Victoria,115.2377077,5.25942875,False,False,Other
+1361,37333,Victoria,55.46227513,-4.622741734,False,False,Other
+1362,37104,Vieux Fort,-60.95298317,13.72190274,False,False,Other
+1363,37050,Vigo,-8.723487947,42.24149326,False,False,Other
+1364,36417,Vikanes,5.549629791,60.70621174,False,False,Other
+1365,37054,Villagarcia De Arosa,-8.778904461,42.59628594,False,False,Other
+1366,36316,Villanueva,124.7600253,8.607068203,False,False,Other
+1367,37245,Visakhapatnam,83.23140922,17.65545047,False,False,Other
+1368,36673,Vitoria,-40.33140066,-20.32616721,False,False,Other
+1369,36203,Vladivostok,131.8967883,43.09088665,False,False,Other
+1370,36258,Vlissingen,3.695779737,51.4561153,False,False,Other
+1371,37434,Vlora,19.46680195,40.4627,False,True,Mediterranean
+1372,36458,Voh,164.6829908,-21.01103527,False,False,Other
+1373,36436,Volos,22.95374679,39.35448209,False,True,Mediterranean
+1374,36232,Vostochnyy,133.0528358,42.73190378,False,False,Other
+1375,37091,Vung Tau,107.0917354,10.39088089,False,False,Other
+1376,36253,Vyborg,28.73659691,60.70438213,False,False,Other
+1377,36897,Waingapu,120.2494941,-9.639093157,False,False,Other
+1378,36099,Kitakyushu (Wakamatsu),130.8126336,33.91060335,False,False,Other
+1379,36104,Wakayama-Shimotsu,135.1334894,34.18417973,False,False,Other
+1380,36974,Wallaroo,137.619583,-33.9300709,False,False,Other
+1381,37404,Walvis Bay,14.48950621,-22.95358268,False,False,Other
+1382,37356,Warren Point,-6.264554426,54.10329186,False,False,Other
+1383,37416,Warri,5.721271738,5.516631504,False,False,Other
+1384,37359,Waterford,-7.040144357,52.26732278,False,False,Other
+1385,36195,Weifang Port,119.0414526,37.26008605,False,False,Other
+1386,36204,Weihai,122.2123773,37.45036229,False,False,Other
+1387,36979,Weipa,141.8764767,-12.6538801,False,False,Other
+1388,36706,Wellington,174.8304738,-41.25688929,False,False,Other
+1390,36209,Wenzhou,120.9135209,28.0006769,False,False,Other
+1391,36981,Western Port,145.2124934,-38.30737612,False,False,Other
+1392,36520,Wewak Harbor,143.6447385,-3.570755554,False,False,Other
+1393,36711,Marsden Point,174.488189,-35.84238338,False,False,Other
+1395,36986,Whyalla,137.5902021,-33.00851704,False,False,Other
+1396,37446,Wilhelmshaven,8.124443685,53.58031398,False,False,Other
+1397,37218,Willemstad,-68.93000054,12.12376332,False,False,Other
+1398,37018,"Wilmington, DE",-75.52165536,39.70485674,False,False,Other
+1399,36347,"Wilmington, NC",-77.95014843,34.20514713,False,False,Other
+1400,36098,Wisbech,0.154648333,52.66901607,False,False,Other
+1401,37447,Wismar,11.45383655,53.90490174,False,False,Other
+1402,36106,Workington,-3.56319396,54.65091454,False,False,Other
+1403,36212,Xiagong,119.7215338,26.56552028,False,False,Other
+1404,36216,Xiamen,118.0205536,24.46593394,False,False,Other
+1405,36219,Xiuyu,118.9870449,25.16527891,False,False,Other
+1406,36402,Yakacik,36.20476888,36.71363081,False,True,Mediterranean
+1407,36404,Yalova,29.45337059,40.70423723,False,False,Other
+1408,36934,Yanbu,38.07030618,24.07715154,True,False,Red Sea
+1409,36225,Yangpu,109.1758947,19.7673758,False,False,Other
+1410,36229,Yantai,121.4106202,37.55733184,False,False,Other
+1411,36113,Yatsushiro,130.5536759,32.52343634,False,False,Other
+1412,36116,Yawatahama,132.4170745,33.45700083,False,False,Other
+1413,36893,Yeysk,38.27383154,46.72761087,False,False,Other
+1414,36236,Yantian,114.2935158,22.58487742,False,False,Other
+1415,36239,Yingkou,122.0429706,40.72688954,False,False,Other
+1416,36118,Yokkaichi,136.6563083,34.97134904,False,False,Other
+1417,36126,Yokohama,139.6688123,35.42755553,False,False,Other
+1418,36128,Yokosuka,139.6535592,35.32099664,False,False,Other
+1419,37184,Pivdennyi,31.01805742,46.63334721,False,False,Other
+1420,36328,Zamboanga,122.0605671,6.908366515,False,False,Other
+1421,37399,Zanzibar,39.19253473,-6.156445914,False,False,Other
+1422,37215,Zarate,-59.10228422,-34.03111542,False,False,Other
+1423,37031,Zarzis,11.11418322,33.48197839,False,True,Mediterranean
+1424,36771,Zeebrugge,3.212225359,51.32626774,False,False,Other
+1425,36243,Suzhou (Zhangjiagang),120.4288102,31.97462356,False,False,Other
+1426,36247,Zhanjiang,110.4084103,21.21212795,False,False,Other
+1427,36250,Zhapu,121.1568835,30.63688515,False,False,Other
+1428,36257,Zhouliwang,121.0829932,37.70154909,False,False,Other
+1429,36260,Zhoushan,122.1008368,30.05635032,False,False,Other
+1430,36408,Zonguldak,31.87063822,41.50089364,False,False,Other
+1431,36175,Palma de Mallorca,2.632705972,39.55412038,False,True,Mediterranean
+1432,36761,Punta Arenas,-70.86785154,-53.13033106,False,False,Other
+2001,37460,Izmail,28.809837102212,45.3361036815363,False,False,Other
+2002,37461,Reni,28.2901221207608,45.4240515296119,False,False,Other
+2003,37462,Olvia,31.9543977064548,46.8100467793335,False,False,Other
+2004,37463,Kherson,32.5989873359488,46.6179021362684,False,False,Other
+2005,37464,Giurgiulesti Port,28.206595262686,45.4707205964173,False,False,Other
+2006,37465,Tulcea,28.7886705598508,45.1920103931536,False,False,Other
+2007,37466,Galati,28.0734618468282,45.4379403448606,False,False,Other
+2008,37467,Romportmet,28.0203945312693,45.3953256724457,False,False,Other
+2009,37468,Braila,27.9871222166606,45.2824621701414,False,False,Other
+2010,37469,Azov,39.3816632115377,47.1194455879615,False,False,Other
+2011,37470,Otago,170.590031129251,-45.8476195945422,False,False,Other
+2012,37471,Khalifa Bin Salman,50.6789666064565,26.2546428806082,False,False,Other
+2013,37472,Puerto Limon,-83.0245088550091,9.98826473647318,False,False,Other
+2014,37473,Holyhead,-4.62866147589909,53.3181889475652,False,False,Other
+2015,37474,Trapani,12.5073974867508,38.0113167053456,False,True,Mediterranean
+2016,37475,Eilat,34.9422234742842,29.5318039070984,True,False,Red Sea
+2017,37476,Moji,130.985351393628,33.9568605158736,False,False,Other
+2018,37477,Ronne,14.6904805769816,55.0927407885952,False,False,Other
+2019,37478,Dongguan,113.584833339607,22.8895469826739,False,False,Other
+2020,37479,Nanjing,119.050359343128,32.1959101173504,False,False,Other
+2021,37480,Jiaxing,121.270628815618,30.6878561089801,False,False,Other
+2022,37481,Rosslare,-6.33909785766805,52.2543483480501,False,False,Other
+2024,37483,Larne,-5.79205088381862,54.8448615116484,False,False,Other
+2025,37484,Khalifa Port,54.6931452546069,24.8063011338021,False,False,Other
+2026,37485,Hamad Port,51.6189139089543,25.0199084210527,False,False,Other
+2027,37486,Shanghai (Yangshan),122.074785341805,30.6150855074278,False,False,Other
+2028,37487,Mawan,113.873818471647,22.4789636055732,False,False,Other
+2029,37488,Dachan Bay,113.85636713537,22.546940821745,False,False,Other
+2030,37489,Qianhai Bay,113.871572497511,22.5172621132649,False,False,Other
+2031,37490,King Abdullah Port,39.0951887006265,22.5180255857748,True,False,Red Sea
+2032,37491,Posorja,-80.2479460324887,-2.69339409519944,False,False,Other
+2033,37492,Port of Yeosu,127.760942471547,34.7505094880521,False,False,Other
+2034,37493,Yarimca,29.7488694654866,40.7608107893611,False,False,Other
+2035,37494,Itapoa,-48.6043273827437,-26.1828954289828,False,False,Other
+2036,37495,Siam Seaport,100.889379400773,13.1198552915062,False,False,Other
+2037,37496,Diliskelesi,29.5283064825096,40.7678043374208,False,False,Other
+2038,37497,Kattupalli,80.3478454189246,13.3028360623488,False,False,Other
+2039,37498,Hazira,72.646256828019,21.0867418434348,False,False,Other
+2040,37499,Naha,127.66954585426,26.2326412690527,False,False,Other
+2041,37500,Omaezaki,138.219962363022,34.6250476792131,False,False,Other
+2042,37501,Chu Lai,108.639054619355,15.4738614798003,False,False,Other
+2043,37502,Borusan,29.0881976177508,40.4131247962243,False,False,Other
+2044,37503,El Dekheila,29.8103749314518,31.14295533289,False,True,Mediterranean
+2045,37504,Porto de Itaguai,-43.8183637077484,-22.9363023408376,False,False,Other
+2046,37505,Vila Do Conde,-48.7345342973385,-1.53781657469435,False,False,Other
+2047,37506,Rades (La Goulette),10.2984800220361,36.8146759471096,False,True,Mediterranean
+2048,37507,Almirante,-82.3897241224871,9.28642792699186,False,False,Other
+2049,37508,Ambarli,28.6729728083661,40.965797949643,False,False,Other
+2050,37509,Angra Dos Reis,-44.3144741630998,-23.0128503762572,False,False,Other
+2051,37510,Cam Pha,107.371424851142,21.0502255319232,False,False,Other
+2052,37511,Cape Flattery,145.339482781973,-14.9730575833507,False,False,Other
+2053,37512,Chicago,-87.5624950701724,41.6822313735937,False,False,Other
+2054,37513,Coquimbo,-71.3314143801603,-29.9500494383848,False,False,Other
+2055,37514,Iloilo,122.59006959958,10.7085785079489,False,False,Other
+2056,37515,Karumba,140.832039903067,-17.4908860977605,False,False,Other
+2057,37516,Hibikinada,130.795011704055,33.941937840797,False,False,Other
+2059,37518,Melilla,-2.93050098948725,35.2868620535435,False,True,Mediterranean
+2060,37519,Mina Salman,50.6100103379679,26.1915358163903,False,False,Other
+2061,37520,Mourilyan,146.122146080819,-17.6000425684945,False,False,Other
+2062,37521,Nanaimo,-123.926189514121,49.1617229180209,False,False,Other
+2063,37522,Ngqura,25.6944148119478,-33.8069513827286,False,False,Other
+2064,37523,Nordenham,8.50507620214729,53.4979311862011,False,False,Other
+2065,37524,Okrika,7.08654006264632,4.72272091472972,False,False,Other
+2066,37525,Port of Virginia,-76.3200234036896,36.9364539978554,False,False,Other
+2067,37526,Shuaiba,48.1670519806477,29.0394783129701,False,False,Other
+2068,37527,Stralsund,13.1068211619353,54.3053792428804,False,False,Other
+2069,37528,Sullom Voe,-1.28282481532811,60.4544256661783,False,False,Other
+2070,37529,Wallhamn,11.7024164015154,58.011733063392,False,False,Other
+2072,37531,Port of Skadovsk,32.9115025917419,46.1058683253467,False,False,Other
+2073,37532,Kismayo,42.54931257818,-0.373401277064594,False,False,Other
+2074,37533,Jazan,42.5430314066133,16.8797436617626,True,False,Red Sea
+2075,37534,Orkney,-2.96908937022578,58.9919835061103,False,False,Other
+2076,37535,Escravos (Oil Terminal),5.19640769993147,5.61400785901825,False,False,Other
+2077,37536,Bilhorod-Dnistrovskyi,30.3750211015391,46.1804036974437,False,False,Other
+2078,37537,Alexandroupoli,25.887359441583,40.8403616309158,False,True,Mediterranean
+2080,37539,Ringgi,157.111182514454,-8.12224498693555,False,False,Other
+2081,37540,Savusavu,179.334325122034,-16.7759189322337,False,False,Other
+2082,37541,Nabouwalu,178.660563505589,-16.9405230422117,False,False,Other
+2083,37542,Lughughi,160.081157490295,-11.6236126215107,False,False,Other
+2084,37543,Rennell Island,160.299320283363,-11.6848509209843,False,False,Other
+2085,37544,Cat Lai (Saigon New Port),106.802314203887,10.7683557993276,False,False,Other
+2086,37545,Cherbourg,-1.61847914589287,49.655379095774,False,False,Other
+2087,37546,Dundee,-2.94450417948409,56.4637207666989,False,False,Other
+2088,37547,Rosyth,-3.44313459625687,56.0214856619621,False,False,Other
+2089,37548,Kirkcaldy,-3.14971603713671,56.1147755265155,False,False,Other
+2090,37549,Burntisland,-3.23638613968683,56.0560945117685,False,False,Other
+2091,37550,Methil,-3.00765099412697,56.1822586394065,False,False,Other
+2092,37573,Romano,19.4173810928145,41.3810167971348,False,True,Mediterranean
+2093,37574,Rosales,-62.0517066076161,-38.9248396352984,False,False,Other
+2094,37575,Punta Loyola,-69.0085335960805,-51.6047139479164,False,False,Other
+2095,37576,Del Guazu,-58.8801658248711,-33.9022236109114,False,False,Other
+2096,37565,Wyndham,128.102970768958,-15.4511143497895,False,False,Other
+2099,37581,Itacoatiara,-58.4416954597526,-3.1499933769484,False,False,Other
+2100,37582,Limboh,9.12945300765468,4.00584729245621,False,False,Other
+2101,37583,Point Tupper,-61.3472479982897,45.5880112918144,False,False,Other
+2102,37584,Lewisporte,-55.0487713005087,49.2489131508019,False,False,Other
+2103,37585,Gaspe,-64.4423492187465,48.8262003819533,False,False,Other
+2104,37559,Charlottetown,-63.1166534319293,46.2316967110366,False,False,Other
+2105,37586,Holyrood,-53.1127992310698,47.4261735404774,False,False,Other
+2106,37566,Talcahuano,-73.1020863242871,-36.6983629713831,False,False,Other
+2107,37587,Guayacan,-71.3554962475977,-29.9696592017806,False,False,Other
+2108,37634,Hadera,34.8798724076142,32.4710776765136,False,True,Mediterranean
+2110,37588,Pulandian,121.731583051574,39.3752863333034,False,False,Other
+2111,37589,Qushan Island,122.28231082736,30.4565874342441,False,False,Other
+2112,37590,Zhuhai,113.200731191862,21.9493590971629,False,False,Other
+2113,37591,Gulei,117.600010342984,23.7909562617756,False,False,Other
+2114,37592,Guangao,116.762324970768,23.2306071713215,False,False,Other
+2115,37593,Luanjiakou,120.639330162113,37.7862459853249,False,False,Other
+2116,37594,Dafeng,120.808235191763,33.2334089562871,False,False,Other
+2117,37595,Lushun,121.12785864757,38.8066972023242,False,False,Other
+2118,37596,Luoyuan,119.588884233258,34.6020028619169,False,False,Other
+2119,37597,Tumaco,-78.739999979684,1.81800783227047,False,False,Other
+2120,37598,Banana,12.4026443090903,-6.01089224336675,False,False,Other
+2121,37599,Punta Morales,-84.9658228624696,10.0635741973388,False,False,Other
+2122,37561,Zadar,15.2607865309825,44.0897130462853,False,True,Mediterranean
+2123,37560,Pula,13.8392530036061,44.8741700251469,False,True,Mediterranean
+2124,37600,Dhekelia,33.7426797885656,34.9781071046976,False,True,Mediterranean
+2125,37601,Stigsnaes,11.2596223057961,55.2100713784248,False,False,Other
+2126,37557,La Romana,-68.9593187195149,18.4160730915466,False,False,Other
+2127,37602,Barahona,-71.087694858661,18.2085243026209,False,False,Other
+2128,37603,Puerto Viejo,-70.8355266999162,18.345111098521,False,False,Other
+2129,37572,Sidi Kerir,29.6187321299824,31.0958825329663,False,True,Mediterranean
+2131,37605,Zeit Bay,33.5801485093014,27.8161621640394,True,False,Red Sea
+2133,37552,Sillamae,27.7338600315862,59.4226297894933,False,False,Other
+2134,37607,Runavik,-6.72550779737778,62.1182180024117,False,False,Other
+2135,37608,Fuglafjordur,-6.79519354623625,62.2306455903381,False,False,Other
+2136,37609,Berre,5.14852279621845,43.4568801912925,False,True,Mediterranean
+2137,37610,Antifer,0.138068294076236,49.6582872779937,False,False,Other
+2138,37611,Gamba,9.99937842338455,-2.82327283921813,False,False,Other
+2139,37612,Supsa,41.7295724208667,42.0240988103469,False,False,Other
+2140,37613,Stade,9.50698894126009,53.6442906538775,False,False,Other
+2141,37680,Pachi,23.3816454307986,37.9696159587141,False,True,Mediterranean
+2142,37681,Lavrion,24.061820872762,37.7047701201238,False,True,Mediterranean
+2143,37682,Chalkis,23.5895460303669,38.4560580996744,False,True,Mediterranean
+2144,37683,Kali Limenes,24.8048231924303,34.9285278588392,False,True,Mediterranean
+2145,37684,Atherinolakos,26.1418512438075,35.0038689611542,False,True,Mediterranean
+2146,37685,Psakhna,23.5967771337502,38.5642654328339,False,True,Mediterranean
+2147,37686,San Nicolas,22.6787373051707,38.3543626726989,False,True,Mediterranean
+2148,37614,Hvalfjordur,-21.4425365961286,64.3943275968169,False,False,Other
+2149,37615,Helguvik,-22.5478138352957,64.0047518023801,False,False,Other
+2150,37616,Vizhinjam,76.993736641428,8.36856104748015,False,False,Other
+2151,37617,Karwar,74.1341444434512,14.7698923706459,False,False,Other
+2152,37618,Port Blair,92.7224725576251,11.676789659007,False,False,Other
+2153,37696,Karimun,103.317664793112,1.06318536647826,False,False,Other
+2154,37697,Muntok,105.170642224652,-2.07402944030294,False,False,Other
+2155,37698,Sungai Pakning,102.157879941684,1.34826369615872,False,False,Other
+2156,37699,Padang,115.513227073498,-8.51191030976715,False,False,Other
+2157,37700,Sabang,95.3208123004595,5.88491841895616,False,False,Other
+2158,37701,Pulau Sambu,103.899648281736,1.16080828783621,False,False,Other
+2159,37702,Kuala Tanjung,99.4558614311782,3.37206298625255,False,False,Other
+2160,37703,Bula,130.504710648562,-3.10101745349884,False,False,Other
+2161,37704,Kijing,108.915660358245,0.513514898115065,False,False,Other
+2162,37705,Amurang,124.473237226909,1.1817008749589,False,False,Other
+2163,37706,Luwuk,122.808357296821,-0.949080688856557,False,False,Other
+2164,37619,Kharg Island,50.335074434646,29.2430727915583,False,False,Other
+2165,37620,Lavan,53.3501575546447,26.7905436961137,False,False,Other
+2166,37621,Tarbert,-9.3686722868087,52.5877265070623,False,False,Other
+2167,37622,Santa Panagia,15.2635698674245,37.1122670681517,False,True,Mediterranean
+2168,37623,Falconara,13.3868650013902,43.6427024844064,False,True,Mediterranean
+2169,37624,Vasto,14.7151306826349,42.1712347009254,False,True,Mediterranean
+2170,37625,Gaeta,13.5725796752305,41.2278193884162,False,True,Mediterranean
+2171,37626,Torre Annunziata,14.4540497893323,40.7435129959628,False,True,Mediterranean
+2172,37627,Port Kaiser,-77.6035712685255,17.8589155733473,False,False,Other
+2173,37687,Henza Island,127.966400053085,26.3607518705613,False,False,Other
+2174,37688,Namikata,132.935391919819,34.1196075765848,False,False,Other
+2175,37564,Sasebo,129.713785297223,33.1557424704352,False,False,Other
+2176,37689,Kanokawa,132.430998786464,34.1831070337709,False,False,Other
+2177,37690,Nakagusukuwan,127.787555078582,26.2233693144092,False,False,Other
+2178,37691,Mutsure,130.866156798389,33.9744124326445,False,False,Other
+2179,37692,Chofu,131.006350386306,34.0095394269591,False,False,Other
+2180,37693,Kinwan,127.842058562891,26.4211708877825,False,False,Other
+2181,37694,Saiki,131.905714426269,32.9813660016647,False,False,Other
+2182,37695,Owase,136.210395464368,34.0714440465658,False,False,Other
+2183,37628,Okpo (Geoje),128.7070472034,34.8851935777372,False,False,Other
+2184,37637,Mokpo,126.396902105949,34.7610418298541,False,False,Other
+2185,37638,Jinhae,128.663986056492,35.1368098108452,False,False,Other
+2186,37635,Chekka,35.7193112068275,34.3255970067883,False,True,Mediterranean
+2187,37636,Aamchit,35.6295826821323,34.1401653025321,False,True,Mediterranean
+2188,37633,Derna,22.6551138745386,32.761648007927,False,True,Mediterranean
+2189,37672,Pengerang,104.161861035667,1.3409833539977,False,False,Other
+2190,37673,Kimanis,115.810788401596,5.69823512877678,False,False,Other
+2191,37674,Kunak,118.256394118897,4.69406464844105,False,False,Other
+2192,37675,Tawau,117.870156155841,4.25500727463273,False,False,Other
+2193,37631,Bijela,18.6534339688346,42.4477169652261,False,True,Mediterranean
+2194,37630,Tan Tan,-11.3549935335566,28.4734197765415,False,False,Other
+2195,37632,Baie De Prony,166.890361409355,-22.353635768907,False,False,Other
+2196,37629,Puerto Sandino,-86.7680670560747,12.1656483441302,False,False,Other
+2197,37568,Honningsvag,25.9680488043574,70.9836257610763,False,False,Other
+2198,37567,Haugesund,5.2552680463389,59.4147786597557,False,False,Other
+2199,37569,Kirkenes,30.0649131338882,69.7287053076888,False,False,Other
+2200,37639,Taboguilla,-79.5576068221251,8.8088374617976,False,False,Other
+2201,37640,Bialla,151.000062959131,-5.30561773305497,False,False,Other
+2202,37641,Pisco (General San Martin),-76.2436575686978,-13.7688698506776,False,False,Other
+2203,37642,La Pampilla,-77.1484338156767,-11.9263168057,False,False,Other
+2204,37643,Eten,-79.864560387107,-6.97221703809285,False,False,Other
+2205,37644,Mollendo,-72.0057844359403,-17.0411936418092,False,False,Other
+2206,37645,Supe,-77.7505978682411,-10.7978359836361,False,False,Other
+2207,37676,Isabel,124.435542094056,10.9016363100407,False,False,Other
+2208,37677,Amlan,123.239191695115,9.43641763273019,False,False,Other
+2209,37678,Calaca,120.815044368299,13.9185658619298,False,False,Other
+2210,37679,Balayan,120.747827620769,13.9338211230468,False,False,Other
+2211,37562,Porto Santo,-16.3133803337206,33.0605860945201,False,False,Other
+2212,37554,Ponce,-66.6152344721323,17.9733223862256,False,False,Other
+2213,37570,Mangalia,28.5799822807141,43.8005305276448,False,False,Other
+2214,37646,Slavyanka,131.397897326689,42.8715243743688,False,False,Other
+2215,37647,Sabetta,72.1109553363133,71.2685422977887,False,False,Other
+2216,37553,Petropavlovsk-Kamchatskiy,158.631048363351,53.0332619164265,False,False,Other
+2217,37556,Ras Al Khafji,48.5244701173789,28.4147323996188,False,False,Other
+2218,37649,Shuqaiq,42.0779551591398,17.6283957836864,True,False,Red Sea
+2219,37648,Salif,42.6736742475775,15.3169166182557,True,False,Red Sea
+2220,37563,Mossel Bay,22.1465413863415,-34.1781985568769,False,False,Other
+2221,37650,Rota,-6.32415841030005,36.6190523750678,False,False,Other
+2222,37651,Mahon,4.26637309349765,39.8927402634657,False,True,Mediterranean
+2223,37652,San Ciprian,-7.45958444373281,43.7085215885856,False,False,Other
+2224,37653,Galle,80.2267827964668,6.0316176410085,False,False,Other
+2225,37654,Bashayer,37.3178703686159,19.3907845405067,True,False,Red Sea
+2226,37655,Landskrona,12.8309863736997,55.8630689874397,False,False,Other
+2227,37656,Tartous,35.8689365887395,34.9033691141865,False,True,Mediterranean
+2228,37657,Baniyas,35.9421606838848,35.1858646499974,False,True,Mediterranean
+2229,37658,Anping,120.160318140284,22.9744474218755,False,False,Other
+2230,37659,Suao,121.86932576231,24.5953552721171,False,False,Other
+2231,37555,Tanga,39.1171123545215,-5.0560326269058,False,False,Other
+2232,37660,Mtwara,40.2042547130292,-10.2608605099218,False,False,Other
+2233,37662,Canakkale,26.3800824445946,40.103456196747,False,False,Other
+2234,37661,Feodosiya,35.3924866301352,45.0293823831506,False,False,Other
+2235,37571,Zirku Island,53.0746754938844,24.8851758085943,False,False,Other
+2236,37663,Jebel Dhanna,52.5910418293556,24.174505328853,False,False,Other
+2237,37664,Das Island,52.8754554358407,25.1459398379326,False,False,Other
+2238,37707,Hound Point,-3.35887423231441,56.0018375139033,False,False,Other
+2239,37708,Flotta,-3.11996230918531,58.8363226064973,False,False,Other
+2240,37709,Douglas,-4.46817810584293,54.1468436275529,False,False,Other
+2241,37710,Cromarty,-4.02959766650529,57.6997269693355,False,False,Other
+2243,37712,Loch Striven,-5.04485497464846,55.8867280234061,False,False,Other
+2244,37713,Faslane,-4.82529229378135,56.0643738045419,False,False,Other
+2245,37670,Ras Isa Terminal,42.6176409513343,15.2506749411968,True,False,Red Sea
+2246,37714,Campbeltown,-5.58409366427179,55.4214906086236,False,False,Other
+2247,37715,Delaware,-75.6030676738374,39.5836795779323,False,False,Other
+2248,37716,Rodeo,-122.257971529925,38.0475271930771,False,False,Other
+2249,37718,Erie,-80.0983112353327,42.150052962337,False,False,Other
+2250,37558,Key West,-81.8100568709545,24.5548014733239,False,False,Other
+2251,37719,Nikiski,-151.357572066497,60.6983652294442,False,False,Other
+2252,37720,Marcus Hook,-75.4112571037832,39.8166842561933,False,False,Other
+2253,37717,Kalama,-122.862427309442,46.0273657254777,False,False,Other
+2254,37721,Albany,-73.7551907460014,42.6216733773329,False,False,Other
+2255,37722,Manchester,-122.543065072613,47.5623177380008,False,False,Other
+2256,37723,Dutch Harbor,-166.51680685919,53.8930536363471,False,False,Other
+2257,37578,Punta Pereira,-58.0606068017207,-34.222531984962,False,False,Other
+2258,37579,Nueva Palmira,-58.4179178084523,-33.8819295815197,False,False,Other
+2259,37577,Fray Bentos,-58.2807492676191,-33.1162789404565,False,False,Other
+2260,37665,Catia La Mar,-67.0567861684697,10.5976081963712,False,False,Other
+2261,37666,La Salina,-71.4585019048218,10.3696516319543,False,False,Other
+2262,37667,Van Phong,109.283625429454,12.5040628840733,False,False,Other
+2263,37668,Ash Shihr,49.5436480987972,14.6944993583033,False,False,Other
+2264,37669,Rudum Terminal,47.914459003825,13.9931436850754,False,False,Other
+2265,37724,Conneaut,-80.5476783933196,41.9660133235423,False,False,Other
+2266,37725,Fairless Hills,-74.7485697589741,40.1379313167327,False,False,Other
+2267,37726,Longview,-122.94424443138,46.1107730952016,False,False,Other
+2268,37727,Ashtabula,-80.7870319710172,41.9072712782886,False,False,Other
+2269,37728,Fairport,-81.2748000559421,41.7555873599268,False,False,Other
+2270,37729,Monroe,-83.349752952427,41.8980491716345,False,False,Other
+2271,37730,Garacad,49.3239986439488,6.93097579093247,False,False,Other
+2272,37731,Chancay,-77.2790720605324,-11.5919068325962,False,False,Other
+2273,37732,Fernandina,-81.4522456368449,30.6933235713387,False,False,Other
+2274,37733,Madero,-92.4077617318006,14.700005809134,False,False,Other
+2275,37734,Deseado,-65.9089763368133,-47.7545203320768,False,False,Other
+2276,37735,San Antonio Este,-64.8818699735554,-40.7981774055694,False,False,Other
+2277,37736,Chacabuco,-72.8226627271358,-45.4631325740225,False,False,Other
+2278,37737,San Andres,-81.7010732465065,12.5725715708249,False,False,Other
+2280,37739,Guaranao,-70.2128375722214,11.6922088605618,False,False,Other
+2281,37740,Guanta,-64.5926850334035,10.2470228644195,False,False,Other
+2282,37741,Uusikaupunki,21.3561102407995,60.7920124512323,False,False,Other
+2283,37742,Moerdijk,4.58021470710239,51.6819226247066,False,False,Other
+2284,37743,Jeju,126.544232261988,33.5242533153385,False,False,Other
+2285,37744,Seogwipo,126.565580456701,33.2388427823127,False,False,Other
+2286,37745,Wando,126.757998954843,34.3190751812522,False,False,Other
+2287,37746,Zhongshan,113.502256411557,22.5776221947831,False,False,Other
+2288,37747,Ushuaia,-68.3003783634403,-54.810960806567,False,False,Other

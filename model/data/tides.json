@@ -1,0 +1,54 @@
+{
+  "network_file": "data/network.txt",
+  "legend_file": "data/legend_markov_unified.csv",
+  "ship_type_configs": [
+    {
+      "name": "GeneralCargo",
+      "markov_file": "data/markov_2step_GeneralCargo.csv",
+      "count": 7127,
+      "speed_knots": 7.71
+    },
+    {
+      "name": "Container",
+      "markov_file": "data/markov_2step_Container.csv",
+      "count": 6231,
+      "speed_knots": 11.47
+    },
+    {
+      "name": "RoRo",
+      "markov_file": "data/markov_2step_RoRo.csv",
+      "count": 1263,
+      "speed_knots": 13.3
+    },
+    {
+      "name": "DryBulk",
+      "markov_file": "data/markov_2step_DryBulk.csv",
+      "count": 10303,
+      "speed_knots": 7.88
+    },
+    {
+      "name": "Tanker",
+      "markov_file": "data/markov_2step_Tanker.csv",
+      "count": 11030,
+      "speed_knots": 7.5
+    }
+  ],
+  "endtime": 1500,
+  "verbose": false,
+  "debug_logging": false,
+  "use_port_queues": true,
+  "port_arrival_count_mode": "service_end",
+  "closures": [
+    {
+      "edge_name": "suez_1",
+      "time_of_disruption": 1200,
+      "length_of_disruption": 10,
+      "new_capacity": 0
+    }
+  ],
+  "port_disruptions": [],
+  "service_time_shape_k": 1.0,
+  "idle_time_shape_k": 1.0,
+  "final_ship_history_cutoff_time": 800.0,
+  "use_pass_queues": false
+}

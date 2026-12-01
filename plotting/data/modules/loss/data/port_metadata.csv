@@ -1,0 +1,1652 @@
+port_id,port_name,iso3,region,longitude,latitude
+36217,Rotterdam_NLD_port1114,NLD,Europe,4.215145,51.922281
+37079,Houston_USA_port481,USA,Americas,-95.139788,29.720231
+37330,Singapore_SGP_port1201,SGP,East and Southeast Asia,103.707482,1.271989
+36082,Tsuruga_JPN_port1325,JPN,East and Southeast Asia,136.070611,35.667194
+36083,Sibolga_IDN_port1198,IDN,East and Southeast Asia,98.781715,1.734969
+36084,Fang-Cheng_CHN_port339,CHN,East and Southeast Asia,108.364339,21.614205
+36085,Ube_JPN_port1335,JPN,East and Southeast Asia,131.213184,33.944875
+36086,Bluff_Harbor_NZL_port153,NZL,Oceania and Pacific,168.360216,-46.59013
+36087,Tynemouth_GBR_port1334,GBR,Europe,-1.475073,54.986163
+36088,Penglai_CHN_port897,CHN,East and Southeast Asia,120.728976,37.79885
+36089,Misrata_LBY_port750,LBY,Africa,15.215128,32.343984
+36090,Khorramshahr_IRN_port563,IRN,West Central and South Asia,48.1544,30.443603
+36091,Uno_JPN_port1343,JPN,East and Southeast Asia,133.973469,34.566078
+36092,Stagen_IDN_port1224,IDN,East and Southeast Asia,116.122443,-3.279758
+36093,Nowshahr_Port_IRN_port834,IRN,West Central and South Asia,51.508572,36.655052
+36094,Qingdao_CHN_port1069,CHN,East and Southeast Asia,120.222618,36.026779
+36095,Uwajima_JPN_port1345,JPN,East and Southeast Asia,132.550283,33.221006
+36096,Alexandria_EGY_port23,EGY,Africa,29.837591,31.155365
+36097,Mina_Al_Ahmadi_KWT_port743,KWT,West Central and South Asia,48.145146,29.045548
+36098,Wisbech_GBR_port1400,GBR,Europe,0.154648,52.669016
+36099,Wakamatsu_(Kitakyushu)_JPN_port1378,JPN,East and Southeast Asia,130.812634,33.910603
+36100,Dongjiakou_CHN_port1070,CHN,East and Southeast Asia,119.763278,35.609318
+36101,As_Suways_EGY_port71,EGY,Africa,32.530639,29.951008
+36102,Amsterdam_NLD_port45,NLD,Europe,4.819634,52.410362
+36103,Tanjung_Perak_IDN_port1237,IDN,East and Southeast Asia,112.721667,-7.200873
+36104,Wakayama-Shimotsu_JPN_port1379,JPN,East and Southeast Asia,135.133489,34.18418
+36105,Hay_Point_AUS_port458,AUS,Oceania and Pacific,149.287454,-21.281241
+36106,Workington_GBR_port1402,GBR,Europe,-3.563194,54.650915
+36107,Qinzhou_CHN_port1071,CHN,East and Southeast Asia,108.638323,21.678768
+36108,Gisborne_NZL_port396,NZL,Oceania and Pacific,178.027777,-38.675904
+36109,Qinhuangdao_CHN_port1072,CHN,East and Southeast Asia,119.650007,39.926455
+36110,Tanah_Merah_IDN_port1262,IDN,East and Southeast Asia,116.156724,-1.820177
+36111,San_Giorgio_ITA_port1142,ITA,Europe,13.229009,45.787111
+36112,Qiwei_CHN_port1073,CHN,East and Southeast Asia,120.617624,31.998318
+36113,Yatsushiro_JPN_port1411,JPN,East and Southeast Asia,130.553676,32.523436
+36114,Morehead_City_USA_port767,USA,Americas,-76.696018,34.717824
+36115,Safaga_EGY_port191,EGY,Africa,33.942231,26.725556
+36116,Yawatahama_JPN_port1412,JPN,East and Southeast Asia,132.417075,33.457001
+36117,Fuzhou_CHN_port370,CHN,East and Southeast Asia,119.474324,25.777605
+36118,Yokkaichi_JPN_port1416,JPN,East and Southeast Asia,136.656308,34.971349
+36119,Quanzhou_CHN_port1074,CHN,East and Southeast Asia,118.703079,24.846103
+36120,Tanjung_Benete_IDN_port1267,IDN,East and Southeast Asia,116.744878,-8.901786
+36121,Delfzijl_NLD_port285,NLD,Europe,6.964153,53.314978
+36122,Abidjan_CIV_port4,CIV,Africa,-4.010908,5.283956
+36123,Port_Said_EGY_port192,EGY,Africa,32.307719,31.249586
+36124,Rizhao_CHN_port1105,CHN,East and Southeast Asia,119.532557,35.34891
+36125,Hobart_AUS_port469,AUS,Oceania and Pacific,147.32202,-42.847027
+36126,Yokohama_JPN_port1417,JPN,East and Southeast Asia,139.668812,35.427556
+36127,Tanjung_Geren_IDN_port1268,IDN,East and Southeast Asia,105.999151,-5.963722
+36128,Yokosuka_JPN_port1418,JPN,East and Southeast Asia,139.653559,35.320997
+36129,Damietta_EGY_port274,EGY,Africa,31.759472,31.462137
+36130,Aktau_Port_KAZ_port16,KAZ,West Central and South Asia,51.22857,43.602367
+36131,San_Pedro_CIV_port1146,CIV,Africa,-6.618654,4.744743
+36132,Bautino_KAZ_port129,KAZ,West Central and South Asia,50.258979,44.555775
+36133,Al_Adabiyah_EGY_port321,EGY,Africa,32.462116,29.904163
+36134,Abu_Dhabi_ARE_port5,ARE,West Central and South Asia,54.563683,24.612433
+36135,Akureyri_ISL_port17,ISL,Europe,-18.095879,65.695016
+36136,Ajman_ARE_port13,ARE,West Central and South Asia,55.453678,25.419787
+36137,Djupivogur_ISL_port295,ISL,Europe,-14.28689,64.660586
+36138,Al_Hamriyah_LPG_Terminal_ARE_port22,ARE,West Central and South Asia,55.495012,25.467528
+36139,Eskifjordhur_ISL_port329,ISL,Europe,-14.086756,65.042918
+36140,Sharjah_ARE_port72,ARE,West Central and South Asia,55.376233,25.363127
+36141,Reykjavik_ISL_port1098,ISL,Europe,-21.843209,64.163726
+36142,Dubai_ARE_port306,ARE,West Central and South Asia,55.290821,25.273374
+36143,Al_Aqabah_JOR_port19,JOR,West Central and South Asia,34.958641,29.451712
+36144,New_Bedford_USA_port808,USA,Americas,-70.912106,41.628425
+36145,Sanshandaocun_CHN_port1151,CHN,East and Southeast Asia,119.956473,37.414856
+36146,Al_Fujayrah_ARE_port362,ARE,West Central and South Asia,56.359421,25.200173
+36147,Shantou_CHN_port1187,CHN,East and Southeast Asia,116.603263,23.397696
+36148,Jabal_Az_Zannah-Ruways_ARE_port512,ARE,West Central and South Asia,52.710214,24.126976
+36149,Shanghai_CHN_port1188,CHN,East and Southeast Asia,121.644197,31.191795
+36150,Khor_al_Fakkan_ARE_port561,ARE,West Central and South Asia,56.368755,25.353689
+36151,Shekou_(Shenzhen)_CHN_port1189,CHN,East and Southeast Asia,113.810338,22.581468
+36152,Jebel_Ali_ARE_port744,ARE,West Central and South Asia,55.077817,24.999419
+36153,Shidao_Newport_CHN_port1191,CHN,East and Southeast Asia,122.402534,36.881
+36154,Mina_Saqr_ARE_port747,ARE,West Central and South Asia,56.063059,25.967286
+36155,Shijing_Longxiang_CHN_port1192,CHN,East and Southeast Asia,118.438276,24.660966
+36156,Umm_al_Qaiwain_ARE_port1340,ARE,West Central and South Asia,55.58024,25.588109
+36157,Shougang_Jingtang_CHN_port1195,CHN,East and Southeast Asia,118.475493,39.006865
+36158,Napier_NZL_port794,NZL,Oceania and Pacific,176.917929,-39.47535
+36160,Sarroch_Oil_Terminal_ITA_port1167,ITA,Europe,9.013001,39.085861
+36161,Umm_Qasr_IRQ_port1341,IRQ,West Central and South Asia,47.901822,30.113785
+36162,Gaogang_CHN_port375,CHN,East and Southeast Asia,119.811101,32.313467
+36163,Ras_Lanuf_(Al_Burayqah)_LBY_port21,LBY,Africa,19.598363,30.407066
+36164,Az_Zawiyah_LBY_port85,LBY,Africa,12.700008,32.785504
+36165,Latakia_SYR_port26,SYR,West Central and South Asia,35.770449,35.5236
+36166,Benghazi_LBY_port110,LBY,Africa,20.047374,32.111525
+36167,Ez_Zueitina_LBY_port334,LBY,Africa,20.083116,30.895427
+36168,Eemshaven_NLD_port316,NLD,Europe,6.84198,53.441412
+36169,Khoms_LBY_port562,LBY,Africa,14.245068,32.677842
+36170,Mellitah_(Marsa_Sabratah)_LBY_port710,LBY,Africa,12.238064,32.854562
+36171,New_Haven_USA_port809,USA,Americas,-72.89315,41.275747
+36172,Marsa_Tobruk_LBY_port734,LBY,Africa,23.984217,32.061124
+36173,Tripoli_LBY_port748,LBY,Africa,13.200584,32.904656
+36174,Nelson_NZL_port804,NZL,Oceania and Pacific,173.276008,-41.261223
+36175,Palma_de_Mallorca_ESP_port1431,ESP,Europe,2.632706,39.55412
+36176,Acajutla_SLV_port6,SLV,Americas,-89.829672,13.57544
+36177,Shui_Dong_CHN_port1196,CHN,East and Southeast Asia,111.073033,21.476483
+36178,Savona_ITA_port1171,ITA,Europe,8.493827,44.310208
+36179,Acapulco_MEX_port7,MEX,Americas,-99.872408,16.842818
+36180,Koolan_AUS_port591,AUS,Oceania and Pacific,123.750454,-16.142941
+36182,Alesund_NOR_port30,NOR,Europe,6.154027,62.472834
+36183,Taganrog_RUS_port1249,RUS,Europe,38.950069,47.202661
+36184,Gourd_Shanzui_CHN_port410,CHN,East and Southeast Asia,121.298247,39.5347
+36185,Taicang_(Suzhou)_CHN_port1253,CHN,East and Southeast Asia,121.137616,31.687516
+36186,Harlingen_NLD_port454,NLD,Europe,5.428138,53.182877
+36187,Abbot_Point_AUS_port0,AUS,Oceania and Pacific,148.07762,-19.893755
+36188,Alvika_NOR_port39,NOR,Europe,6.371692,62.479172
+36189,Tangshan_(Jingtang)_CHN_port1266,CHN,East and Southeast Asia,119.021247,39.235289
+36190,Mackay_AUS_port675,AUS,Oceania and Pacific,149.222819,-21.107341
+36191,Tanjung_Sangata_IDN_port1270,IDN,East and Southeast Asia,117.642836,0.534995
+36192,Tianjin_Xin_Gang_CHN_port1297,CHN,East and Southeast Asia,117.733615,38.939726
+36193,New_Orleans_USA_port812,USA,Americas,-90.130868,29.930033
+36194,Altamira_MEX_port38,MEX,Americas,-97.885002,22.484096
+36195,Weifang_Port_CHN_port1385,CHN,East and Southeast Asia,119.041453,37.260086
+36196,Teluk_Bayur_IDN_port1281,IDN,East and Southeast Asia,100.388003,-1.021178
+36197,Coatzacoalcos_MEX_port252,MEX,Americas,-94.400487,18.12076
+36198,Guangdong_Yangjiang_Port_CHN_port423,CHN,East and Southeast Asia,111.841579,21.695549
+36199,Alger_DZA_port32,DZA,Africa,3.066288,36.766686
+36200,Dos_Bocas_Terminal_MEX_port298,MEX,Americas,-93.183033,18.432195
+36201,New_Plymouth_NZL_port813,NZL,Oceania and Pacific,174.03157,-39.058381
+36202,Ensenada_MEX_port326,MEX,Americas,-116.624599,31.849565
+36203,Vladivostok_RUS_port1369,RUS,Europe,131.896788,43.090887
+36204,Weihai_CHN_port1386,CHN,East and Southeast Asia,122.212377,37.450362
+36205,Taranto_ITA_port1275,ITA,Europe,17.19039,40.500436
+36206,IJmuiden_NLD_port487,NLD,Europe,4.617278,52.476716
+36207,Guaymas_MEX_port427,MEX,Americas,-110.867364,27.923313
+36208,Ardalstangen_NOR_port64,NOR,Europe,7.709706,61.235591
+36209,Wenzhou_CHN_port1390,CHN,East and Southeast Asia,120.913521,28.000677
+36210,New_York-New_Jersey_USA_port815,USA,Americas,-74.179421,40.632984
+36211,Lazaro_Cardenas_MEX_port637,MEX,Americas,-102.184371,17.944252
+36212,Xiagong_CHN_port1403,CHN,East and Southeast Asia,119.721534,26.56552
+36213,Melbourne_AUS_port729,AUS,Oceania and Pacific,144.91756,-37.828178
+36214,Tg._Sorong_IDN_port1287,IDN,East and Southeast Asia,131.249402,-0.876729
+36215,Manzanillo_MEX_port699,MEX,Americas,-104.287661,19.056267
+36216,Xiamen_CHN_port1404,CHN,East and Southeast Asia,118.020554,24.465934
+36218,Broome_AUS_port176,AUS,Oceania and Pacific,122.206739,-18.0005
+36219,Xiuyu_CHN_port1405,CHN,East and Southeast Asia,118.987045,25.165279
+36220,Guangxi_Beibu_Gulf_Port_CHN_port424,CHN,East and Southeast Asia,109.538534,21.510879
+36221,Annaba_DZA_port53,DZA,Africa,7.767622,36.896226
+36222,Mazatlan_MEX_port723,MEX,Americas,-106.41681,23.19306
+36223,Ardal_NOR_port65,NOR,Europe,6.170705,59.146451
+36224,Arzew_DZA_port70,DZA,Africa,-0.267622,35.819235
+36225,Yangpu_CHN_port1409,CHN,East and Southeast Asia,109.175895,19.767376
+36226,Pichilingue_MEX_port905,MEX,Americas,-110.330746,24.270594
+36227,Trieste_ITA_port1318,ITA,Europe,13.789837,45.622626
+36228,Duba_Bulk_Plant_Tanker_Terminal_SAU_port305,SAU,West Central and South Asia,35.73491,27.327605
+36229,Yantai_CHN_port1410,CHN,East and Southeast Asia,121.41062,37.557332
+36230,Progreso_Yucatan_MEX_port1023,MEX,Americas,-89.675394,21.343846
+36232,Vostochnyy_RUS_port1374,RUS,Europe,133.052836,42.731904
+36233,Rosarito_MEX_port1109,MEX,Americas,-117.070029,32.375336
+36234,Terneuzen_NLD_port1284,NLD,Europe,3.81321,51.312677
+36235,Bunbury_AUS_port190,AUS,Oceania and Pacific,115.664537,-33.3223
+36236,Yantian_CHN_port1414,CHN,East and Southeast Asia,114.293516,22.584877
+36237,Salina_Cruz_MEX_port1136,MEX,Americas,-95.188465,16.190177
+36238,Milner_Bay_AUS_port741,AUS,Oceania and Pacific,136.423074,-13.858778
+36239,Yingkou_CHN_port1415,CHN,East and Southeast Asia,122.042971,40.72689
+36240,Tuban_IDN_port1327,IDN,East and Southeast Asia,111.901259,-6.804487
+36241,San_Miguel_De_Cozumel_MEX_port1144,MEX,Americas,-87.132069,20.574793
+36242,Guangzhou_CHN_port425,CHN,East and Southeast Asia,113.4836,23.027541
+36243,Zhangjiangang_(Suzhou)_CHN_port1425,CHN,East and Southeast Asia,120.42881,31.974624
+36244,Bejaia_DZA_port138,DZA,Africa,5.082295,36.745608
+36245,Tampico_MEX_port1260,MEX,Americas,-97.824834,22.24981
+36246,Andoany_MDG_port50,MDG,Africa,48.214702,-13.402618
+36247,Zhanjiang_CHN_port1426,CHN,East and Southeast Asia,110.40841,21.212128
+36248,Topolobampo_MEX_port1310,MEX,Americas,-109.055862,25.589167
+36249,Newport_News_USA_port818,USA,Americas,-76.435371,36.983866
+36250,Zhapu_CHN_port1427,CHN,East and Southeast Asia,121.156884,30.636885
+36251,Jeddah_SAU_port518,SAU,West Central and South Asia,39.166406,21.460797
+36252,Picton_NZL_port906,NZL,Oceania and Pacific,174.00276,-41.283054
+36253,Vyborg_RUS_port1376,RUS,Europe,28.736597,60.704382
+36254,Burnie_AUS_port194,AUS,Oceania and Pacific,145.910638,-41.053389
+36255,Bergen_NOR_port147,NOR,Europe,5.227007,60.401611
+36256,Makassar_IDN_port1336,IDN,East and Southeast Asia,119.416804,-5.111876
+36257,Zhouliwang_CHN_port1428,CHN,East and Southeast Asia,121.082993,37.701549
+36258,Vlissingen_NLD_port1370,NLD,Europe,3.69578,51.456115
+36259,Djen-Djen_DZA_port293,DZA,Africa,5.886895,36.820592
+36260,Zhoushan_CHN_port1429,CHN,East and Southeast Asia,122.100837,30.05635
+36261,Amuay_(Bahia_De_Amuay)_VEN_port46,VEN,Americas,-70.205355,11.744586
+36262,Haifeng_power_CHN_port436,CHN,East and Southeast Asia,115.043856,22.753415
+36263,Ghazaouet_DZA_port392,DZA,Africa,-1.862538,35.102198
+36264,Tuxpan_MEX_port1332,MEX,Americas,-97.333415,20.956124
+36265,Bata_GNQ_port124,GNQ,Africa,9.739147,1.825626
+36266,Veracruz_MEX_port1358,MEX,Americas,-96.154337,19.221218
+36267,Aden_YEM_port9,YEM,West Central and South Asia,44.954943,12.781866
+36268,Luba_GNQ_port666,GNQ,Africa,8.546939,3.463106
+36269,Al-hudaydah_YEM_port18,YEM,West Central and South Asia,42.943437,14.833115
+36270,Malabo_GNQ_port685,GNQ,Africa,8.734459,3.769524
+36271,Al_Mukalla_YEM_port27,YEM,West Central and South Asia,49.15123,14.520611
+36272,Batangas_City_PHL_port125,PHL,East and Southeast Asia,121.023917,13.744771
+36273,Agadir_MAR_port10,MAR,Africa,-9.649162,30.438578
+36274,Buco_PHL_port182,PHL,East and Southeast Asia,124.752947,8.517493
+36275,Casablanca_MAR_port220,MAR,Africa,-7.57885,33.6066
+36276,Butuan_City_PHL_port198,PHL,East and Southeast Asia,125.509363,9.276186
+36277,Jorf_Lasfar_MAR_port319,MAR,Africa,-8.609402,33.113519
+36278,Cagayan_de_Oro_PHL_port202,PHL,East and Southeast Asia,124.708301,8.486794
+36279,Cebu_PHL_port224,PHL,East and Southeast Asia,123.936953,10.31413
+36280,Davao_PHL_port281,PHL,East and Southeast Asia,125.659466,7.178981
+36281,General_Santos_PHL_port386,PHL,East and Southeast Asia,125.147844,6.060167
+36282,Mohammedia_MAR_port756,MAR,Africa,-7.395454,33.719245
+36283,Antisranana_MDG_port55,MDG,Africa,49.28869,-12.269056
+36284,Iligan_PHL_port488,PHL,East and Southeast Asia,124.227468,8.23262
+36285,Mostaganem_DZA_port771,DZA,Africa,0.076892,35.934602
+36286,Oran_DZA_port856,DZA,Africa,-0.638375,35.710855
+36287,Skikda_(Port_Methanier)_DZA_port969,DZA,Africa,6.950761,36.872717
+36288,Aliaga_TUR_port33,TUR,West Central and South Asia,26.934998,38.803833
+36289,Port_Akdeniz_TUR_port54,TUR,West Central and South Asia,30.606201,36.838899
+36290,Bandirma_TUR_port109,TUR,West Central and South Asia,27.957743,40.353065
+36291,Botas_TUR_port162,TUR,West Central and South Asia,35.918573,36.876716
+36292,Botas_Natural_Gas_Terminal_TUR_port163,TUR,West Central and South Asia,27.961504,40.995796
+36293,Delta_Terminal_TUR_port286,TUR,West Central and South Asia,36.150488,36.860843
+36294,Derince_(Izmit-Kocaeli)_TUR_port287,TUR,West Central and South Asia,29.779919,40.758247
+36295,Eregli_TUR_port327,TUR,West Central and South Asia,31.416809,41.264357
+36296,Newcastle_AUS_port816,AUS,Oceania and Pacific,151.757747,-32.894456
+36297,Port_Nador_MAR_port971,MAR,Africa,-2.923756,35.283049
+36298,Famagusta_TUR_port338,TUR,West Central and South Asia,33.968023,35.232421
+36299,Jimenez_PHL_port520,PHL,East and Southeast Asia,123.853336,8.260336
+36300,Safi_MAR_port1118,MAR,Africa,-9.246596,32.308167
+36301,Manila_PHL_port694,PHL,East and Southeast Asia,120.8724,14.591609
+36302,Tangier-Mediterranean_MAR_port1265,MAR,Africa,-5.511024,35.879852
+36303,Masao_PHL_port716,PHL,East and Southeast Asia,125.840065,9.527274
+36304,Ahus_SWE_port11,SWE,Europe,14.317943,55.9288
+36305,Nasipit_Port_PHL_port797,PHL,East and Southeast Asia,125.33686,8.981512
+36306,Brofjorden_SWE_port175,SWE,Europe,11.425689,58.348193
+36307,Ormoc_PHL_port858,PHL,East and Southeast Asia,124.60254,11.006057
+36308,Falkenberg_SWE_port335,SWE,Europe,12.467029,56.899323
+36309,Puerto_Princesa_PHL_port1056,PHL,East and Southeast Asia,118.732755,9.736639
+36310,Gavle_SWE_port379,SWE,Europe,17.245815,60.687626
+36311,Subic_Bay_PHL_port1232,PHL,East and Southeast Asia,120.291357,14.80315
+36312,Gothenburg_SWE_port408,SWE,Europe,11.889599,57.708599
+36313,Surigao_City_PHL_port1238,PHL,East and Southeast Asia,125.454556,9.815652
+36314,Halmstad_SWE_port444,SWE,Europe,12.866349,56.656463
+36315,Norfolk_USA_port826,USA,Americas,-76.330492,36.849627
+36316,Villanueva_PHL_port1366,PHL,East and Southeast Asia,124.760025,8.607068
+36317,Helsingborg_SWE_port459,SWE,Europe,12.739102,55.985757
+36318,Gemlik_TUR_port385,TUR,West Central and South Asia,29.10348,40.41272
+36319,Port_Lyttelton_NZL_port966,NZL,Oceania and Pacific,172.724029,-43.606748
+36320,Husum_SWE_port486,SWE,Europe,19.165198,63.322989
+36321,Golcuk_TUR_port401,TUR,West Central and South Asia,29.866673,40.719196
+36322,Brevik_NOR_port169,NOR,Europe,9.692281,59.063858
+36323,Kalmar_SWE_port531,SWE,Europe,16.369325,56.657894
+36324,Gulluk_TUR_port429,TUR,West Central and South Asia,27.606074,37.253739
+36325,Haikou_CHN_port437,CHN,East and Southeast Asia,110.280827,20.032323
+36326,Karlshamn_SWE_port546,SWE,Europe,14.799401,56.161067
+36327,Haydarpasa_TUR_port457,TUR,West Central and South Asia,29.0154,41.00022
+36328,Zamboanga_PHL_port1420,PHL,East and Southeast Asia,122.060567,6.908367
+36329,Faradofay_MDG_port340,MDG,Africa,46.963798,-25.06681
+36330,Frederiksvaerk_DNK_port359,DNK,Europe,12.012817,55.962795
+36331,Lulea_SWE_port670,SWE,Europe,22.250117,65.555603
+36332,Hopa_TUR_port477,TUR,West Central and South Asia,41.4308,41.410662
+36333,Onslow_AUS_port854,AUS,Oceania and Pacific,115.001798,-21.696395
+36334,Malmo_SWE_port690,SWE,Europe,13.026828,55.626861
+36335,Iskenderun_TUR_port503,TUR,West Central and South Asia,36.19312,36.600776
+36336,Batumi_GEO_port127,GEO,West Central and South Asia,41.668635,41.6486
+36337,Thamshamm_NOR_port1290,NOR,Europe,9.852053,63.313991
+36338,Istanbul_TUR_port504,TUR,West Central and South Asia,28.735532,40.969993
+36339,Oakland_USA_port839,USA,Americas,-122.308894,37.808164
+36340,Moss_SWE_port770,SWE,Europe,10.665627,59.444229
+36341,Kulevi_Oil_Terminal_GEO_port606,GEO,West Central and South Asia,41.639815,42.269717
+36342,Punta_Lobitos_PER_port1064,PER,Americas,-78.179354,-10.102313
+36343,Izmir_TUR_port510,TUR,West Central and South Asia,27.156109,38.443158
+36344,Tauranga_NZL_port1278,NZL,Oceania and Pacific,176.184633,-37.660488
+36345,Norrkoping_SWE_port827,SWE,Europe,16.225697,58.617889
+36346,Poti_GEO_port1016,GEO,West Central and South Asia,41.657109,42.15927
+36347,Wilmington__NC_USA_port1399,USA,Americas,-77.950148,34.205147
+36348,Bajo_Grande_VEN_port98,VEN,Americas,-71.581777,10.458289
+36349,Gebze_TUR_port527,TUR,West Central and South Asia,29.544515,40.766565
+36350,Nynashamn_SWE_port838,SWE,Europe,17.962554,58.916431
+36351,Ancona_ITA_port49,ITA,Europe,13.502098,43.621664
+36352,Bayonne_FRA_port131,FRA,Europe,-1.497928,43.528253
+36353,Djupviken_NOR_port296,NOR,Europe,11.305065,63.752865
+36354,Smalandshamnar_SWE_port863,SWE,Europe,16.46722,57.267459
+36355,Tromso_NOR_port1321,NOR,Europe,18.992735,69.674107
+36356,Bordeaux_FRA_port158,FRA,Europe,-0.533967,44.901974
+36357,Karabiga_TUR_port542,TUR,West Central and South Asia,27.176135,40.434773
+36358,Haimen_CHN_port438,CHN,East and Southeast Asia,121.562588,28.833111
+36359,Oxelosund_SWE_port868,SWE,Europe,17.125741,58.674379
+36360,Grenaa_DNK_port419,DNK,Europe,10.92704,56.416255
+36361,Calais_FRA_port206,FRA,Europe,1.876084,50.967997
+36362,Mersin_TUR_port735,TUR,West Central and South Asia,34.653524,36.809187
+36363,Majunga_MDG_port680,MDG,Africa,46.311311,-15.726126
+36364,Pitea_SWE_port909,SWE,Europe,21.560567,65.256674
+36365,Aberdeen_GBR_port3,GBR,Europe,-2.076617,57.139929
+36366,Dunkirk_FRA_port310,FRA,Europe,2.266777,51.020683
+36367,Nemrut_Bay_TUR_port805,TUR,West Central and South Asia,26.931505,38.756438
+36368,Skelleftehamn_SWE_port1205,SWE,Europe,21.266059,64.674693
+36369,Toamasina_MDG_port1301,MDG,Africa,49.426341,-18.157897
+36370,Samsun_TUR_port1139,TUR,West Central and South Asia,36.415265,41.260871
+36371,Fos_FRA_port351,FRA,Europe,4.887,43.437565
+36372,Skutskar_SWE_port1207,SWE,Europe,17.397378,60.648526
+36373,Toliara_MDG_port1307,MDG,Africa,43.669934,-23.373219
+36374,Tekirdag_TUR_port1280,TUR,West Central and South Asia,27.486871,40.931889
+36375,Salaverry_PER_port1132,PER,Americas,-78.981292,-8.226026
+36376,La_Pallice_FRA_port620,FRA,Europe,-1.213359,46.160139
+36377,Sodertalje_SWE_port1209,SWE,Europe,17.619191,59.24029
+36378,Saint_Brieuc_FRA_port638,FRA,Europe,-2.725249,48.52822
+36379,Caucedo_DOM_port51,DOM,Americas,-69.6333,18.418853
+36380,Pepillo_Salcedo_(Manzanillo)_DOM_port898,DOM,Americas,-71.743425,19.706283
+36381,Haina_DOM_port1042,DOM,Americas,-70.022134,18.413843
+36382,Les_Sables_D'_Olonne_FRA_port642,FRA,Europe,-1.791611,46.49899
+36383,Toros_Gubre_TUR_port1313,TUR,West Central and South Asia,35.991011,36.925904
+36384,Lorient_FRA_port663,FRA,Europe,-3.3574,47.738763
+36385,Puerto_Plata_DOM_port1055,DOM,Americas,-70.69822,19.799991
+36386,Solvesborg_SWE_port1210,SWE,Europe,14.57945,56.039212
+36387,Augusta_ITA_port80,ITA,Europe,15.183932,37.193923
+36388,Stenungsund_SWE_port1227,SWE,Europe,11.820422,58.085219
+36389,San_Pedro_De_Macoris_DOM_port1147,DOM,Americas,-69.310379,18.446046
+36390,Trondheim_NOR_port1322,NOR,Europe,10.383912,63.4389
+36391,Stockholm_SWE_port1228,SWE,Europe,18.105989,59.329205
+36392,Rethymnon_GRC_port1096,GRC,Europe,24.48015,35.370052
+36393,Marseilles_FRA_port712,FRA,Europe,5.347778,43.331479
+36394,Souda_(Chania)_GRC_port1212,GRC,Europe,24.067445,35.512542
+36395,Santo_Domingo_DOM_port1158,DOM,Americas,-69.880043,18.47044
+36396,Hirtshals_DNK_port467,DNK,Europe,9.978419,57.591608
+36397,Thessaloniki_GRC_port1293,GRC,Europe,22.907266,40.64127
+36398,Montoir_FRA_port765,FRA,Europe,-2.128279,47.302701
+36399,Stora_Jatterson_SWE_port1230,SWE,Europe,16.546454,57.092716
+36400,Trabzon_TUR_port1316,TUR,West Central and South Asia,39.741374,41.003694
+36401,Sundsvall_SWE_port1235,SWE,Europe,17.37483,62.39638
+36402,Yakacik_TUR_port1406,TUR,West Central and South Asia,36.204769,36.713631
+36403,Trelleborg_SWE_port1317,SWE,Europe,13.152604,55.3701
+36404,Yalova_TUR_port1407,TUR,West Central and South Asia,29.453371,40.704237
+36405,Umea_Hamn_SWE_port1339,SWE,Europe,20.337094,63.695091
+36406,Tsingeli_GRC_port1323,GRC,Europe,22.852948,39.164316
+36407,Varberg_SWE_port1353,SWE,Europe,12.24397,57.115307
+36408,Zonguldak_TUR_port1430,TUR,West Central and South Asia,31.870638,41.500894
+36409,Anguilla_AIA_port52,AIA,Americas,-63.090727,18.197509
+36411,Bristol_GBR_port84,GBR,Europe,-2.708767,51.498121
+36412,Talara_PER_port1257,PER,Americas,-81.281401,-4.581081
+36413,Anacortes_USA_port47,USA,Americas,-122.568846,48.486777
+36414,Ponta_Delgada_PRT_port924,PRT,Europe,-25.665548,37.736425
+36415,Bari_ITA_port119,ITA,Europe,16.867391,41.137545
+36416,Port_Manatee_USA_port967,USA,Americas,-82.557158,27.63345
+36417,Vikanes_NOR_port1364,NOR,Europe,5.54963,60.706212
+36418,Horten_NOR_port479,NOR,Europe,10.490047,59.412806
+36419,Hobro_DNK_port470,DNK,Europe,9.801146,56.639603
+36420,Algeciras_ESP_port31,ESP,Europe,-5.414267,36.165922
+36421,Brindisi_ITA_port173,ITA,Europe,17.981097,40.640504
+36422,Barry_GBR_port121,GBR,Europe,-3.247119,51.404673
+36423,Kalundborg_DNK_port532,DNK,Europe,11.100604,55.665867
+36424,Baie_De_Kouaoua_NCL_port94,NCL,Oceania and Pacific,165.833001,-21.400315
+36425,Alicante_ESP_port34,ESP,Europe,-0.491278,38.332308
+36426,Belfast_GBR_port141,GBR,Europe,-5.89248,54.623018
+36427,Cagliari_ITA_port203,ITA,Europe,9.084687,39.231434
+36428,Copenhagen_DNK_port582,DNK,Europe,12.615334,55.695103
+36429,Baie_Ugue_NCL_port97,NCL,Oceania and Pacific,165.556882,-21.147517
+36430,Almeria_ESP_port35,ESP,Europe,-2.473847,36.833461
+36431,Boston_GBR_port160,GBR,Europe,-0.014253,52.963062
+36432,Catania_ITA_port222,ITA,Europe,15.092482,37.494628
+36433,Koge_DNK_port585,DNK,Europe,12.198324,55.460404
+36434,Antofagasta_CHL_port56,CHL,Americas,-70.404898,-23.650944
+36435,Vasteras_SWE_port1356,SWE,Europe,16.515495,59.594261
+36436,Volos_GRC_port1373,GRC,Europe,22.953747,39.354482
+36437,Port_of_Alotau_PNG_port37,PNG,Oceania and Pacific,150.456025,-10.315655
+36438,Civitavecchia_ITA_port247,ITA,Europe,11.779232,42.102368
+36439,Gomen_NCL_port403,NCL,Oceania and Pacific,164.40428,-20.75974
+36440,Gela_ITA_port384,ITA,Europe,14.280984,37.051858
+36441,Arrecife_ESP_port69,ESP,Europe,-13.528072,28.969362
+36442,Kolding_DNK_port588,DNK,Europe,9.491712,55.491323
+36443,Cardiff_GBR_port217,GBR,Europe,-3.15413,51.46429
+36444,Genova_ITA_port387,ITA,Europe,8.85868,44.4131
+36445,Nyborg_DNK_port837,DNK,Europe,10.786887,55.301517
+36446,Aviles_ESP_port83,ESP,Europe,-5.894391,43.564259
+36447,Nepoui_NCL_port806,NCL,Oceania and Pacific,164.988589,-21.333625
+36448,Chatham_GBR_port234,GBR,Europe,0.546949,51.400957
+36449,Gioia_Tauro_ITA_port395,ITA,Europe,15.913639,38.463399
+36450,Odense_DNK_port842,DNK,Europe,10.458798,55.441299
+36451,Barcelona_ESP_port118,ESP,Europe,2.14649,41.337978
+36452,Noumea_NCL_port832,NCL,Oceania and Pacific,166.427563,-22.252809
+36453,Paagoumene_NCL_port870,NCL,Oceania and Pacific,164.18132,-20.492545
+36454,Dover_GBR_port301,GBR,Europe,1.324305,51.120452
+36455,La_Spezia_ITA_port622,ITA,Europe,9.845731,44.099581
+36456,Cadiz_ESP_port201,ESP,Europe,-6.263759,36.52041
+36457,Randers_DNK_port1085,DNK,Europe,10.053023,56.458317
+36458,Voh_NCL_port1372,NCL,Oceania and Pacific,164.682991,-21.011035
+36459,Cartagena_ESP_port219,ESP,Europe,-0.945398,37.57549
+36460,Falmouth_Harbour_GBR_port337,GBR,Europe,-5.054148,50.153003
+36461,Livorno_ITA_port655,ITA,Europe,10.31567,43.571386
+36462,Skagen_DNK_port1204,DNK,Europe,10.594266,57.717821
+36463,Marigot_MAF_port95,MAF,Americas,-63.083093,18.082213
+36464,Ceuta_ESP_port267,ESP,Europe,-5.316015,35.895493
+36465,Fawley_GBR_port342,GBR,Europe,-1.355245,50.839812
+36466,Marina_Di_Carrara_ITA_port706,ITA,Europe,10.042815,44.03291
+36467,Thyboron_DNK_port1296,DNK,Europe,8.222267,56.689866
+36468,Bakar_HRV_port99,HRV,Europe,14.542132,45.28954
+36469,Aberdeen_USA_port2,USA,Americas,-123.847752,46.965982
+36470,Felixstowe_GBR_port343,GBR,Europe,1.293148,51.954111
+36471,Milazzo_ITA_port739,ITA,Europe,15.262934,38.20639
+36472,Omisalj_HRV_port849,HRV,Europe,14.534286,45.219797
+36473,Anchorage_USA_port48,USA,Americas,-149.874329,61.232793
+36474,Castellon_ESP_port317,ESP,Europe,0.008932,39.959236
+36475,Monfalcone_ITA_port758,ITA,Europe,13.551375,45.792625
+36476,Ploce_HRV_port912,HRV,Europe,17.430113,43.04161
+36477,Finnart_Oil_Terminal_GBR_port346,GBR,Europe,-4.833894,56.113832
+36478,Baltimore_USA_port103,USA,Americas,-76.556973,39.25976
+36479,Ferrol_ESP_port344,ESP,Europe,-8.235886,43.475346
+36480,Monopoli_ITA_port761,ITA,Europe,17.305065,40.957637
+36481,Rijeka_HRV_port1101,HRV,Europe,14.431432,45.328015
+36482,Garston_GBR_port376,GBR,Europe,-2.893067,53.291458
+36483,Glasgow_GBR_port399,GBR,Europe,-4.367558,55.878323
+36484,Barbor's_Point_USA_port117,USA,Americas,-158.104029,21.31052
+36485,Gijon_ESP_port394,ESP,Europe,-5.694793,43.560334
+36486,Napoli_ITA_port795,ITA,Europe,14.278909,40.839247
+36487,Split_HRV_port1218,HRV,Europe,16.456971,43.531568
+36488,Goole_GBR_port404,GBR,Europe,-0.884906,53.700304
+36489,Baton_Rouge_USA_port126,USA,Americas,-91.206323,30.437047
+36490,Olbia_ITA_port848,ITA,Europe,9.528682,40.927119
+36491,Huelva_ESP_port483,ESP,Europe,-6.914658,37.193129
+36492,Baku_Port_AZE_port100,AZE,West Central and South Asia,49.732524,40.284611
+36493,Grangemouth_GBR_port415,GBR,Europe,-3.689616,56.021246
+36494,Bay_City_USA_port130,USA,Americas,-83.850253,43.625806
+36495,Ortona_ITA_port861,ITA,Europe,14.413381,42.353317
+36496,La_Coruna_ESP_port617,ESP,Europe,-8.453196,43.342625
+36497,Bangkok_THA_port111,THA,East and Southeast Asia,100.572584,13.683509
+36498,Map_Ta_Phut_THA_port701,THA,East and Southeast Asia,101.142151,12.685714
+36499,Gravesend_GBR_port416,GBR,Europe,0.348941,51.450527
+36500,Beaumont_USA_port134,USA,Americas,-94.030283,30.025823
+36501,Chioggia_ITA_port1003,ITA,Europe,12.269859,45.212785
+36502,Las_Palmas_(de_Gran_Canaria)_ESP_port635,ESP,Europe,-15.411361,28.14805
+36503,Great_Yarmouth_GBR_port417,GBR,Europe,1.732218,52.5882
+36504,Phuket_THA_port904,THA,East and Southeast Asia,98.404751,7.823681
+36505,Bellingham_USA_port143,USA,Americas,-122.500255,48.756388
+36506,Ravenna_ITA_port1004,ITA,Europe,12.252757,44.459445
+36507,Port_Giles_AUS_port953,AUS,Oceania and Pacific,137.760046,-35.02156
+36508,Buka_PNG_port186,PNG,Oceania and Pacific,154.671733,-5.432204
+36509,Daru_PNG_port279,PNG,Oceania and Pacific,143.209495,-9.065995
+36510,Kavieng_Harbor_PNG_port553,PNG,Oceania and Pacific,150.788767,-2.587475
+36511,Kieta_PNG_port565,PNG,Oceania and Pacific,155.638399,-6.218768
+36512,Kimbe_PNG_port569,PNG,Oceania and Pacific,150.147249,-5.550273
+36513,Lae_PNG_port624,PNG,Oceania and Pacific,146.987391,-6.736626
+36514,Madang_PNG_port676,PNG,Oceania and Pacific,145.801679,-5.208767
+36515,Oro_Bay_PNG_port860,PNG,Oceania and Pacific,148.493983,-8.897889
+36516,Port_Moresby_PNG_port970,PNG,Oceania and Pacific,147.084534,-9.400125
+36517,Put_Put_PNG_port1066,PNG,Oceania and Pacific,152.650994,-3.121438
+36518,Rabaul_PNG_port1080,PNG,Oceania and Pacific,152.165367,-4.203391
+36519,Vanimo_PNG_port1352,PNG,Oceania and Pacific,141.297033,-2.680111
+36520,Wewak_Harbor_PNG_port1392,PNG,Oceania and Pacific,143.644738,-3.570756
+36521,Amamapare_IDN_port41,IDN,East and Southeast Asia,136.80309,-4.806829
+36522,Port_Ambon_IDN_port42,IDN,East and Southeast Asia,128.175522,-3.677535
+36523,Ampenan_IDN_port44,IDN,East and Southeast Asia,116.073205,-8.664699
+36524,Atapupu_IDN_port77,IDN,East and Southeast Asia,124.862622,-8.995672
+36525,Balikpapan_IDN_port102,IDN,East and Southeast Asia,116.79598,-1.202534
+36526,Banjarmasin_IDN_port112,IDN,East and Southeast Asia,114.562927,-3.288021
+36527,Banten_IDN_port114,IDN,East and Southeast Asia,105.967568,-6.016932
+36528,Baubau_IDN_port128,IDN,East and Southeast Asia,122.58438,-5.486087
+36529,Akita_JPN_port14,JPN,East and Southeast Asia,140.056199,39.756693
+36530,Ako_JPN_port15,JPN,East and Southeast Asia,134.361614,34.747411
+36531,Amagasaki_JPN_port40,JPN,East and Southeast Asia,135.367795,34.702131
+36532,Aomori_JPN_port59,JPN,East and Southeast Asia,140.760307,40.84226
+36533,Chiba_JPN_port239,JPN,East and Southeast Asia,140.052339,35.52514
+36534,Fukui_JPN_port363,JPN,East and Southeast Asia,136.115139,36.185209
+36535,Fukuyama_Kagoshima_JPN_port364,JPN,East and Southeast Asia,133.438547,34.462879
+36536,Funabashi_JPN_port365,JPN,East and Southeast Asia,139.968108,35.674852
+36537,Fushikitoyama_JPN_port369,JPN,East and Southeast Asia,137.142373,36.768644
+36538,Hachinohe_JPN_port433,JPN,East and Southeast Asia,141.510845,40.545131
+36539,Hakata_JPN_port439,JPN,East and Southeast Asia,130.39765,33.631702
+36540,Hakodate_JPN_port440,JPN,East and Southeast Asia,140.698245,41.798828
+36541,El_Sokhna_EGY_port828,EGY,Africa,32.353922,29.647429
+36542,Hamada_JPN_port445,JPN,East and Southeast Asia,132.051736,34.879404
+36543,Tanjung_Sekong_IDN_port1271,IDN,East and Southeast Asia,106.015366,-5.905541
+36544,Jubail_SAU_port24,SAU,West Central and South Asia,49.66039,27.05573
+36545,Hannan_JPN_port452,JPN,East and Southeast Asia,135.346959,34.456315
+36546,Albany_AUS_port28,AUS,Oceania and Pacific,117.897154,-35.034025
+36547,Higashiharima_JPN_port463,JPN,East and Southeast Asia,134.813469,34.730681
+36548,Larvik_NOR_port634,NOR,Europe,10.048042,59.039949
+36549,Temryuk_RUS_port1283,RUS,Europe,37.376194,45.324186
+36550,Tanjung_Redeb_IDN_port1272,IDN,East and Southeast Asia,117.501075,2.16596
+36551,Dammam_SAU_port275,SAU,West Central and South Asia,50.194397,26.476267
+36552,Port_Botany_AUS_port161,AUS,Oceania and Pacific,151.215895,-33.981535
+36553,Himeji_JPN_port465,JPN,East and Southeast Asia,134.637859,34.775799
+36554,Tuapse_RUS_port1326,RUS,Europe,39.085087,44.099333
+36555,Tanjunguban_IDN_port1273,IDN,East and Southeast Asia,104.202561,1.055762
+36556,Duba_SAU_port304,SAU,West Central and South Asia,35.546597,27.559912
+36557,Brisbane_AUS_port174,AUS,Oceania and Pacific,153.145583,-27.408501
+36558,Aiyion_GRC_port12,GRC,Europe,21.849965,38.335523
+36559,Leixoes_PRT_port999,PRT,Europe,-8.697575,41.194485
+36560,Hiroshima_JPN_port466,JPN,East and Southeast Asia,132.455775,34.347447
+36561,Hitachi_JPN_port468,JPN,East and Southeast Asia,140.615828,36.451953
+36562,Hofu_JPN_port471,JPN,East and Southeast Asia,131.573718,34.02251
+36563,Himekawa_JPN_port472,JPN,East and Southeast Asia,137.844384,37.035437
+36564,Hososhima_JPN_port480,JPN,East and Southeast Asia,131.67069,32.482428
+36565,Imabari_JPN_port490,JPN,East and Southeast Asia,133.018934,34.060156
+36566,Ishikari_Bay_New_Port_JPN_port501,JPN,East and Southeast Asia,141.292319,43.200963
+36567,Ishinomaki_JPN_port502,JPN,East and Southeast Asia,141.277695,38.414153
+36568,Iwakuni_JPN_port508,JPN,East and Southeast Asia,132.23696,34.203742
+36569,Kagoshima_JPN_port528,JPN,East and Southeast Asia,130.542473,31.532843
+36570,Kamaishi_JPN_port533,JPN,East and Southeast Asia,141.889768,39.267763
+36571,Kanazawa_JPN_port537,JPN,East and Southeast Asia,136.614305,36.616539
+36572,Kanda_Fukuoka_JPN_port538,JPN,East and Southeast Asia,130.992863,33.821745
+36573,Karatsu_JPN_port545,JPN,East and Southeast Asia,129.954922,33.476388
+36574,Kashima_Ibaraki_JPN_port548,JPN,East and Southeast Asia,140.68992,35.916562
+36575,Kawasaki_JPN_port555,JPN,East and Southeast Asia,139.74847,35.507025
+36576,Kiire_JPN_port566,JPN,East and Southeast Asia,130.548553,31.38796
+36577,Kikuma_JPN_port567,JPN,East and Southeast Asia,132.862121,34.053659
+36578,Kinuura_JPN_port575,JPN,East and Southeast Asia,136.953437,34.87388
+36579,Kisarazu_JPN_port578,JPN,East and Southeast Asia,139.868108,35.359021
+36580,Kobe_JPN_port581,JPN,East and Southeast Asia,135.229327,34.67294
+36581,Kochi_JPN_port584,JPN,East and Southeast Asia,133.570082,33.526148
+36582,Komatsushima_JPN_port589,JPN,East and Southeast Asia,134.601575,34.048713
+36583,Kudamatsu_JPN_port605,JPN,East and Southeast Asia,131.868302,33.998104
+36584,Kure_Hiroshima_JPN_port610,JPN,East and Southeast Asia,132.56522,34.227084
+36585,Kushiro_JPN_port611,JPN,East and Southeast Asia,144.351317,42.990541
+36586,Maizuru_JPN_port682,JPN,East and Southeast Asia,135.354722,35.474921
+36587,Marugame_JPN_port714,JPN,East and Southeast Asia,133.76157,34.28926
+36588,Matsusaka_JPN_port719,JPN,East and Southeast Asia,136.550347,34.649207
+36589,Matsuyama_JPN_port720,JPN,East and Southeast Asia,132.6991,33.818728
+36590,Mikawa_JPN_port738,JPN,East and Southeast Asia,137.290909,34.73607
+36591,Mishima_Kawanoe_JPN_port749,JPN,East and Southeast Asia,133.555153,34.00595
+36592,Mizushima_JPN_port752,JPN,East and Southeast Asia,133.724292,34.500335
+36593,Muroran_JPN_port780,JPN,East and Southeast Asia,140.971941,42.346095
+36594,Nagasaki_JPN_port785,JPN,East and Southeast Asia,129.840702,32.714452
+36595,Nagoya_Aichi_JPN_port786,JPN,East and Southeast Asia,136.850078,35.036185
+36596,Nanao_JPN_port790,JPN,East and Southeast Asia,136.98042,37.055428
+36597,Naoetsu_JPN_port793,JPN,East and Southeast Asia,138.265671,37.194888
+36598,Niigata_JPN_port822,JPN,East and Southeast Asia,139.170033,37.965616
+36599,Niihama_JPN_port823,JPN,East and Southeast Asia,133.21853,33.955656
+36600,Noshiro_JPN_port829,JPN,East and Southeast Asia,139.996739,40.205112
+36601,Ofunato_JPN_port844,JPN,East and Southeast Asia,141.729145,39.063171
+36602,Oita_JPN_port846,JPN,East and Southeast Asia,131.685812,33.25923
+36603,Onahama_JPN_port850,JPN,East and Southeast Asia,140.883524,36.935937
+36604,Onoda_JPN_port852,JPN,East and Southeast Asia,131.168446,33.974958
+36605,OnomichiItozaki_JPN_port853,JPN,East and Southeast Asia,133.220867,34.415395
+36606,Osaka_JPN_port862,JPN,East and Southeast Asia,135.430026,34.644931
+36607,Otaru_JPN_port866,JPN,East and Southeast Asia,141.012146,43.200899
+36608,Rumoi_JPN_port1116,JPN,East and Southeast Asia,141.64017,43.95875
+36609,Saganoseki_JPN_port1119,JPN,East and Southeast Asia,131.875203,33.254666
+36610,Sakai_JPN_port1127,JPN,East and Southeast Asia,133.232617,35.532734
+36611,Sakaisenboku_JPN_port1128,JPN,East and Southeast Asia,135.422382,34.55784
+36612,Sakaide_JPN_port1129,JPN,East and Southeast Asia,133.849612,34.340451
+36613,Sakato_JPN_port1130,JPN,East and Southeast Asia,139.821917,38.945311
+36614,Sendaishiogama_JPN_port1180,JPN,East and Southeast Asia,141.027554,38.28472
+36615,Shibushi_JPN_port1190,JPN,East and Southeast Asia,131.067099,31.423273
+36616,Shimizu_JPN_port1193,JPN,East and Southeast Asia,138.503846,35.020526
+36617,Susaki_JPN_port1239,JPN,East and Southeast Asia,133.291577,33.392657
+36618,Tachibana_JPN_port1247,JPN,East and Southeast Asia,134.6514,33.87072
+36619,Tagonoura_JPN_port1250,JPN,East and Southeast Asia,138.694049,35.143387
+36620,Takamatsu_JPN_port1254,JPN,East and Southeast Asia,134.068126,34.355809
+36621,Takuma_JPN_port1256,JPN,East and Southeast Asia,133.678488,34.232526
+36622,Tokachi_JPN_port1303,JPN,East and Southeast Asia,143.323105,42.298894
+36623,Tokuyama_JPN_port1304,JPN,East and Southeast Asia,131.782887,34.039907
+36624,Tokyo_JPN_port1305,JPN,East and Southeast Asia,139.792578,35.606071
+36625,Tomakomai_JPN_port1308,JPN,East and Southeast Asia,141.723129,42.637522
+36626,Tsukumi_JPN_port1324,JPN,East and Southeast Asia,131.859952,33.082387
+36627,Malaga_ESP_port686,ESP,Europe,-4.421416,36.708201
+36628,Cabedelo_BRA_port200,BRA,Americas,-34.839548,-6.969398
+36629,Argentia_CAN_port66,CAN,Americas,-53.933546,47.338906
+36630,Gebig_BRA_port382,BRA,Americas,-44.235215,-23.05701
+36631,Goose_Bay_CAN_port405,CAN,Americas,-60.399997,53.342921
+36632,Providence_USA_port1024,USA,Americas,-71.383342,41.786241
+36633,Portland_USA_port993,USA,Americas,-122.735506,45.595239
+36634,Cienfuegos_CUB_port244,CUB,Americas,-80.499611,22.176313
+36635,Praia_da_Vitoria_PRT_port1018,PRT,Europe,-27.052782,38.71153
+36636,Guaiba_Island_Terminal_BRA_port422,BRA,Americas,-43.783076,-22.915555
+36637,Port_Hedland_AUS_port955,AUS,Oceania and Pacific,118.564342,-20.33066
+36638,Karsto_NOR_port547,NOR,Europe,5.505238,59.275112
+36639,Imbituba_BRA_port492,BRA,Americas,-48.653334,-28.230794
+36640,Maloy_NOR_port692,NOR,Europe,5.13693,61.936403
+36641,Baie_Comeau_CAN_port93,CAN,Americas,-68.141362,49.248036
+36642,Itajai_BRA_port505,BRA,Americas,-48.667394,-26.893917
+36643,Portland__ME_USA_port995,USA,Americas,-70.269482,43.636494
+36644,Itaqui_BRA_port506,BRA,Americas,-44.353493,-2.627114
+36645,Port_Adelaide_AUS_port929,AUS,Oceania and Pacific,138.505719,-34.810396
+36646,Macae_BRA_port673,BRA,Americas,-41.768655,-22.386175
+36647,Canaport_(St._John)_CAN_port211,CAN,Americas,-65.98533,45.213386
+36648,Halifax_CAN_port443,CAN,Americas,-63.571851,44.666232
+36649,Madre_De_Deus_BRA_port677,BRA,Americas,-38.620151,-12.748062
+36650,Setubal_PRT_port1184,PRT,Europe,-8.842115,38.499973
+36651,Rouge_River_USA_port1115,USA,Americas,-83.128957,42.284318
+36652,Manaus_BRA_port693,BRA,Americas,-59.960298,-3.134153
+36653,Kristiansand_NOR_port600,NOR,Europe,8.000787,58.145633
+36654,Mariel_CUB_port704,CUB,Americas,-82.755279,23.005399
+36655,Natal_BRA_port799,BRA,Americas,-35.205204,-5.773025
+36656,Paranagua_BRA_port885,BRA,Americas,-48.517135,-25.505239
+36657,Port_De_Aracaju_BRA_port941,BRA,Americas,-36.940532,-10.825369
+36658,Port_De_Salvador_BRA_port944,BRA,Americas,-38.505305,-12.956525
+36659,Porto_Alegre_BRA_port997,BRA,Americas,-51.21938,-29.966459
+36660,Porto_De_Maceio_BRA_port1000,BRA,Americas,-35.723009,-9.679541
+36661,Porto_De_Mucuripe_BRA_port1001,BRA,Americas,-38.471536,-3.713436
+36662,Porto_De_Suape_BRA_port1002,BRA,Americas,-34.97291,-8.389473
+36663,Porto_Pecem_BRA_port1010,BRA,Americas,-38.804692,-3.538117
+36664,Portocel_BRA_port1012,BRA,Americas,-40.058091,-19.83951
+36665,Recife_BRA_port1094,BRA,Americas,-34.868507,-8.050104
+36666,Rio_De_Janeiro_BRA_port1103,BRA,Americas,-43.19949,-22.882677
+36667,Rio_Grande_BRA_port1104,BRA,Americas,-52.102466,-32.088605
+36668,Santos_BRA_port1160,BRA,Americas,-46.336564,-23.917068
+36669,Sao_Francisco_BRA_port1161,BRA,Americas,-48.620474,-26.210395
+36670,Grimsby_GBR_port421,GBR,Europe,-0.076658,53.577796
+36671,Sao_Sebastiao_BRA_port1162,BRA,Americas,-45.40625,-23.802498
+36672,Tubarao_BRA_port1328,BRA,Americas,-40.237875,-20.258827
+36673,Vitoria_BRA_port1368,BRA,Americas,-40.331401,-20.326167
+36674,Arawak_BRB_port63,BRB,Americas,-59.648232,13.286762
+36675,Bridgetown_BRB_port171,BRB,Americas,-59.627448,13.106615
+36676,Arkhangelsk_RUS_port68,RUS,Europe,40.676333,64.525217
+36677,Astrakhan_Port_RUS_port76,RUS,Europe,48.021589,46.384677
+36678,Baltiysk_RUS_port104,RUS,Europe,19.924016,54.637714
+36679,Vanino_RUS_port187,RUS,Europe,140.300631,49.090197
+36680,De_Kastri_RUS_port283,RUS,Europe,140.778241,51.468895
+36681,Dudinka_RUS_port308,RUS,Europe,86.177038,69.403121
+36682,Vysotsk_RUS_port378,RUS,Europe,28.563398,60.603922
+36683,Izhevskoye_RUS_port509,RUS,Europe,20.174927,54.684288
+36684,Kaliningrad_RUS_port530,RUS,Europe,20.452897,54.697223
+36685,Kandalaksha_RUS_port539,RUS,Europe,32.409085,67.137191
+36686,Kavkaz_Oil_Terminal_RUS_port554,RUS,Europe,36.667786,45.336145
+36687,Kondopoga_RUS_port590,RUS,Europe,34.269921,62.184073
+36688,Korsakov_RUS_port594,RUS,Europe,142.850102,46.626676
+36689,Makhachkala_RUS_port684,RUS,Europe,47.472581,43.008077
+36690,Murmansk_RUS_port779,RUS,Europe,33.049003,68.988874
+36691,Nakhodka_RUS_port787,RUS,Europe,132.887339,42.80369
+36692,Novorossiysk_RUS_port833,RUS,Europe,37.808721,44.723456
+36693,Taman_RUS_port978,RUS,Europe,36.675675,45.140063
+36694,Primorsk_RUS_port1020,RUS,Europe,28.731191,60.336941
+36695,Ust-Luga_RUS_port1095,RUS,Europe,28.405665,59.682666
+36696,Rostov-Na-Donu_RUS_port1112,RUS,Europe,39.679375,47.194784
+36697,Saint_Petersburg_RUS_port1150,RUS,Europe,30.112184,59.89972
+36698,Shala_Pristan_RUS_port1186,RUS,Europe,35.976078,61.812117
+36699,Palm_Beach_USA_port876,USA,Americas,-80.055815,26.768017
+36700,El_Guamache_VEN_port318,VEN,Americas,-64.02942,10.877324
+36701,Timaru_NZL_port1299,NZL,Oceania and Pacific,171.2561,-44.385431
+36702,Drammen_NOR_port302,NOR,Europe,10.239602,59.737425
+36703,Panama_City_USA_port879,USA,Americas,-85.665329,30.155821
+36704,Harbor_Yeweiju_CHN_port453,CHN,East and Southeast Asia,118.945263,38.089195
+36705,El_Palito_VEN_port320,VEN,Americas,-68.13573,10.483396
+36706,Wellington_NZL_port1388,NZL,Oceania and Pacific,174.830474,-41.256889
+36707,Pascagoula_USA_port888,USA,Americas,-88.521978,30.346883
+36708,Finnsnes_NOR_port347,NOR,Europe,18.080904,69.221786
+36709,Huizhou_CHN_port484,CHN,East and Southeast Asia,114.598229,22.734821
+36710,Jose_Terminal_VEN_port524,VEN,Americas,-64.86795,10.067585
+36711,Whangerei_NZL_port1393,NZL,Oceania and Pacific,174.488189,-35.842383
+36712,Philadelphia_USA_port901,USA,Americas,-75.137539,39.904377
+36713,Flekkefjord_NOR_port348,NOR,Europe,6.889601,58.276333
+36714,Jiangyin_CHN_port517,CHN,East and Southeast Asia,120.159341,31.932404
+36715,La_Guaira_VEN_port618,VEN,Americas,-66.94548,10.601022
+36716,Avatiu_COK_port81,COK,Oceania and Pacific,-159.784274,-21.203865
+36717,Floro_NOR_port349,NOR,Europe,5.057204,61.603735
+36718,Richmond__CA_USA_port920,USA,Americas,-122.377093,37.923534
+36719,Jinzhou_Wan_CHN_port521,CHN,East and Southeast Asia,121.018068,40.777549
+36720,Maracaibo_VEN_port703,VEN,Americas,-71.60888,10.624241
+36721,Aveiro_PRT_port82,PRT,Europe,-8.719994,40.629814
+36722,Port_Aransas_USA_port932,USA,Americas,-97.071497,27.846683
+36723,Fredrikstad_NOR_port356,NOR,Europe,10.957433,59.186364
+36724,Lanqiao_Port_CHN_port632,CHN,East and Southeast Asia,119.35685,35.110483
+36725,Palua_VEN_port878,VEN,Americas,-62.70946,8.347349
+36726,Figueira_Da_Foz_PRT_port345,PRT,Europe,-8.846579,40.147277
+36727,Port_Arthur_USA_port933,USA,Americas,-93.931048,29.881703
+36728,Glomfjord_NOR_port400,NOR,Europe,13.936847,66.810047
+36729,Lianyungang_CHN_port644,CHN,East and Southeast Asia,119.435966,34.74133
+36730,Puerto_Cabello_VEN_port1029,VEN,Americas,-67.995473,10.472527
+36731,Port_Everglades_USA_port951,USA,Americas,-80.124396,26.081051
+36732,Funchal_PRT_port367,PRT,Europe,-16.73221,32.741571
+36733,Halden_NOR_port441,NOR,Europe,11.375496,59.115001
+36734,Longkou_Gang_CHN_port661,CHN,East and Southeast Asia,120.282183,37.659763
+36735,Puerto_La_Cruz_VEN_port1049,VEN,Americas,-64.614852,10.230818
+36736,Port_Hueneme_USA_port956,USA,Americas,-119.209445,34.156052
+36737,Horta_PRT_port478,PRT,Europe,-28.621544,38.533022
+36738,Puerto_Miranda_VEN_port1051,VEN,Americas,-71.537254,10.764386
+36739,Hammerfest_NOR_port449,NOR,Europe,23.629077,70.66197
+36740,Longyan_Port_CHN_port662,CHN,East and Southeast Asia,122.655403,37.407225
+36741,Port_Lavaca_USA_port963,USA,Americas,-96.544332,28.675573
+36742,Lisbon_PRT_port653,PRT,Europe,-9.12057,38.677891
+36743,Punta_Cardon_VEN_port1063,VEN,Americas,-70.224577,11.630129
+36744,Haroysundet_NOR_port456,NOR,Europe,7.062589,62.862162
+36745,Nantong_CHN_port792,CHN,East and Southeast Asia,120.837444,31.986285
+36746,Ningbo_CHN_port824,CHN,East and Southeast Asia,121.881841,29.920769
+36747,Bahia_De_Valparaiso_CHL_port89,CHL,Americas,-71.627739,-33.033244
+36748,Bahia_Quintero_(Ventanas)_CHL_port90,CHL,Americas,-71.483951,-32.766963
+36749,San_Vicente_CHL_port92,CHL,Americas,-73.121999,-36.742877
+36750,Caleta_Patillos_CHL_port208,CHL,Americas,-70.194934,-20.786541
+36751,Coronel_CHL_port263,CHL,Americas,-73.162199,-37.025469
+36752,Iquique_CHL_port499,CHL,Americas,-70.158485,-20.206007
+36753,Lirquen_CHL_port652,CHL,Americas,-72.982129,-36.717897
+36754,Mejillones_CHL_port728,CHL,Americas,-70.395964,-23.081828
+36755,Puerto_Caldera_CHL_port1031,CHL,Americas,-70.827433,-27.051515
+36756,Puerto_Chanaral_CHL_port1034,CHL,Americas,-70.642468,-26.355665
+36757,Puerto_Montt_CHL_port1053,CHL,Americas,-72.974798,-41.493098
+36758,Puerto_San_Antonio_CHL_port1058,CHL,Americas,-71.618855,-33.593245
+36759,Rada_De_Arica_CHL_port1082,CHL,Americas,-70.322855,-18.473348
+36760,Tocopilla_CHL_port1302,CHL,Americas,-70.212039,-22.094653
+36761,Punta_Arenas_CHL_port1432,CHL,Americas,-70.867852,-53.130331
+36762,Antwerp_BEL_port57,BEL,Europe,4.317802,51.279355
+36763,Bruges_BEL_port178,BEL,Europe,3.213401,51.245041
+36764,Ghent_BEL_port393,BEL,Europe,3.766942,51.13029
+36765,Port_Alma_AUS_port930,AUS,Oceania and Pacific,150.860112,-23.584812
+36766,Portmouth_USA_port996,USA,Americas,-70.78807,43.093031
+36767,Cherry_Point_USA_port236,USA,Americas,-122.713935,48.85252
+36768,Sines_PRT_port1200,PRT,Europe,-8.830416,37.956809
+36769,Oostende_BEL_port855,BEL,Europe,2.963311,51.21861
+36770,Rayong_THA_port1093,THA,East and Southeast Asia,101.312106,12.658903
+36771,Zeebrugge_BEL_port1424,BEL,Europe,3.212225,51.326268
+36772,Kristiansund_NOR_port601,NOR,Europe,7.756192,63.108391
+36773,Benicia_USA_port144,USA,Americas,-122.131922,38.052037
+36774,Apia_WSM_port60,WSM,Oceania and Pacific,-171.760232,-13.826069
+36775,Porto_Di_Lido-Venezia_ITA_port1005,ITA,Europe,12.242393,45.450522
+36776,Port_Bonython_AUS_port937,AUS,Oceania and Pacific,137.769354,-32.988893
+36777,Apra_Harbor_GUM_port61,GUM,Oceania and Pacific,144.675364,13.460282
+36778,Aspropyrgos_GRC_port75,GRC,Europe,23.598511,38.024213
+36779,Port_Kembla_AUS_port959,AUS,Oceania and Pacific,150.884485,-34.462099
+36780,Presque_Isle_USA_port1019,USA,Americas,-87.394316,46.561139
+36781,Aratu_BRA_port62,BRA,Americas,-38.487991,-12.78345
+36782,Eleusis_GRC_port322,GRC,Europe,23.533408,38.042193
+36783,Marin_ESP_port705,ESP,Europe,-8.697032,42.399261
+36784,Clarkson_CAN_port248,CAN,Americas,-79.617755,43.497678
+36785,Heraklion_GRC_port500,GRC,Europe,25.146975,35.344237
+36786,Laem_Chabang_THA_port1197,THA,East and Southeast Asia,100.899992,13.088734
+36787,Belem_BRA_port140,BRA,Americas,-48.659859,-1.50069
+36788,La_Habana_CUB_port86,CUB,Americas,-82.333717,23.12767
+36789,Brasil_Port_BRA_port166,BRA,Americas,-41.019924,-21.850656
+36790,Belawan_IDN_port139,IDN,East and Southeast Asia,98.707366,3.788543
+36791,Kavala_GRC_port552,GRC,Europe,24.499911,40.954159
+36792,Matanzas_CUB_port718,CUB,Americas,-81.542567,23.062907
+36793,Bell_Bay_AUS_port940,AUS,Oceania and Pacific,146.85716,-41.129373
+36794,Benoa_IDN_port145,IDN,East and Southeast Asia,115.35346,-8.631208
+36795,Heysham_GBR_port462,GBR,Europe,-2.913479,54.034665
+36796,Markenes_NOR_port708,NOR,Europe,19.359024,69.234501
+36797,Boston_USA_port159,USA,Americas,-71.036172,42.377175
+36798,Lakselv_NOR_port630,NOR,Europe,15.586872,67.362777
+36799,Hamilton_CAN_port447,CAN,Americas,-79.810432,43.271902
+36800,Malamocco_ITA_port1006,ITA,Europe,12.327198,45.33113
+36801,Agioi_Oil_Terminal_GRC_port845,GRC,Europe,23.074038,37.921202
+36802,Bitung_IDN_port151,IDN,East and Southeast Asia,125.176868,1.440344
+36803,Whiffen_Head_CAN_port256,CAN,Americas,-54.000483,47.788741
+36804,Motril_ESP_port772,ESP,Europe,-3.521956,36.72133
+36805,Prince_Rupert_CAN_port1021,CAN,Americas,-130.33776,54.266683
+36806,Blanglancang_IDN_port152,IDN,East and Southeast Asia,97.065719,5.23094
+36807,Songkhla_THA_port1211,THA,East and Southeast Asia,100.571273,7.228638
+36808,San_Diego_USA_port1140,USA,Americas,-117.147177,32.685386
+36809,Ormos_Aliveriou_GRC_port859,GRC,Europe,24.063953,38.375125
+36810,Moa_CUB_port223,CUB,Americas,-74.908927,20.652471
+36811,Bontang_LNG_Terminal_IDN_port156,IDN,East and Southeast Asia,117.492567,0.096887
+36812,Immingham_GBR_port493,GBR,Europe,-0.226276,53.641885
+36813,Patras_GRC_port889,GRC,Europe,21.727758,38.240889
+36814,Cilacap_IDN_port245,IDN,East and Southeast Asia,109.038834,-7.710107
+36815,Oristano_ITA_port1007,ITA,Europe,8.560153,39.864152
+36816,Port_Latta_AUS_port962,AUS,Oceania and Pacific,145.382049,-40.851832
+36817,Piraeus_GRC_port908,GRC,Europe,23.603747,37.952446
+36818,Cirebon_IDN_port246,IDN,East and Southeast Asia,108.59151,-6.73591
+36819,Bridgeport_USA_port170,USA,Americas,-73.169651,41.169048
+36820,Donggala_IDN_port297,IDN,East and Southeast Asia,119.828895,-0.745021
+36821,Bilbao_ESP_port1038,ESP,Europe,-3.045961,43.34131
+36822,Dumai_IDN_port309,IDN,East and Southeast Asia,101.418824,1.717389
+36823,Nuevitas_Bay_CUB_port835,CUB,Americas,-77.229556,21.553747
+36824,Thathong_THA_port1288,THA,East and Southeast Asia,99.366519,9.175864
+36825,Ende_IDN_port325,IDN,East and Southeast Asia,121.653875,-8.850509
+36826,Harmac_CAN_port455,CAN,Americas,-123.865723,49.14104
+36827,Ipswich_GBR_port498,GBR,Europe,1.161809,52.037021
+36828,Gorontalo_IDN_port407,IDN,East and Southeast Asia,123.064894,0.505023
+36829,Mo_i_Rana_NOR_port753,NOR,Europe,14.138487,66.308643
+36830,Palermo_ITA_port1008,ITA,Europe,13.367774,38.13021
+36831,Gresik_IDN_port420,IDN,East and Southeast Asia,112.644235,-7.140468
+36832,San_Francisco_USA_port1141,USA,Americas,-122.387081,37.75519
+36833,Brownsville_USA_port177,USA,Americas,-97.381566,25.958583
+36834,Carboneras_ESP_port1039,ESP,Europe,-1.907726,36.96943
+36835,Garrucha_ESP_port1041,ESP,Europe,-1.81786,37.18231
+36836,Banjul_GMB_port113,GMB,Africa,-16.574152,13.444436
+36837,Inverness_GBR_port507,GBR,Europe,-4.232214,57.490324
+36838,Porto_Torres_ITA_port1011,ITA,Europe,8.359909,40.833654
+36839,Brunswick_USA_port180,USA,Americas,-81.519679,31.131852
+36840,Bizerte_TUN_port115,TUN,Africa,9.873088,37.259933
+36841,Pasajes_ESP_port1044,ESP,Europe,-1.908168,43.318894
+36842,King's_Lynn_GBR_port571,GBR,Europe,0.392431,52.764694
+36843,Buffington_USA_port185,USA,Americas,-87.410115,41.641117
+36844,Gabes_TUN_port371,TUN,Africa,10.08894,33.918816
+36845,Puerto_Del_Rosario_ESP_port1046,ESP,Europe,-13.856216,28.495011
+36846,Hull_GBR_port573,GBR,Europe,-0.263785,53.740566
+36847,Burns_Harbor_USA_port195,USA,Americas,-87.14127,41.632564
+36848,Port_Lincoln_AUS_port964,AUS,Oceania and Pacific,135.8702,-34.721999
+36849,Indonesia_Morowali_Industrial_Park_IDN_port496,IDN,East and Southeast Asia,122.169143,-2.821667
+36850,Santiago_De_Cuba_CUB_port1156,CUB,Americas,-75.85639,20.013831
+36851,Sfax_TUN_port733,TUN,Africa,10.771883,34.727565
+36852,La_Baie_(Port_Alfred)_CAN_port615,CAN,Americas,-70.8554,48.364856
+36853,Tanjung_Priok_IDN_port514,IDN,East and Southeast Asia,106.905488,-6.100545
+36854,Leith_GBR_port639,GBR,Europe,-3.174222,55.982918
+36855,Mongstad_NOR_port760,NOR,Europe,5.044242,60.821736
+36856,Indiana_Harbor_USA_port495,USA,Americas,-87.448419,41.667316
+36857,Sagunto_ESP_port1120,ESP,Europe,-0.223272,39.64481
+36858,Sandusky_USA_port1149,USA,Americas,-82.729834,41.458314
+36859,Jayapura_IDN_port516,IDN,East and Southeast Asia,140.719166,-2.535492
+36860,Calumet_Harbor_USA_port209,USA,Americas,-87.558528,41.682701
+36861,Port_Pirie_AUS_port974,AUS,Oceania and Pacific,138.009496,-33.167038
+36862,Kasim_Terminal_IDN_port549,IDN,East and Southeast Asia,131.026441,-1.313952
+36863,Skhira_TUN_port1206,TUN,Africa,10.144581,34.337342
+36864,Bahia_De_Las_Minas_PAN_port87,PAN,Americas,-79.820356,9.389723
+36865,Kendari_IDN_port558,IDN,East and Southeast Asia,122.604504,-3.978834
+36866,Kota_Baru_IDN_port595,IDN,East and Southeast Asia,116.229413,-3.245142
+36867,Kupang_IDN_port609,IDN,East and Southeast Asia,123.528209,-10.196597
+36868,LNG_Tangguh_IDN_port614,IDN,East and Southeast Asia,133.128757,-2.439776
+36869,Lafarge_IDN_port625,IDN,East and Southeast Asia,95.244321,5.452013
+36870,Lingkas_IDN_port651,IDN,East and Southeast Asia,117.593441,3.286518
+36871,Manokwari_Road_IDN_port696,IDN,East and Southeast Asia,134.053194,-0.915338
+36872,Maumere_IDN_port722,IDN,East and Southeast Asia,122.241217,-8.624806
+36873,Merak_Mas_Terminal_IDN_port731,IDN,East and Southeast Asia,106.09602,-5.936562
+36874,Merauke_IDN_port732,IDN,East and Southeast Asia,140.392425,-8.476709
+36875,PLTU_Semen_Tonasa_IDN_port869,IDN,East and Southeast Asia,119.50008,-4.815965
+36876,Palembang_IDN_port875,IDN,East and Southeast Asia,104.825179,-2.98616
+36877,Panjang_IDN_port881,IDN,East and Southeast Asia,105.330172,-5.493014
+36878,Parepare_IDN_port886,IDN,East and Southeast Asia,119.626006,-4.002997
+36879,Pelabuhan_Tanjung_Wangi_IDN_port893,IDN,East and Southeast Asia,114.397552,-8.141008
+36880,PelabuhanRatuCoalPowerPlant_IDN_port894,IDN,East and Southeast Asia,106.246442,-6.953377
+36881,Pomalaa_IDN_port923,IDN,East and Southeast Asia,121.589385,-4.129033
+36882,Pontianak_IDN_port925,IDN,East and Southeast Asia,109.294324,0.006325
+36883,Probolinggo_IDN_port1022,IDN,East and Southeast Asia,113.415712,-7.717113
+36884,Pulau_Baai_IDN_port1061,IDN,East and Southeast Asia,102.289916,-3.912624
+36885,Samarinda_IDN_port1137,IDN,East and Southeast Asia,117.192226,-0.551281
+36886,Sampit_IDN_port1138,IDN,East and Southeast Asia,112.974825,-2.507127
+36887,Sekupang_IDN_port1178,IDN,East and Southeast Asia,103.955547,1.130811
+36888,Semarang_IDN_port1179,IDN,East and Southeast Asia,110.424129,-6.949628
+36889,Basuo_CHN_port123,CHN,East and Southeast Asia,108.629353,19.078696
+36890,Cairns_AUS_port204,AUS,Oceania and Pacific,145.7732,-16.941216
+36891,Bayuquan_CHN_port133,CHN,East and Southeast Asia,122.066842,40.26513
+36892,Uleelheue_IDN_port1337,IDN,East and Southeast Asia,95.525982,5.596377
+36893,Yeysk_RUS_port1413,RUS,Europe,38.273832,46.727611
+36894,Beihai_CHN_port136,CHN,East and Southeast Asia,109.067152,21.472551
+36895,Dampier_AUS_port276,AUS,Oceania and Pacific,116.742476,-20.626687
+36896,Shoaiba_SAU_port519,SAU,West Central and South Asia,39.542495,20.652583
+36897,Waingapu_IDN_port1377,IDN,East and Southeast Asia,120.249494,-9.639093
+36898,Jacksonville_USA_port513,USA,Americas,-81.583034,30.383326
+36899,Bohai_Bay_CHN_port154,CHN,East and Southeast Asia,117.867244,38.323131
+36900,Ashdod_ISR_port73,ISR,West Central and South Asia,34.6685,31.836309
+36901,Darwin_AUS_port280,AUS,Oceania and Pacific,130.901904,-12.497947
+36902,Juaymah_SAU_port526,SAU,West Central and South Asia,49.97698,26.803191
+36903,Amirabad_Port_IRN_port43,IRN,West Central and South Asia,53.365271,36.850682
+36904,Ashkelon_ISR_port74,ISR,West Central and South Asia,34.539134,31.640774
+36905,Lake_Charles_USA_port629,USA,Americas,-93.311488,30.190647
+36906,Changshu_(Suzhou)_CHN_port227,CHN,East and Southeast Asia,120.964273,31.75778
+36907,King_Fahd_Port_SAU_port570,SAU,West Central and South Asia,38.271704,23.950875
+36908,Devonport_AUS_port288,AUS,Oceania and Pacific,146.365908,-41.182658
+36909,Anzali_IRN_port58,IRN,West Central and South Asia,49.469959,37.475152
+36910,Esperance_AUS_port331,AUS,Oceania and Pacific,121.900737,-33.872174
+36911,Los_Angeles-Long_Beach_USA_port664,USA,Americas,-118.243788,33.755692
+36912,Rabigh_SAU_port1081,SAU,West Central and South Asia,39.05376,22.638734
+36913,Changzhou_CHN_port228,CHN,East and Southeast Asia,119.998275,31.974231
+36914,Bandar-E_Pars_Terminal_IRN_port105,IRN,West Central and South Asia,52.51243,27.56362
+36915,Fremantle_AUS_port361,AUS,Oceania and Pacific,115.770524,-32.152033
+36916,Manitowoc_USA_port695,USA,Americas,-87.663306,44.093186
+36917,Ras_Al_Mishab_SAU_port1088,SAU,West Central and South Asia,48.817095,27.888279
+36918,Chaozhou_CHN_port229,CHN,East and Southeast Asia,117.109333,23.568073
+36919,Bandar_Shahid_Rajaee_IRN_port106,IRN,West Central and South Asia,56.062827,27.139605
+36920,Geelong_AUS_port383,AUS,Oceania and Pacific,144.365373,-38.095293
+36921,Haifa_ISR_port435,ISR,West Central and South Asia,35.035023,32.810511
+36922,Menominee_USA_port730,USA,Americas,-87.602496,45.096776
+36923,Ras_Al-Khair_SAU_port1089,SAU,West Central and South Asia,49.187193,27.540055
+36924,Piombino_ITA_port1013,ITA,Europe,10.544951,42.937018
+36925,Chiwan_CHN_port242,CHN,East and Southeast Asia,110.03399,19.962737
+36926,Geraldton_AUS_port391,AUS,Oceania and Pacific,114.594193,-28.776094
+36927,Ras_Tanura_SAU_port1091,SAU,West Central and South Asia,50.122915,26.671689
+36928,Bandar_Abbas_IRN_port107,IRN,West Central and South Asia,56.202945,27.1475
+36929,Papeete_PYF_port882,PYF,Oceania and Pacific,-149.573877,-17.531998
+36930,Miami_USA_port736,USA,Americas,-80.183266,25.778217
+36931,Dalian_CHN_port273,CHN,East and Southeast Asia,121.770301,38.987035
+36932,Pozzuoli_ITA_port1017,ITA,Europe,14.116415,40.822865
+36933,Gladstone_AUS_port398,AUS,Oceania and Pacific,151.215528,-23.81908
+36934,Yanbu_SAU_port1408,SAU,West Central and South Asia,38.070306,24.077152
+36935,Bandar_Khomeini_IRN_port108,IRN,West Central and South Asia,49.067614,30.435665
+36936,Milwaukee_USA_port742,USA,Americas,-87.907584,43.017995
+36937,Vado_Ligure_ITA_port1083,ITA,Europe,8.437281,44.270525
+36938,Uturoa_PYF_port1344,PYF,Oceania and Pacific,-151.440829,-16.731038
+36939,Shuwaikh_KWT_port25,KWT,West Central and South Asia,47.923897,29.352106
+36940,Bushehr_IRN_port196,IRN,West Central and South Asia,50.834673,28.991537
+36941,Gorgon_LNG_AUS_port406,AUS,Oceania and Pacific,115.459762,-20.792322
+36942,Dandong_CHN_port277,CHN,East and Southeast Asia,124.146859,39.810249
+36943,Auckland_NZL_port79,NZL,Oceania and Pacific,174.773952,-36.8428
+36944,Chabahar_IRN_port226,IRN,West Central and South Asia,60.61108,25.29604
+36945,Gove_AUS_port411,AUS,Oceania and Pacific,136.716695,-12.196956
+36946,Salerno_ITA_port1135,ITA,Europe,14.746029,40.674146
+36947,Mobile_USA_port754,USA,Americas,-88.066735,30.665036
+36948,Savannah_USA_port1170,USA,Americas,-81.10052,32.104025
+36949,Montreal_CAN_port766,CAN,Americas,-73.534802,45.544554
+36950,Port_Walcott_AUS_port981,AUS,Oceania and Pacific,117.165651,-20.608286
+36951,Namsos_NOR_port789,NOR,Europe,11.506893,64.46104
+36952,Balboa_PAN_port101,PAN,Americas,-79.565472,8.955322
+36953,Portland_AUS_port992,AUS,Oceania and Pacific,141.617185,-38.354042
+36954,Searsport_USA_port1174,USA,Americas,-68.902602,44.456131
+36955,New_Westminster_CAN_port814,CAN,Americas,-122.977568,49.175105
+36956,Narvik_NOR_port796,NOR,Europe,17.411026,68.422317
+36957,Charco_Azul_PAN_port230,PAN,Americas,-82.878245,8.206368
+36958,Sydney_AUS_port1243,AUS,Oceania and Pacific,151.185617,-33.85321
+36959,Seattle_USA_port1175,USA,Americas,-122.345762,47.57185
+36960,Port_Angeles_CAN_port931,CAN,Americas,-123.454329,48.128799
+36961,Odda_NOR_port841,NOR,Europe,6.535189,60.089695
+36962,Chiriqui_Grande_PAN_port240,PAN,Americas,-82.121021,8.95424
+36963,South_Louisiana_USA_port1214,USA,Americas,-90.867811,30.123795
+36964,Channel-Port_aux_Basques_CAN_port935,CAN,Americas,-59.141087,47.581782
+36965,Thevenard_AUS_port1294,AUS,Oceania and Pacific,133.64844,-32.148514
+36966,Bayside_Charlotte_CAN_port936,CAN,Americas,-67.137624,45.162959
+36967,Stockton_USA_port1229,USA,Americas,-121.310883,37.947969
+36968,Manzanillo_PAN_port700,PAN,Americas,-79.882155,9.367894
+36969,Townsville_AUS_port1315,AUS,Oceania and Pacific,146.836412,-19.256466
+36970,Port_Cartier_CAN_port938,CAN,Americas,-66.800002,50.029869
+36971,Oslo_NOR_port864,NOR,Europe,10.742987,59.896704
+36972,Duluth_USA_port1236,USA,Americas,-92.091001,46.719287
+36973,Colon_PAN_port1035,PAN,Americas,-79.878792,9.373325
+36974,Wallaroo_AUS_port1380,AUS,Oceania and Pacific,137.619583,-33.930071
+36975,Port_Dover_CAN_port946,CAN,Americas,-80.098606,42.808151
+36976,Swanport_USA_port1241,USA,Americas,-146.383603,61.083459
+36977,Porsgrunn_NOR_port928,NOR,Europe,9.595305,59.115128
+36978,Puerto_Cristobal_PAN_port1037,PAN,Americas,-79.906544,9.345538
+36979,Weipa_AUS_port1387,AUS,Oceania and Pacific,141.876477,-12.65388
+36980,Quebec_CAN_port1075,CAN,Americas,-71.206158,46.795334
+36981,Western_Port_AUS_port1391,AUS,Oceania and Pacific,145.212493,-38.307376
+36982,Rorvik_NOR_port1107,NOR,Europe,11.282438,64.859369
+36983,Sydney_USA_port1245,USA,Americas,-60.216596,46.176009
+36984,Bahia_De_Matarani_PER_port88,PER,Americas,-72.107788,-17.004633
+36985,Sarnia_CAN_port1166,CAN,Americas,-82.413324,42.954964
+36986,Whyalla_AUS_port1395,AUS,Oceania and Pacific,137.590202,-33.008517
+36987,Sandnessjoen_NOR_port1148,NOR,Europe,12.65364,66.023606
+36988,Tacoma_USA_port1248,USA,Americas,-122.391212,47.253566
+36989,Bahia_San_Nicolas_PER_port91,PER,Americas,-75.239493,-15.258179
+36990,Sept_Iles_CAN_port1181,CAN,Americas,-66.410809,50.178025
+36991,Sauda_NOR_port1169,NOR,Europe,6.360781,59.646193
+36992,Aabenraa_DNK_port1,DNK,Europe,9.428137,55.042542
+36993,Tampa_USA_port1259,USA,Americas,-82.419791,27.898341
+36994,Conchan_Oil_Terminal_PER_port259,PER,Americas,-76.926783,-12.248992
+36995,Saint_John_CAN_port1219,CAN,Americas,-66.036889,45.2724
+36996,Aalborg_DNK_port29,DNK,Europe,9.991279,57.054413
+36997,Texas_City_USA_port1285,USA,Americas,-94.912765,29.37581
+36998,Paita_PER_port873,PER,Americas,-81.106493,-5.081938
+36999,Slagentangen_NOR_port1208,NOR,Europe,10.514381,59.318198
+37000,Saint_John's_CAN_port1220,CAN,Americas,-52.704365,47.560318
+37001,Aarhus_DNK_port67,DNK,Europe,10.229251,56.151135
+37002,Toledo_USA_port1306,USA,Americas,-83.467562,41.679919
+37003,Puerto_Bayovar_PER_port1026,PER,Americas,-81.058479,-5.801063
+37004,Stavanger_NOR_port1225,NOR,Europe,5.726419,58.945262
+37005,Thunder_Bay_CAN_port1295,CAN,Americas,-89.243403,48.384179
+37006,Two_Harbors_USA_port1333,USA,Americas,-91.392636,47.200611
+37007,Esbjerg_DNK_port328,DNK,Europe,8.467058,55.463122
+37008,Toronto_CAN_port1312,CAN,Americas,-79.39048,43.651535
+37009,Steinkjer_NOR_port1226,NOR,Europe,11.336094,64.004046
+37010,Puerto_De_Chimbote_PER_port1040,PER,Americas,-78.588516,-9.085461
+37011,Stura_NOR_port1231,NOR,Europe,4.865805,60.593557
+37012,Fredericia_DNK_port354,DNK,Europe,9.746944,55.557895
+37013,Vancouver_USA_port1351,USA,Americas,-122.727412,45.638023
+37014,Trois_Rivieres_CAN_port1320,CAN,Americas,-72.553068,46.332965
+37015,Puerto_Del_Callao_PER_port1045,PER,Americas,-77.140231,-12.047309
+37016,Tananger_NOR_port1263,NOR,Europe,5.591876,58.924168
+37017,Frederikshavn_DNK_port355,DNK,Europe,10.545881,57.438478
+37018,Wilmington__DE_USA_port1398,USA,Americas,-75.521655,39.704857
+37019,Vancouver_CAN_port1350,CAN,Americas,-123.028904,49.289964
+37020,Puerto_Ilo_PER_port1047,PER,Americas,-71.357688,-17.618732
+37021,Liverpool_GBR_port654,GBR,Europe,-3.009156,53.429286
+37022,Santa_Cruz_De_La_Palma_ESP_port1152,ESP,Europe,-17.767009,28.676125
+37023,Canaveral_Harbor_USA_port212,USA,Americas,-80.615949,28.410978
+37024,Sousse_TUN_port1213,TUN,Africa,10.645082,35.824513
+37025,London_GBR_port658,GBR,Europe,0.154356,51.486822
+37026,Santa_Cruz_De_Tenerife_ESP_port1153,ESP,Europe,-16.235723,28.477779
+37027,Charleston_USA_port231,USA,Americas,-79.921158,32.899296
+37028,Tunis_TUN_port1329,TUN,Africa,10.283344,36.806388
+37029,London_Gateway_GBR_port659,GBR,Europe,0.516336,51.510259
+37030,Santander_ESP_port1155,ESP,Europe,-3.821288,43.426188
+37031,Zarzis_TUN_port1423,TUN,Africa,11.114183,33.481978
+37032,Chester_USA_port237,USA,Americas,-75.340919,39.852882
+37033,Bar_MNE_port116,MNE,Europe,19.084548,42.088499
+37034,Londonderry_GBR_port660,GBR,Europe,-7.253793,55.039921
+37035,Sevilla_ESP_port1185,ESP,Europe,-5.994782,37.319106
+37036,Barranquilla_COL_port120,COL,Americas,-74.779461,10.995983
+37037,Cleveland_USA_port249,USA,Americas,-81.675118,41.473819
+37038,Medway_GBR_port726,GBR,Europe,0.746922,51.42672
+37039,Tarragona_ESP_port1277,ESP,Europe,1.202306,41.102579
+37040,Buenaventura_COL_port183,COL,Americas,-77.066496,3.894389
+37041,Corpus_Christi_USA_port264,USA,Americas,-97.379908,27.841227
+37042,Medway_City_GBR_port727,GBR,Europe,0.514238,51.392625
+37043,Torrevieja_ESP_port1314,ESP,Europe,-0.696813,37.974811
+37044,Cartagena_COL_port218,COL,Americas,-75.512912,10.335006
+37045,Davisville_Depot_USA_port282,USA,Americas,-71.419147,41.608362
+37046,Milford_Haven_GBR_port740,GBR,Europe,-5.023499,51.700543
+37047,Valencia_ESP_port1348,ESP,Europe,-0.322345,39.44221
+37048,Covenas_Offshore_Term._COL_port266,COL,Americas,-75.698628,9.40422
+37049,EL_Segundo_USA_port314,USA,Americas,-118.40198,33.914907
+37050,Vigo_ESP_port1363,ESP,Europe,-8.723488,42.241493
+37051,New_Holland_GBR_port810,GBR,Europe,-0.359116,53.703594
+37052,Puerto_Bolivar_COL_port1027,COL,Americas,-71.96257,12.25028
+37053,Empire_USA_port324,USA,Americas,-124.25923,43.427157
+37054,Villagarcia_De_Arosa_ESP_port1365,ESP,Europe,-8.778904,42.596286
+37055,Newport_GBR_port817,GBR,Europe,-2.978991,51.561685
+37056,Puerto_Nuevo_COL_port1054,COL,Americas,-74.219209,11.050319
+37057,Everett_USA_port333,USA,Americas,-122.223692,47.977131
+37058,Peterhead_GBR_port899,GBR,Europe,-1.786873,57.493176
+37059,Santa_Marta_COL_port1154,COL,Americas,-74.215009,11.251458
+37060,Fourchon_USA_port352,USA,Americas,-90.205343,29.130343
+37061,Basseterre_KNA_port122,KNA,Americas,-62.708467,17.287356
+37062,Plymouth_GBR_port914,GBR,Europe,-4.155979,50.377871
+37063,Freeport_USA_port358,USA,Americas,-95.32605,28.943937
+37064,Charlestown_KNA_port232,KNA,Americas,-62.622982,17.109795
+37065,Poole_GBR_port926,GBR,Europe,-1.990204,50.716369
+37066,Galveston_USA_port373,USA,Americas,-94.80457,29.309761
+37067,Portland_Harbour_GBR_port994,GBR,Europe,-2.437413,50.57058
+37068,Gary_USA_port377,USA,Americas,-87.339554,41.619653
+37069,Portsmouth_Harbour_GBR_port1014,GBR,Europe,-1.107423,50.805554
+37070,Shoreham_Harbour_GBR_port1194,GBR,Europe,-0.225077,50.829178
+37071,Grand_Haven_USA_port412,USA,Americas,-86.212808,43.051031
+37072,Southampton_GBR_port1216,GBR,Europe,-1.429532,50.902062
+37073,Green_Bay_USA_port418,USA,Americas,-88.020023,44.522666
+37074,Gulfport_USA_port428,USA,Americas,-89.092927,30.35564
+37075,Sunderland_GBR_port1234,GBR,Europe,-1.361674,54.910399
+37076,Hilo_USA_port464,USA,Americas,-155.055626,19.727737
+37077,Honolulu_USA_port476,USA,Americas,-157.903513,21.328969
+37078,Teesport_GBR_port1279,GBR,Europe,-1.149997,54.603718
+37080,Thamesport_GBR_port1289,GBR,Europe,0.685666,51.437876
+37081,Tilbury_GBR_port1298,GBR,Europe,0.342468,51.458526
+37082,Dung_Quat_VNM_port213,VNM,East and Southeast Asia,108.801865,15.404665
+37083,Da_Nang_VNM_port269,VNM,East and Southeast Asia,108.229647,16.115138
+37084,Hai_Phong_VNM_port434,VNM,East and Southeast Asia,106.747485,20.844069
+37085,Hon_Gai_VNM_port473,VNM,East and Southeast Asia,107.054839,20.994542
+37086,Nghe_Tinh_VNM_port819,VNM,East and Southeast Asia,105.762275,19.215247
+37087,Cai_Mep_VNM_port903,VNM,East and Southeast Asia,107.02606,10.571698
+37088,Port_of_Can_Tho_VNM_port983,VNM,East and Southeast Asia,105.7023,10.112241
+37089,Quy_Nhon_VNM_port1078,VNM,East and Southeast Asia,109.244448,13.776105
+37090,Saigon_VNM_port1291,VNM,East and Southeast Asia,106.766152,10.736241
+37091,Vung_Tau_VNM_port1375,VNM,East and Southeast Asia,107.091735,10.390881
+37092,Cap_Haitien_HTI_port214,HTI,Americas,-72.195695,19.759544
+37093,Port_Au_Prince_HTI_port934,HTI,Americas,-72.357832,18.628068
+37094,Vaasa_FIN_port1346,FIN,Europe,21.561595,63.087489
+37095,Saint-Marc_HTI_port1125,HTI,Americas,-72.70279,19.109488
+37096,Cape_Town_ZAF_port215,ZAF,Africa,18.448229,-33.915432
+37097,Varkaus_FIN_port1354,FIN,Europe,27.906467,62.314499
+37098,Durban_ZAF_port311,ZAF,Africa,31.023022,-29.88213
+37099,East_London_ZAF_port315,ZAF,Africa,27.900881,-33.028106
+37100,Port_Elizabeth_ZAF_port948,ZAF,Africa,25.622625,-33.903368
+37101,Richards_Bay_ZAF_port1099,ZAF,Africa,32.039373,-28.792399
+37102,Saldanha_Bay_ZAF_port1133,ZAF,Africa,18.007713,-32.997781
+37103,Castries_LCA_port221,LCA,Americas,-61.009274,13.994441
+37104,Vieux_Fort_LCA_port1362,LCA,Americas,-60.952983,13.721903
+37105,Gdansk_POL_port380,POL,Europe,18.693644,54.375797
+37106,Charlotte_Amalie_VIR_port233,VIR,Americas,-64.938405,18.33385
+37107,Gdynia_POL_port381,POL,Europe,18.524511,54.535562
+37108,Swinoujscie_POL_port1242,POL,Europe,14.275254,53.902991
+37109,Szczecin_POL_port1246,POL,Europe,14.587266,53.437821
+37110,Limetree_Bay_VIR_port649,VIR,Americas,-64.756723,17.705674
+37111,Georgetown_CYM_port389,CYM,Americas,-81.383809,19.296293
+37112,Nantes_FRA_port791,FRA,Europe,-1.616274,47.192351
+37113,Keelung_TWN_port238,TWN,East and Southeast Asia,121.752006,25.14718
+37114,Georgetown_GUY_port390,GUY,Americas,-58.169552,6.798369
+37115,Hualien_TWN_port482,TWN,East and Southeast Asia,121.627898,23.98211
+37116,Linden_GUY_port650,GUY,Americas,-58.302648,5.999991
+37117,Nice_FRA_port820,FRA,Europe,7.284024,43.694331
+37118,Kaohsiung_TWN_port541,TWN,East and Southeast Asia,120.322685,22.561528
+37119,New_Amsterdam_GUY_port807,GUY,Americas,-57.519248,6.228604
+37120,Ajaccio_FRA_port939,FRA,Europe,8.741036,41.923887
+37121,Mailiao_TWN_port681,TWN,East and Southeast Asia,120.19594,23.791485
+37122,Caen_FRA_port942,FRA,Europe,-0.29133,49.224608
+37123,Honiara_SLB_port475,SLB,Oceania and Pacific,159.994644,-9.422319
+37124,Port_Jerome_FRA_port958,FRA,Europe,0.53228,49.481813
+37125,Taichung_TWN_port1252,TWN,East and Southeast Asia,120.504967,24.254571
+37126,Mbulo_SLB_port724,SLB,Oceania and Pacific,160.637696,-9.643438
+37127,Port_Saint_Louis_Du_Rhone_FRA_port976,FRA,Europe,4.836492,43.411406
+37128,Taipei_TWN_port1261,TWN,East and Southeast Asia,121.380719,25.156631
+37129,Ndora_SLB_port802,SLB,Oceania and Pacific,157.556007,-8.390354
+37130,Le_Havre_FRA_port985,FRA,Europe,0.209382,49.472061
+37131,Chittagong_BGD_port241,BGD,West Central and South Asia,91.813854,22.281246
+37132,Noro_SLB_port972,SLB,Oceania and Pacific,157.198992,-8.22842
+37133,Rouen_FRA_port986,FRA,Europe,1.043596,49.397755
+37134,Dhaka_BGD_port289,BGD,West Central and South Asia,90.448706,23.662418
+37135,Seghe_SLB_port1176,SLB,Oceania and Pacific,157.934143,-8.586886
+37136,Port-De-Bouc_FRA_port990,FRA,Europe,5.0092,43.38879
+37137,Mongla_BGD_port759,BGD,West Central and South Asia,89.589684,22.503419
+37138,Golfito_CRI_port402,CRI,Americas,-83.167106,8.636993
+37139,Port-La-Nouvelle_FRA_port991,FRA,Europe,3.054141,43.023159
+37140,Puerto_Caldera_CRI_port1032,CRI,Americas,-84.715854,9.912483
+37141,Payra_BGD_port890,BGD,West Central and South Asia,90.305701,21.997893
+37142,Puerto_Moin_CRI_port1052,CRI,Americas,-83.089253,10.001523
+37143,Brest_FRA_port1084,FRA,Europe,-4.460256,48.385346
+37144,Kralendijk_BES_port598,BES,Americas,-68.277033,12.148538
+37145,Kingstown_VCT_port574,VCT,Americas,-61.235511,13.158942
+37146,Oranjestad_BES_port857,BES,Americas,-62.9863,17.477733
+37147,Saint-Malo_FRA_port1124,FRA,Europe,-2.017868,48.645196
+37148,Grand_Turk_TCA_port414,TCA,Americas,-71.147819,21.435204
+37149,Clifton_Pier_BHS_port251,BHS,Americas,-77.544625,25.005152
+37150,Sete_FRA_port1183,FRA,Europe,3.727374,43.415796
+37151,Providenciales_TCA_port1025,TCA,Americas,-72.279852,21.740551
+37152,Freeport_BHS_port357,BHS,Americas,-78.762666,26.524515
+37153,St_Nazaire_FRA_port1222,FRA,Europe,-2.203073,47.28306
+37154,Gustavia_BLM_port430,BLM,Americas,-62.852646,17.90299
+37155,Georgetown_BHS_port388,BHS,Americas,-75.767894,23.506738
+37156,Gwadar_PAK_port431,PAK,West Central and South Asia,62.338565,25.108953
+37157,Beirut_LBN_port132,LBN,West Central and South Asia,35.528526,33.902342
+37158,Matthew_Town_BHS_port721,BHS,Americas,-73.646164,21.046857
+37159,Karachi_PAK_port543,PAK,West Central and South Asia,66.983217,24.823275
+37160,Saida_LBN_port1173,LBN,West Central and South Asia,35.395078,33.603553
+37161,Nassau_BHS_port798,BHS,Americas,-77.341958,25.080664
+37162,Muhammad_Bin_Qasim_PAK_port775,PAK,West Central and South Asia,67.321819,24.808385
+37163,Tripoli_LBN_port1274,LBN,West Central and South Asia,35.826673,34.453988
+37164,Nicholls_Town_BHS_port821,BHS,Americas,-78.027018,25.175754
+37165,Hong_Kong_HKG_port474,HKG,East and Southeast Asia,114.096652,22.335109
+37166,Berdyansk_UKR_port135,UKR,Europe,36.776569,46.752471
+37167,Coles_Bay_Oil_Terminal_SXM_port253,SXM,Americas,-63.080616,18.02425
+37168,Sihanoukville_KHM_port535,KHM,East and Southeast Asia,103.527457,10.679
+37169,Chornomorsk_UKR_port489,UKR,Europe,30.656566,46.331599
+37170,Philipsburg_SXM_port902,SXM,Americas,-63.045266,18.011648
+37171,Sitrah_BHR_port1203,BHR,West Central and South Asia,50.667942,26.189356
+37172,Kerch_UKR_port559,UKR,Europe,36.463934,45.337536
+37173,Colombo_LKA_port254,LKA,West Central and South Asia,79.839787,6.949982
+37174,Lamu_KEN_port631,KEN,Africa,40.914481,-2.196463
+37175,Mariupol_UKR_port707,UKR,Europe,37.505079,47.054354
+37176,Hambantota_LKA_port678,LKA,West Central and South Asia,81.094659,6.128669
+37177,Mombasa_KEN_port757,KEN,Africa,39.634467,-4.048092
+37178,Mykolaiv_UKR_port782,UKR,Europe,32.01556,46.939475
+37179,Trincomalee_LKA_port1319,LKA,West Central and South Asia,81.198808,8.562149
+37180,Kiritimati_KIR_port576,KIR,Oceania and Pacific,-157.486216,2.007167
+37181,Odesa_UKR_port843,UKR,Europe,30.738071,46.501283
+37182,Yap_FSM_port255,FSM,Oceania and Pacific,138.125052,9.51537
+37183,Betio_(Tarawa)_KIR_port1276,KIR,Oceania and Pacific,172.933836,1.36351
+37184,Pivdennyi_UKR_port1419,UKR,Europe,31.018057,46.633347
+37185,Kosrae_FSM_port640,FSM,Oceania and Pacific,162.956392,5.351521
+37186,Koper_SVN_port592,SVN,Europe,13.748467,45.557317
+37187,Beira_MOZ_port137,MOZ,Africa,34.839839,-19.81107
+37188,Chuuk_FSM_port755,FSM,Oceania and Pacific,151.84031,7.445425
+37189,Malakal_PLW_port688,PLW,Oceania and Pacific,134.456433,7.332262
+37190,Maputo_MOZ_port702,MOZ,Africa,32.521038,-25.955631
+37191,Pohnpei_FSM_port927,FSM,Oceania and Pacific,158.202193,6.979564
+37192,Lumut_BRN_port671,BRN,East and Southeast Asia,114.472713,4.67221
+37193,Nacala_MOZ_port784,MOZ,Africa,40.651184,-14.535351
+37194,Conakry_GIN_port258,GIN,Africa,-13.715241,9.514143
+37195,Muara_Harbor_BRN_port774,BRN,East and Southeast Asia,115.090284,5.011106
+37196,Pemba_MOZ_port896,MOZ,Africa,40.486775,-12.96679
+37197,Kamsar_GIN_port536,GIN,Africa,-14.606813,10.648182
+37198,Kunda_EST_port607,EST,Europe,26.544508,59.520363
+37199,Belize_City_BLZ_port142,BLZ,Americas,-88.202428,17.481497
+37200,Constanta_ROU_port260,ROU,Europe,28.648439,44.131743
+37201,Muuga-Port_of_Tallinn_EST_port781,EST,Europe,24.968951,59.493901
+37202,Big_Creek_BLZ_port148,BLZ,Americas,-88.403639,16.515396
+37203,Midia_ROU_port737,ROU,Europe,28.659239,44.341687
+37204,Paldiski_EST_port874,EST,Europe,24.064533,59.347841
+37205,Berbera_SOM_port146,SOM,Africa,44.996979,10.432943
+37206,Corinto_NIC_port261,NIC,Americas,-87.16901,12.481009
+37207,Parnu_EST_port887,EST,Europe,24.493988,58.395607
+37208,La_Plata_ARG_port621,ARG,Americas,-57.907677,-34.871911
+37209,Bahia_Blanca_ARG_port1048,ARG,Americas,-62.283465,-38.782142
+37210,Puerto_Madryn_ARG_port1050,ARG,Americas,-65.044405,-42.728835
+37211,Puerto_San_Martin_ARG_port1059,ARG,Americas,-60.750374,-32.656664
+37212,Quequen_ARG_port1077,ARG,Americas,-58.707102,-38.575045
+37213,Rosario_ARG_port1108,ARG,Americas,-60.573481,-33.048565
+37214,San_Nicolas_ARG_port1145,ARG,Americas,-60.128311,-33.391265
+37215,Zarate_ARG_port1422,ARG,Americas,-59.102284,-34.031115
+37216,Bullen_Baai_CUW_port189,CUW,Americas,-69.020579,12.189417
+37217,Caracas_Bay_CUW_port216,CUW,Americas,-68.86188,12.072588
+37218,Willemstad_CUW_port1397,CUW,Americas,-68.930001,12.123763
+37219,Burgas_BGR_port193,BGR,Europe,27.482266,42.469485
+37220,Varna_BGR_port1355,BGR,Europe,27.90808,43.192267
+37221,Butinge_Oil_Terminal_LTU_port197,LTU,Europe,21.106577,56.059829
+37222,Klaipeda_LTU_port579,LTU,Europe,21.138121,55.684221
+37223,Calcutta_IND_port207,IND,West Central and South Asia,88.299581,22.535744
+37224,Chennai_(Madras)_IND_port235,IND,West Central and South Asia,80.294251,13.100467
+37225,Dahej_IND_port271,IND,West Central and South Asia,72.575115,21.702998
+37226,Dhamra_Port_IND_port290,IND,West Central and South Asia,86.959502,20.827737
+37227,Haldia_IND_port442,IND,West Central and South Asia,88.104194,22.057791
+37228,Jaigad_Port_IND_port511,IND,West Central and South Asia,73.218673,17.295235
+37229,Kakinada_IND_port529,IND,West Central and South Asia,82.271893,16.987074
+37230,Kamarajar_Port_IND_port534,IND,West Central and South Asia,80.338546,13.279331
+37231,Deendayal_(Kandla)_IND_port540,IND,West Central and South Asia,70.215655,23.009119
+37232,Karaikal_IND_port544,IND,West Central and South Asia,79.842558,10.840534
+37233,Cochin_(Kochi)_IND_port583,IND,West Central and South Asia,76.259222,9.969352
+37234,Krishnapatnam_Port_IND_port599,IND,West Central and South Asia,80.117922,14.26065
+37235,Magdalla_IND_port679,IND,West Central and South Asia,72.677435,21.134292
+37236,Mormugao_IND_port709,IND,West Central and South Asia,73.801531,15.407319
+37237,Mumbai-Jawaharlal_Nehru_(Nhava_Sheva)_IND_port776,IND,West Central and South Asia,72.93965,18.917323
+37238,Mundra_IND_port777,IND,West Central and South Asia,69.622019,22.76297
+37239,Navlakhi_IND_port801,IND,West Central and South Asia,70.452451,22.957243
+37240,New_Mangalore_IND_port811,IND,West Central and South Asia,74.81888,12.937764
+37241,Paradip_IND_port883,IND,West Central and South Asia,86.648922,20.280453
+37242,Pipavav_IND_port907,IND,West Central and South Asia,71.465684,20.907894
+37243,Sikka_IND_port1199,IND,West Central and South Asia,69.807865,22.364837
+37244,V._O._Chidambaranar_(Tuticorin)_IND_port1331,IND,West Central and South Asia,78.188897,8.765928
+37245,Visakhapatnam_IND_port1367,IND,West Central and South Asia,83.231409,17.65545
+37246,Port_of_Sohar_OMN_port988,OMN,West Central and South Asia,56.612718,24.511687
+37247,Esmeraldas_ECU_port330,ECU,Americas,-79.650697,0.990456
+37248,Qalhat_LNG_Terminal_OMN_port1068,OMN,West Central and South Asia,59.415852,22.651957
+37249,Massawa_ERI_port751,ERI,Africa,39.46164,15.59948
+37250,Guayaquil_ECU_port426,ECU,Americas,-79.918915,-2.261146
+37251,Montevideo_URY_port764,URY,Americas,-56.213813,-34.888091
+37252,La_Libertad_ECU_port619,ECU,Americas,-80.900457,-2.222869
+37253,Moroni_COM_port769,COM,Africa,43.246951,-11.705418
+37254,Manta_ECU_port697,ECU,Americas,-80.723999,-0.93662
+37255,Moutsamoudu_COM_port773,COM,Africa,44.392402,-12.167761
+37256,Puerto_Bolivar_ECU_port1028,ECU,Americas,-79.998774,-3.259295
+37257,Nauru_NRU_port800,NRU,Oceania and Pacific,166.910801,-0.530581
+37258,Neiafu_TON_port803,TON,Oceania and Pacific,-173.984955,-18.652043
+37259,Gibraltar_GIB_port332,GIB,Europe,-5.359922,36.136631
+37260,Nuku'alofa_TON_port836,TON,Oceania and Pacific,-175.18117,-21.13871
+37261,Falmouth_JAM_port336,JAM,Americas,-77.648997,18.493441
+37262,Nouadhibou_MRT_port830,MRT,Africa,-17.046435,20.848939
+37263,Kingston_JAM_port572,JAM,Americas,-76.804437,17.982904
+37264,Nouakchott_MRT_port831,MRT,Africa,-16.0256,17.99243
+37265,Okaram_TKM_port847,TKM,West Central and South Asia,53.836281,38.047369
+37266,Montego_Bay_JAM_port763,JAM,Americas,-77.933351,18.460709
+37267,Turkmenbashi_Port_TKM_port1330,TKM,West Central and South Asia,53.006177,40.009602
+37268,Ocho_Rios_JAM_port840,JAM,Americas,-77.114824,18.409485
+37269,Paarden_Baai_-_(Orangestad)_ABW_port871,ABW,Americas,-70.013423,12.497816
+37270,Port_Esquivel_JAM_port949,JAM,Americas,-77.131544,17.89282
+37271,Sint_Nicolaas_Baai_ABW_port1202,ABW,Americas,-69.906197,12.431879
+37272,Rio_Bueno_JAM_port1102,JAM,Americas,-77.433231,18.46317
+37273,Pago_Pago_Harbor_ASM_port872,ASM,Oceania and Pacific,-170.683183,-14.280016
+37274,Fort_De_France_MTQ_port350,MTQ,Americas,-61.046956,14.601754
+37275,Palmeira_CPV_port877,CPV,Africa,-22.983647,16.754461
+37276,Freetown_SLE_port360,SLE,Africa,-13.201867,8.486641
+37277,Port_Vale_Knights_CPV_port979,CPV,Africa,-24.503547,14.921123
+37278,Funafuti_TUV_port366,TUV,Oceania and Pacific,179.195302,-8.502723
+37279,Turku_FIN_port368,FIN,Europe,22.18747,60.444753
+37280,Porto_Da_Praia_CPV_port998,CPV,Africa,-23.499686,14.91005
+37281,Hamina_FIN_port448,FIN,Europe,27.163096,60.533175
+37282,Porto_Grande_CPV_port1009,CPV,Africa,-24.99566,16.894221
+37283,Hanko_FIN_port450,FIN,Europe,22.92974,59.820111
+37284,Sal_Rei_CPV_port1131,CPV,Africa,-22.924822,16.179326
+37285,Helsinki_FIN_port460,FIN,Europe,25.046789,60.185864
+37286,Paramaribo_SUR_port884,SUR,Americas,-55.157775,5.78435
+37287,Imatra_FIN_port491,FIN,Europe,28.831986,61.236873
+37288,Guayanilla_PRI_port910,PRI,Americas,-66.749201,17.996049
+37289,Inkoo_FIN_port497,FIN,Europe,23.927545,60.017612
+37290,Puerto_Yabucoa_PRI_port1060,PRI,Americas,-65.841508,18.047807
+37291,Jakobstad_FIN_port515,FIN,Europe,22.703847,63.70702
+37292,San_Juan_PRI_port1143,PRI,Americas,-66.115975,18.437816
+37293,Joensuu_FIN_port522,FIN,Europe,29.752629,62.583517
+37294,Point_Noire_COG_port919,COG,Africa,11.835854,-4.785478
+37295,Pointe_A_Pitre_GLP_port922,GLP,Americas,-61.548693,16.230548
+37296,Joutseno_FIN_port525,FIN,Europe,28.46124,61.133484
+37297,Port_Est_REU_port950,REU,Africa,55.307424,-20.930884
+37298,Kaskinen_FIN_port550,FIN,Europe,21.218976,62.356438
+37299,Kyaukpyu_MMR_port961,MMR,East and Southeast Asia,93.682468,19.362568
+37300,Kaukas_FIN_port551,FIN,Europe,28.23716,61.069323
+37301,Yangon_MMR_port1086,MMR,East and Southeast Asia,96.212776,16.71605
+37302,Kemi_FIN_port557,FIN,Europe,24.524142,65.665685
+37303,Port_Louis_MUS_port965,MUS,Africa,57.49586,-20.149418
+37304,Kokkola_FIN_port586,FIN,Europe,23.039283,63.855198
+37305,Port_Sudan_SDN_port977,SDN,Africa,37.233344,19.603933
+37306,Kotka_FIN_port597,FIN,Europe,26.926442,60.462417
+37307,Suakin_SDN_port1172,SDN,Africa,37.349482,19.11596
+37308,Pori_FIN_port698,FIN,Europe,21.454093,61.612595
+37309,Puerto_Quetzal_GTM_port1057,GTM,Americas,-90.790038,13.926409
+37310,Naantali_FIN_port783,FIN,Europe,22.062716,60.454731
+37311,Puerto_Barrios_GTM_port1159,GTM,Americas,-88.608231,15.7094
+37312,Oulu_FIN_port867,FIN,Europe,25.425246,64.998171
+37313,Ras_Laffan_QAT_port1090,QAT,West Central and South Asia,51.590499,25.908507
+37314,Skoldvik_FIN_port1015,FIN,Europe,25.536039,60.312124
+37315,Raahe_FIN_port1079,FIN,Europe,24.407476,64.658048
+37316,Al_Ruwais_QAT_port1117,QAT,West Central and South Asia,51.205305,26.145591
+37317,Rauma_FIN_port1092,FIN,Europe,21.460928,61.121133
+37318,Doha-Umm_Said_QAT_port1342,QAT,West Central and South Asia,51.567132,24.963588
+37319,Tornio_FIN_port1311,FIN,Europe,24.170362,65.768086
+37320,Road_Harbor_VGB_port1106,VGB,Americas,-64.60402,18.422605
+37321,Roseau_DMA_port1110,DMA,Americas,-61.389091,15.311968
+37322,Rota_MNP_port1113,MNP,Oceania and Pacific,145.133862,14.135252
+37323,Saipan_MNP_port1126,MNP,Oceania and Pacific,145.734911,15.225143
+37324,Tinian_MNP_port1300,MNP,Oceania and Pacific,145.620303,14.965072
+37325,Sao_Tome_STP_port1163,STP,Africa,6.652341,0.35216
+37326,Sekondi_GHA_port1177,GHA,Africa,-1.702414,4.938595
+37327,Takoradi_GHA_port1255,GHA,Africa,-1.741934,4.89173
+37328,Tema_GHA_port1282,GHA,Africa,0.00079,5.626168
+37329,Serangoon_Harbor_SGP_port1182,SGP,East and Southeast Asia,104.034531,1.358262
+37331,Port_of_Saint_John's_ATG_port1221,ATG,Americas,-61.851031,17.123927
+37332,Saint_George's_GRD_port1223,GRD,Americas,-61.747961,12.040756
+37333,Victoria_SYC_port1361,SYC,Africa,55.462275,-4.622742
+37334,Bosaso_SOM_port157,SOM,Africa,49.181128,11.290612
+37336,Tallinn_EST_port1258,EST,Europe,24.712658,59.4486
+37337,Mogadishu_SOM_port778,SOM,Africa,45.334631,2.024425
+37338,Cork_IRL_port262,IRL,Europe,-8.360437,51.872498
+37339,Ebeye_MHL_port612,MHL,Oceania and Pacific,167.73607,8.728954
+37340,Bintulu_Port_MYS_port149,MYS,East and Southeast Asia,113.077426,3.271024
+37341,Drogheda_IRL_port303,IRL,Europe,-6.339268,53.716998
+37342,Majuro_MHL_port683,MHL,Oceania and Pacific,171.365074,7.084937
+37343,Johor_MYS_port523,MYS,East and Southeast Asia,103.919904,1.457451
+37344,Dublin_IRL_port307,IRL,Europe,-6.204936,53.346325
+37345,Puerto_Castilla_HND_port1033,HND,Americas,-85.96831,16.007135
+37346,Kemaman_Harbor_MYS_port556,MYS,East and Southeast Asia,103.459111,4.257503
+37347,Shannon_Foynes_IRL_port353,IRL,Europe,-9.073834,52.618272
+37348,Kirteh_Oil_Terminal_MYS_port577,MYS,East and Southeast Asia,103.452834,4.574618
+37349,Puerto_Cortes_HND_port1036,HND,Americas,-87.948564,15.844512
+37350,Galway_IRL_port374,IRL,Europe,-9.044159,53.269694
+37351,Kota_Kinabalu_MYS_port596,MYS,East and Southeast Asia,116.081712,5.994757
+37352,Puerto_De_Hencan_HND_port1043,HND,Americas,-87.42549,13.402295
+37353,Limerick_IRL_port648,IRL,Europe,-8.647991,52.656189
+37354,Kuantan_New_Port_MYS_port603,MYS,East and Southeast Asia,103.393181,3.981726
+37355,Lautoka_FJI_port636,FJI,Oceania and Pacific,177.441209,-17.606747
+37356,Warren_Point_GBR_port1382,GBR,Europe,-6.264554,54.103292
+37357,Kuching_MYS_port604,MYS,East and Southeast Asia,110.421678,1.566258
+37359,Waterford_IRL_port1384,IRL,Europe,-7.040144,52.267323
+37360,Lahad_Datu_MYS_port628,MYS,East and Southeast Asia,118.360091,5.02107
+37361,Malau_FJI_port687,FJI,Oceania and Pacific,179.362926,-16.364086
+37362,Cotonou_BEN_port265,BEN,Africa,2.422924,6.345724
+37363,Lumut_MYS_port672,MYS,East and Southeast Asia,100.643376,4.227366
+37364,Suva_FJI_port1240,FJI,Oceania and Pacific,178.424976,-18.116931
+37365,Daesan_KOR_port270,KOR,East and Southeast Asia,126.403673,37.013227
+37366,Pelabuhan_Sansakan_MYS_port891,MYS,East and Southeast Asia,118.060255,5.805289
+37367,Port_Gentil_GAB_port952,GAB,Africa,8.771981,-0.68692
+37368,Gwangyang_(Kwangyang)_KOR_port432,KOR,East and Southeast Asia,127.716553,34.876697
+37369,Pelabuhan_Sungai_Udang_MYS_port892,MYS,East and Southeast Asia,102.135797,2.263627
+37370,Port_Owendo_GAB_port973,GAB,Africa,9.499877,0.29727
+37371,Incheon_KOR_port494,KOR,East and Southeast Asia,126.620082,37.444358
+37372,Port_Dickson_MYS_port945,MYS,East and Southeast Asia,101.789579,2.549917
+37373,Liepaja_LVA_port646,LVA,Europe,21.017655,56.535592
+37374,Gunsan_KOR_port608,KOR,East and Southeast Asia,126.594601,35.973698
+37375,Port_Klang_MYS_port960,MYS,East and Southeast Asia,101.340306,2.972595
+37376,Riga_LVA_port1100,LVA,Europe,24.086621,57.018065
+37377,Masan_KOR_port715,KOR,East and Southeast Asia,128.645445,35.200103
+37378,Penang_MYS_port1062,MYS,East and Southeast Asia,100.389982,5.37975
+37379,Pohang_KOR_port915,KOR,East and Southeast Asia,129.408735,36.035239
+37380,Ventspils_LVA_port1357,LVA,Europe,21.577057,57.405402
+37381,Busan_KOR_port1065,KOR,East and Southeast Asia,128.938595,35.089551
+37382,Port_of_Sabah_MYS_port1164,MYS,East and Southeast Asia,116.125895,6.074811
+37383,Lobito_AGO_port656,AGO,Africa,13.565558,-12.343494
+37384,Pyeongtaek_KOR_port1067,KOR,East and Southeast Asia,126.784628,36.975128
+37385,Tanjung_Pelepas_MYS_port1269,MYS,East and Southeast Asia,103.546403,1.349983
+37386,Luanda_AGO_port665,AGO,Africa,13.288104,-8.781235
+37387,Donghae_KOR_port1309,KOR,East and Southeast Asia,129.138459,37.488091
+37388,Tg_Mani_MYS_port1286,MYS,East and Southeast Asia,111.337153,2.150721
+37389,Malongo_AGO_port691,AGO,Africa,12.204378,-5.393136
+37390,Ulsan_KOR_port1338,KOR,East and Southeast Asia,129.378084,35.486473
+37391,Victoria_MYS_port1360,MYS,East and Southeast Asia,115.237708,5.259429
+37392,Namibe_AGO_port788,AGO,Africa,12.135061,-15.158559
+37393,Dakar_SEN_port272,SEN,Africa,-17.426102,14.68346
+37394,Bissau_GNB_port150,GNB,Africa,-15.57618,11.859972
+37395,Soyo_Angola_LNG_Terminal_AGO_port1217,AGO,Africa,12.337237,-6.122822
+37396,Dar_Es_Salaam_TZA_port278,TZA,Africa,39.296196,-6.843549
+37397,Bonny_NGA_port155,NGA,Africa,7.157021,4.42069
+37398,Lome_TGO_port657,TGO,Africa,1.282709,6.144825
+37399,Zanzibar_TZA_port1421,TZA,Africa,39.192535,-6.156446
+37400,Calabar_NGA_port205,NGA,Africa,8.325139,5.007883
+37401,Luderitz_Bay_NAM_port668,NAM,Africa,15.153253,-26.641241
+37402,Degrad_Des_Cannes_GUF_port284,GUF,Americas,-52.27523,4.857108
+37403,Koko_NGA_port587,NGA,Africa,5.460396,5.999492
+37404,Walvis_Bay_NAM_port1381,NAM,Africa,14.489506,-22.953583
+37405,Saint-Laurent-du-Maroni_GUF_port1123,GUF,Americas,-54.035465,5.494342
+37406,Lagos-Apapa-Tin_Can_Island_NGA_port626,NGA,Africa,3.334134,6.447337
+37407,Luganville_(Santo)_VUT_port669,VUT,Oceania and Pacific,167.190086,-15.514717
+37408,Vassiliko_CYP_port291,CYP,West Central and South Asia,33.31349,34.723131
+37409,Onne_NGA_port851,NGA,Africa,7.158459,4.688026
+37410,Port_Vila_VUT_port980,VUT,Oceania and Pacific,168.301932,-17.75584
+37411,Port_Harcourt_NGA_port954,NGA,Africa,7.006066,4.765987
+37412,Larnaca_CYP_port633,CYP,West Central and South Asia,33.641558,34.92955
+37413,Sapele_NGA_port1165,NGA,Africa,5.647356,5.921431
+37414,Macau_MAC_port674,MAC,East and Southeast Asia,113.557846,22.155384
+37415,Limassol_CYP_port647,CYP,West Central and South Asia,33.015213,34.650668
+37416,Warri_NGA_port1383,NGA,Africa,5.721272,5.516632
+37417,Male_MDV_port689,MDV,West Central and South Asia,73.491983,4.188649
+37418,Dili_TLS_port292,TLS,East and Southeast Asia,125.561537,-8.548699
+37419,Brades_MSR_port164,MSR,Americas,-62.205157,16.803379
+37420,Marsaxlokk_MLT_port711,MLT,Europe,14.537962,35.821634
+37421,Hera_port_TLS_port461,TLS,East and Southeast Asia,125.68901,-8.53687
+37422,Montserrat_MSR_port913,MSR,Americas,-62.221838,16.704336
+37423,Valletta_MLT_port1349,MLT,Europe,14.499001,35.877513
+37424,Djibouti_DJI_port294,DJI,Africa,43.103719,11.597464
+37425,Brake_DEU_port165,DEU,Europe,8.48991,53.343592
+37426,Douala_CMR_port299,CMR,Africa,9.683369,4.052881
+37427,Matadi_COD_port717,COD,Africa,13.444367,-5.827041
+37428,Port_De_Kribi_CMR_port943,CMR,Africa,9.861209,2.724931
+37429,Bremen_DEU_port167,DEU,Europe,8.777096,53.094765
+37430,Port_Sultan_Qaboos_OMN_port745,OMN,West Central and South Asia,58.565953,23.628842
+37431,Durres_ALB_port312,ALB,Europe,19.444,41.340641
+37432,Bremerhaven_DEU_port168,DEU,Europe,8.555057,53.549441
+37433,Salalah_OMN_port746,OMN,West Central and South Asia,54.00832,16.942295
+37434,Vlora_ALB_port1371,ALB,Europe,19.466802,40.4627
+37435,Brunsbuettel_DEU_port179,DEU,Europe,9.185432,53.903675
+37436,Duqm_OMN_port984,OMN,West Central and South Asia,57.717361,19.670667
+37437,Port_de_Longoni_MYT_port982,MYT,Africa,45.167845,-12.72484
+37438,Cuxhaven_DEU_port268,DEU,Europe,8.721034,53.852794
+37439,Emden_DEU_port323,DEU,Europe,7.1837,53.345805
+37440,Hamburg_DEU_port446,DEU,Europe,9.964294,53.516401
+37441,Husum_DEU_port485,DEU,Europe,9.036435,54.47157
+37442,Kiel_DEU_port564,DEU,Europe,10.15897,54.325182
+37443,Lubeck-Travemunde_DEU_port667,DEU,Europe,10.856055,53.942234
+37444,Rostock_DEU_port1111,DEU,Europe,12.110181,54.139417
+37445,Sassnitz_DEU_port1168,DEU,Europe,13.589808,54.485452
+37446,Wilhelmshaven_DEU_port1396,DEU,Europe,8.124444,53.580314
+37447,Wismar_DEU_port1401,DEU,Europe,11.453837,53.904902
+37448,Brighton_TTO_port172,TTO,Americas,-61.629762,10.247171
+37449,Chaguaramas_TTO_port225,TTO,Americas,-61.640376,10.680853
+37451,Point_Fortin_TTO_port916,TTO,Americas,-61.689666,10.181756
+37452,Point_Lisas_TTO_port917,TTO,Americas,-61.481166,10.397074
+37453,Pointe_A_Pierre_TTO_port921,TTO,Americas,-61.454494,10.324097
+37454,Port_of_Spain_TTO_port989,TTO,Americas,-61.520184,10.652734
+37455,Buchanan_LBR_port181,LBR,Africa,-10.044098,5.865644
+37456,Monrovia_LBR_port762,LBR,Africa,-10.794029,6.341982
+37457,Buenos_Aires_ARG_port184,ARG,Americas,-58.352372,-34.61975
+37458,Campana_ARG_port210,ARG,Americas,-58.948031,-34.159425
+37459,Comodoro_Rivadavia_ARG_port257,ARG,Americas,-67.44977,-45.833931
+37460,Izmail_UKR_port2001,UKR,Europe,28.809837,45.336104
+37461,Reni_UKR_port2002,UKR,Europe,28.290122,45.424052
+37462,Olvia_UKR_port2003,UKR,Europe,31.954398,46.810047
+37463,Kherson_UKR_port2004,UKR,Europe,32.598987,46.617902
+37464,Giurgiulesti_Port_MDA_port2005,MDA,Europe,28.206595,45.470721
+37465,Tulcea_ROU_port2006,ROU,Europe,28.788671,45.19201
+37466,Galati_ROU_port2007,ROU,Europe,28.073462,45.43794
+37467,Romportmet_ROU_port2008,ROU,Europe,28.020395,45.395326
+37468,Braila_ROU_port2009,ROU,Europe,27.987122,45.282462
+37469,Azov_RUS_port2010,RUS,Europe,39.381663,47.119446
+37470,Otago_NZL_port2011,NZL,Oceania and Pacific,170.590031,-45.84762
+37472,Puerto_Limon_CRI_port2013,CRI,Americas,-83.024509,9.988265
+37473,Holyhead_GBR_port2014,GBR,Europe,-4.628661,53.318189
+37474,Trapani_ITA_port2015,ITA,Europe,12.507397,38.011317
+37475,Eilat_ISR_port2016,ISR,West Central and South Asia,34.942223,29.531804
+37476,Moji_JPN_port2017,JPN,East and Southeast Asia,130.985351,33.956861
+37477,Ronne_DNK_port2018,DNK,Europe,14.690481,55.092741
+37478,Dongguan_CHN_port2019,CHN,East and Southeast Asia,113.584833,22.889547
+37479,Nanjing_CHN_port2020,CHN,East and Southeast Asia,119.050359,32.19591
+37480,Jiaxing_CHN_port2021,CHN,East and Southeast Asia,121.270629,30.687856
+37481,Rosslare_IRL_port2022,IRL,Europe,-6.339098,52.254348
+37483,Larne_GBR_port2024,GBR,Europe,-5.792051,54.844862
+37484,Khalifa_Port_ARE_port2025,ARE,West Central and South Asia,54.693145,24.806301
+37485,Hamad_Port_QAT_port2026,QAT,West Central and South Asia,51.618914,25.019908
+37486,Yangshan_(Shangai)_CHN_port2027,CHN,East and Southeast Asia,122.074785,30.615086
+37487,Mawan_CHN_port2028,CHN,East and Southeast Asia,113.873818,22.478964
+37488,Dachan_Bay_CHN_port2029,CHN,East and Southeast Asia,113.856367,22.546941
+37489,Qianhai_Bay_CHN_port2030,CHN,East and Southeast Asia,113.871572,22.517262
+37490,King_Abdullah_Port_SAU_port2031,SAU,West Central and South Asia,39.095189,22.518026
+37491,Posorja_ECU_port2032,ECU,Americas,-80.247946,-2.693394
+37492,Port_of_Yeosu_KOR_port2033,KOR,East and Southeast Asia,127.760942,34.750509
+37493,Yarimca_TUR_port2034,TUR,West Central and South Asia,29.748869,40.760811
+37494,Itapoa_BRA_port2035,BRA,Americas,-48.604327,-26.182895
+37495,Siam_Seaport_THA_port2036,THA,East and Southeast Asia,100.889379,13.119855
+37496,Diliskelesi_TUR_port2037,TUR,West Central and South Asia,29.528306,40.767804
+37497,Kattupalli_IND_port2038,IND,West Central and South Asia,80.347845,13.302836
+37498,Hazira_IND_port2039,IND,West Central and South Asia,72.646257,21.086742
+37499,Naha_JPN_port2040,JPN,East and Southeast Asia,127.669546,26.232641
+37500,Omaezaki_JPN_port2041,JPN,East and Southeast Asia,138.219962,34.625048
+37501,Chu_Lai_VNM_port2042,VNM,East and Southeast Asia,108.639055,15.473861
+37502,Borusan_TUR_port2043,TUR,West Central and South Asia,29.088198,40.413125
+37503,El_Dekheila_EGY_port2044,EGY,Africa,29.810375,31.142955
+37504,Porto_de_Itaguai_BRA_port2045,BRA,Americas,-43.818364,-22.936302
+37505,Vila_Do_Conde_BRA_port2046,BRA,Americas,-48.734534,-1.537817
+37506,Rades_TUN_port2047,TUN,Africa,10.29848,36.814676
+37507,Almirante_PAN_port2048,PAN,Americas,-82.389724,9.286428
+37508,Ambarli_TUR_port2049,TUR,West Central and South Asia,28.672973,40.965798
+37509,Angra_Dos_Reis_BRA_port2050,BRA,Americas,-44.314474,-23.01285
+37510,Cam_Pha_VNM_port2051,VNM,East and Southeast Asia,107.371425,21.050226
+37511,Cape_Flattery_AUS_port2052,AUS,Oceania and Pacific,145.339483,-14.973058
+37512,Chicago_USA_port2053,USA,Americas,-87.562495,41.682231
+37513,Coquimbo_CHL_port2054,CHL,Americas,-71.331414,-29.950049
+37514,Iloilo_PHL_port2055,PHL,East and Southeast Asia,122.59007,10.708579
+37515,Karumba_AUS_port2056,AUS,Oceania and Pacific,140.83204,-17.490886
+37516,Hibikinada_JPN_port2057,JPN,East and Southeast Asia,130.795012,33.941938
+37518,Melilla_ESP_port2059,ESP,Europe,-2.930501,35.286862
+37519,Mina_Salman_BHR_port2060,BHR,West Central and South Asia,50.61001,26.191536
+37520,Mourilyan_AUS_port2061,AUS,Oceania and Pacific,146.122146,-17.600043
+37521,Nanaimo_CAN_port2062,CAN,Americas,-123.92619,49.161723
+37522,Ngqura_ZAF_port2063,ZAF,Africa,25.694415,-33.806951
+37523,Nordenham_DEU_port2064,DEU,Europe,8.505076,53.497931
+37524,Okrika_NGA_port2065,NGA,Africa,7.08654,4.722721
+37525,Port_of_Virginia_USA_port2066,USA,Americas,-76.320023,36.936454
+37526,Shuaiba_KWT_port2067,KWT,West Central and South Asia,48.167052,29.039478
+37527,Stralsund_DEU_port2068,DEU,Europe,13.106821,54.305379
+37528,Sullom_Voe_GBR_port2069,GBR,Europe,-1.282825,60.454426
+37529,Wallhamn_SWE_port2070,SWE,Europe,11.702416,58.011733
+37532,Kismayo_SOM_port2073,SOM,Africa,42.549313,-0.373401
+37533,Jazan_SAU_port2074,SAU,West Central and South Asia,42.543031,16.879744
+37534,Orkney_GBR_port2075,GBR,Europe,-2.969089,58.991984
+37535,Escravos_(Oil_Terminal)_NGA_port2076,NGA,Africa,5.196408,5.614008
+37536,Bilhorod-Dnistrovskyi_UKR_port2077,UKR,Europe,30.375021,46.180404
+37537,Alexandroupoli_GRC_port2078,GRC,Europe,25.887359,40.840362
+37539,Ringgi_SLB_port2080,SLB,Oceania and Pacific,157.111183,-8.122245
+37541,Nabouwalu_FJI_port2082,FJI,Oceania and Pacific,178.660564,-16.940523
+37543,Rennell_Island_SLB_port2084,SLB,Oceania and Pacific,160.29932,-11.684851
+37544,Cat_Lai_(Saigon_New_Port)_VNM_port2085,VNM,East and Southeast Asia,106.802314,10.768356
+37545,Cherbourg_FRA_port2086,FRA,Europe,-1.618479,49.655379
+37546,Dundee_GBR_port2087,GBR,Europe,-2.944504,56.463721
+37547,Rosyth_GBR_port2088,GBR,Europe,-3.443135,56.021486
+37548,Kirkcaldy_GBR_port2089,GBR,Europe,-3.149716,56.114776
+37549,Burntisland_GBR_port2090,GBR,Europe,-3.236386,56.056095
+37550,Methil_GBR_port2091,GBR,Europe,-3.007651,56.182259
+37552,Sillamae_EST_port2133,EST,Europe,27.73386,59.42263
+37553,Petropavlovsk-Kamchatskiy_RUS_port2216,RUS,Europe,158.631048,53.033262
+37554,Ponce_PRI_port2212,PRI,Americas,-66.615234,17.973322
+37555,Tanga_TZA_port2231,TZA,Africa,39.117112,-5.056033
+37557,La_Romana_DOM_port2126,DOM,Americas,-68.959319,18.416073
+37558,Key_West_USA_port2250,USA,Americas,-81.810057,24.554801
+37559,Charlottetown_CAN_port2104,CAN,Americas,-63.116653,46.231697
+37560,Pula_HRV_port2123,HRV,Europe,13.839253,44.87417
+37561,Zadar_HRV_port2122,HRV,Europe,15.260787,44.089713
+37562,Porto_Santo_PRT_port2211,PRT,Europe,-16.31338,33.060586
+37564,Sasebo_JPN_port2175,JPN,East and Southeast Asia,129.713785,33.155742
+37565,Wyndham_AUS_port2096,AUS,Oceania and Pacific,128.102971,-15.451114
+37566,Talcahuano_CHL_port2106,CHL,Americas,-73.102086,-36.698363
+37567,Haugesund_NOR_port2198,NOR,Europe,5.255268,59.414779
+37568,Honningsvag_NOR_port2197,NOR,Europe,25.968049,70.983626
+37569,Kirkenes_NOR_port2199,NOR,Europe,30.064913,69.728705
+37570,Mangalia_ROU_port2213,ROU,Europe,28.579982,43.800531
+37571,Zirku_Island_ARE_port2235,ARE,West Central and South Asia,53.074675,24.885176
+37572,Sidi_Kerir_EGY_port2129,EGY,Africa,29.618732,31.095883
+37573,Romano_ALB_port2092,ALB,Europe,19.417381,41.381017
+37575,Punta_Loyola_ARG_port2094,ARG,Americas,-69.008534,-51.604714
+37576,Del_Guazu_ARG_port2095,ARG,Americas,-58.880166,-33.902224
+37577,Fray_Bentos_URY_port2259,URY,Americas,-58.280749,-33.116279
+37578,Punta_Pereira_URY_port2257,URY,Americas,-58.060607,-34.222532
+37579,Nueva_Palmira_URY_port2258,URY,Americas,-58.417918,-33.88193
+37581,Itacoatiara_BRA_port2099,BRA,Americas,-58.441695,-3.149993
+37582,Limboh_CMR_port2100,CMR,Africa,9.129453,4.005847
+37583,Point_Tupper_CAN_port2101,CAN,Americas,-61.347248,45.588011
+37584,Lewisporte_CAN_port2102,CAN,Americas,-55.048771,49.248913
+37585,Gaspe_CAN_port2103,CAN,Americas,-64.442349,48.8262
+37586,Holyrood_CAN_port2105,CAN,Americas,-53.112799,47.426174
+37587,Guayacan_CHL_port2107,CHL,Americas,-71.355496,-29.969659
+37589,Qushan_Island_CHN_port2111,CHN,East and Southeast Asia,122.282311,30.456587
+37590,Zhuhai_CHN_port2112,CHN,East and Southeast Asia,113.200731,21.949359
+37591,Gulei_CHN_port2113,CHN,East and Southeast Asia,117.60001,23.790956
+37592,Guangao_CHN_port2114,CHN,East and Southeast Asia,116.762325,23.230607
+37593,Luanjiakou_CHN_port2115,CHN,East and Southeast Asia,120.63933,37.786246
+37594,Dafeng_CHN_port2116,CHN,East and Southeast Asia,120.808235,33.233409
+37595,Lushun_CHN_port2117,CHN,East and Southeast Asia,121.127859,38.806697
+37596,Luoyuan_CHN_port2118,CHN,East and Southeast Asia,119.588884,34.602003
+37597,Tumaco_COL_port2119,COL,Americas,-78.74,1.818008
+37598,Banana_COD_port2120,COD,Africa,12.402644,-6.010892
+37599,Punta_Morales_CRI_port2121,CRI,Americas,-84.965823,10.063574
+37600,Dhekelia_CYP_port2124,CYP,West Central and South Asia,33.74268,34.978107
+37601,Stigsnaes_DNK_port2125,DNK,Europe,11.259622,55.210071
+37602,Barahona_DOM_port2127,DOM,Americas,-71.087695,18.208524
+37603,Puerto_Viejo_DOM_port2128,DOM,Americas,-70.835527,18.345111
+37607,Runavik_FRO_port2134,FRO,Europe,-6.725508,62.118218
+37608,Fuglafjordur_FRO_port2135,FRO,Europe,-6.795194,62.230646
+37609,Berre_FRA_port2136,FRA,Europe,5.148523,43.45688
+37610,Antifer_FRA_port2137,FRA,Europe,0.138068,49.658287
+37611,Gamba_GAB_port2138,GAB,Africa,9.999378,-2.823273
+37612,Supsa_GEO_port2139,GEO,West Central and South Asia,41.729572,42.024099
+37613,Stade_DEU_port2140,DEU,Europe,9.506989,53.644291
+37614,Hvalfjordur_ISL_port2148,ISL,Europe,-21.442537,64.394328
+37615,Helguvik_ISL_port2149,ISL,Europe,-22.547814,64.004752
+37616,Vizhinjam_IND_port2150,IND,West Central and South Asia,76.993737,8.368561
+37617,Karwar_IND_port2151,IND,West Central and South Asia,74.134144,14.769892
+37618,Port_Blair_IND_port2152,IND,West Central and South Asia,92.722473,11.67679
+37619,Kharg_Island_IRN_port2164,IRN,West Central and South Asia,50.335074,29.243073
+37620,Lavan_IRN_port2165,IRN,West Central and South Asia,53.350158,26.790544
+37621,Tarbert_IRL_port2166,IRL,Europe,-9.368672,52.587727
+37622,Santa_Panagia_ITA_port2167,ITA,Europe,15.26357,37.112267
+37623,Falconara_ITA_port2168,ITA,Europe,13.386865,43.642702
+37624,Vasto_ITA_port2169,ITA,Europe,14.715131,42.171235
+37625,Gaeta_ITA_port2170,ITA,Europe,13.57258,41.227819
+37626,Torre_Annunziata_ITA_port2171,ITA,Europe,14.45405,40.743513
+37627,Port_Kaiser_JAM_port2172,JAM,Americas,-77.603571,17.858916
+37628,Okpo_(Geoje)_KOR_port2183,KOR,East and Southeast Asia,128.707047,34.885194
+37629,Puerto_Sandino_NIC_port2196,NIC,Americas,-86.768067,12.165648
+37630,Tan_Tan_MAR_port2194,MAR,Africa,-11.354994,28.47342
+37631,Bijela_MNE_port2193,MNE,Europe,18.653434,42.447717
+37632,Baie_De_Prony_NCL_port2195,NCL,Oceania and Pacific,166.890361,-22.353636
+37634,Hadera_ISR_port2108,ISR,West Central and South Asia,34.879872,32.471078
+37635,Chekka_LBN_port2186,LBN,West Central and South Asia,35.719311,34.325597
+37636,Aamchit_LBN_port2187,LBN,West Central and South Asia,35.629583,34.140165
+37637,Mokpo_KOR_port2184,KOR,East and Southeast Asia,126.396902,34.761042
+37638,Jinhae_KOR_port2185,KOR,East and Southeast Asia,128.663986,35.13681
+37639,Taboguilla_PAN_port2200,PAN,Americas,-79.557607,8.808837
+37640,Bialla_PNG_port2201,PNG,Oceania and Pacific,151.000063,-5.305618
+37641,Pisco_PER_port2202,PER,Americas,-76.243658,-13.76887
+37642,La_Pampilla_PER_port2203,PER,Americas,-77.148434,-11.926317
+37643,Eten_PER_port2204,PER,Americas,-79.86456,-6.972217
+37644,Mollendo_PER_port2205,PER,Americas,-72.005784,-17.041194
+37645,Supe_PER_port2206,PER,Americas,-77.750598,-10.797836
+37646,Slavyanka_RUS_port2214,RUS,Europe,131.397897,42.871524
+37647,Sabetta_RUS_port2215,RUS,Europe,72.110955,71.268542
+37648,Salif_YEM_port2219,YEM,West Central and South Asia,42.673674,15.316917
+37649,Shuqaiq_SAU_port2218,SAU,West Central and South Asia,42.077955,17.628396
+37650,Rota_ESP_port2221,ESP,Europe,-6.324158,36.619052
+37651,Mahon_ESP_port2222,ESP,Europe,4.266373,39.89274
+37652,San_Ciprian_ESP_port2223,ESP,Europe,-7.459584,43.708522
+37653,Galle_LKA_port2224,LKA,West Central and South Asia,80.226783,6.031618
+37654,Bashayer_SDN_port2225,SDN,Africa,37.31787,19.390785
+37655,Landskrona_SWE_port2226,SWE,Europe,12.830986,55.863069
+37656,Tartous_SYR_port2227,SYR,West Central and South Asia,35.868937,34.903369
+37658,Anping_TWN_port2229,TWN,East and Southeast Asia,120.160318,22.974447
+37659,Suao_TWN_port2230,TWN,East and Southeast Asia,121.869326,24.595355
+37660,Mtwara_TZA_port2232,TZA,Africa,40.204255,-10.260861
+37661,Feodosiya_UKR_port2234,UKR,Europe,35.392487,45.029382
+37662,Canakkale_TUR_port2233,TUR,West Central and South Asia,26.380082,40.103456
+37663,Jebel_Dhanna_ARE_port2236,ARE,West Central and South Asia,52.591042,24.174505
+37664,Das_Island_ARE_port2237,ARE,West Central and South Asia,52.875455,25.14594
+37665,Catia_La_Mar_VEN_port2260,VEN,Americas,-67.056786,10.597608
+37666,La_Salina_VEN_port2261,VEN,Americas,-71.458502,10.369652
+37667,Van_Phong_VNM_port2262,VNM,East and Southeast Asia,109.283625,12.504063
+37668,Ash_Shihr_YEM_port2263,YEM,West Central and South Asia,49.543648,14.694499
+37669,Rudum_Terminal_YEM_port2264,YEM,West Central and South Asia,47.914459,13.993144
+37670,Ras_Isa_Terminal_YEM_port2245,YEM,West Central and South Asia,42.617641,15.250675
+37672,Pengerang_MYS_port2189,MYS,East and Southeast Asia,104.161861,1.340983
+37673,Kimanis_MYS_port2190,MYS,East and Southeast Asia,115.810788,5.698235
+37674,Kunak_MYS_port2191,MYS,East and Southeast Asia,118.256394,4.694065
+37675,Tawau_MYS_port2192,MYS,East and Southeast Asia,117.870156,4.255007
+37676,Isabel_PHL_port2207,PHL,East and Southeast Asia,124.435542,10.901636
+37677,Amlan_PHL_port2208,PHL,East and Southeast Asia,123.239192,9.436418
+37678,Calaca_PHL_port2209,PHL,East and Southeast Asia,120.815044,13.918566
+37679,Balayan_PHL_port2210,PHL,East and Southeast Asia,120.747828,13.933821
+37680,Pachi_GRC_port2141,GRC,Europe,23.381645,37.969616
+37681,Lavrion_GRC_port2142,GRC,Europe,24.061821,37.70477
+37682,Chalkis_GRC_port2143,GRC,Europe,23.589546,38.456058
+37683,Kali_Limenes_GRC_port2144,GRC,Europe,24.804823,34.928528
+37684,Atherinolakos_GRC_port2145,GRC,Europe,26.141851,35.003869
+37685,Psakhna_GRC_port2146,GRC,Europe,23.596777,38.564265
+37686,San_Nicolas_GRC_port2147,GRC,Europe,22.678737,38.354363
+37687,Henza_Island_JPN_port2173,JPN,East and Southeast Asia,127.9664,26.360752
+37688,Namikata_JPN_port2174,JPN,East and Southeast Asia,132.935392,34.119608
+37689,Kanokawa_JPN_port2176,JPN,East and Southeast Asia,132.430999,34.183107
+37690,Nakagusuku_JPN_port2177,JPN,East and Southeast Asia,127.787555,26.223369
+37691,Mutsure_JPN_port2178,JPN,East and Southeast Asia,130.866157,33.974412
+37692,Chofu_JPN_port2179,JPN,East and Southeast Asia,131.00635,34.009539
+37693,Kin_JPN_port2180,JPN,East and Southeast Asia,127.842059,26.421171
+37694,Saiki_JPN_port2181,JPN,East and Southeast Asia,131.905714,32.981366
+37695,Owase_JPN_port2182,JPN,East and Southeast Asia,136.210395,34.071444
+37696,Karimun_IDN_port2153,IDN,East and Southeast Asia,103.317665,1.063185
+37698,Sungai_Pakning_IDN_port2155,IDN,East and Southeast Asia,102.15788,1.348264
+37699,Padang_IDN_port2156,IDN,East and Southeast Asia,115.513227,-8.51191
+37700,Sabang_IDN_port2157,IDN,East and Southeast Asia,95.320812,5.884918
+37701,Pulau_Sambu_IDN_port2158,IDN,East and Southeast Asia,103.899648,1.160808
+37702,Kuala_Tanjung_IDN_port2159,IDN,East and Southeast Asia,99.455861,3.372063
+37703,Bula_IDN_port2160,IDN,East and Southeast Asia,130.504711,-3.101017
+37704,Kijing_IDN_port2161,IDN,East and Southeast Asia,108.91566,0.513515
+37705,Amurang_IDN_port2162,IDN,East and Southeast Asia,124.473237,1.181701
+37706,Luwuk_IDN_port2163,IDN,East and Southeast Asia,122.808357,-0.949081
+37707,Hound_Point_GBR_port2238,GBR,Europe,-3.358874,56.001838
+37708,Flotta_GBR_port2239,GBR,Europe,-3.119962,58.836323
+37709,Douglas_GBR_port2240,GBR,Europe,-4.468178,54.146844
+37710,Cromarty_GBR_port2241,GBR,Europe,-4.029598,57.699727
+37714,Campbeltown_GBR_port2246,GBR,Europe,-5.584094,55.421491
+37715,Delaware_USA_port2247,USA,Americas,-75.603068,39.58368
+37716,Rodeo_USA_port2248,USA,Americas,-122.257972,38.047527
+37717,Kalama_USA_port2253,USA,Americas,-122.862427,46.027366
+37718,Erie_USA_port2249,USA,Americas,-80.098311,42.150053
+37719,Nikiski_USA_port2251,USA,Americas,-151.357572,60.698365
+37720,Marcus_Hook_USA_port2252,USA,Americas,-75.411257,39.816684
+37721,Albany_USA_port2254,USA,Americas,-73.755191,42.621673
+37722,Manchester_USA_port2255,USA,Americas,-122.543065,47.562318
+37723,Dutch_Harbor_USA_port2256,USA,Americas,-166.516807,53.893054
+37724,Conneaut_USA_port2265,USA,Americas,-80.547678,41.966013
+37725,Fairless_Hills_USA_port2266,USA,Americas,-74.74857,40.137931
+37726,Longview_USA_port2267,USA,Americas,-122.944244,46.110773
+37727,Ashtabula_USA_port2268,USA,Americas,-80.787032,41.907271
+37728,Fairport_USA_port2269,USA,Americas,-81.2748,41.755587
+37729,Monroe_USA_port2270,USA,Americas,-83.349753,41.898049
+37730,Garacad_SOM_port2271,SOM,Africa,49.323999,6.930976
+37731,Chancay_PER_port2272,PER,Americas,-77.279072,-11.591907
+37732,Fernandina_USA_port2273,USA,Americas,-81.452246,30.693324
+37733,Madero_MEX_port2274,MEX,Americas,-92.407762,14.700006
+37734,Deseado_ARG_port2275,ARG,Americas,-65.908976,-47.75452
+37735,San_Antonio_Este_ARG_port2276,ARG,Americas,-64.88187,-40.798177
+37736,Chacabuco_CHL_port2277,CHL,Americas,-72.822663,-45.463133
+37737,San_Andres_COL_port2278,COL,Americas,-81.701073,12.572572
+37739,Guaranao_VEN_port2280,VEN,Americas,-70.212838,11.692209
+37740,Guanta_VEN_port2281,VEN,Americas,-64.592685,10.247023
+37741,Uusikaupunki_FIN_port2282,FIN,Europe,21.35611,60.792012
+37742,Moerdijk_NLD_port2283,NLD,Europe,4.580215,51.681923
+37743,Jeju_KOR_port2284,KOR,East and Southeast Asia,126.544232,33.524253
+37744,Seogwipo_KOR_port2285,KOR,East and Southeast Asia,126.56558,33.238843
+37745,Wando_KOR_port2286,KOR,East and Southeast Asia,126.757999,34.319075
+37746,Zhongshan_CHN_port2287,CHN,East and Southeast Asia,113.502256,22.577622
+37747,Ushuaia_ARG_port2288,ARG,Americas,-68.300378,-54.810961
+36159,Al_Basrah_IRQ_port20,IRQ,West Central and South Asia,47.797786,30.557963
+37531,Port_of_Skadovsk_UKR_port2072,UKR,Europe,32.911503,46.105868
+37540,Savusavu_FJI_port2081,FJI,Oceania and Pacific,179.334325,-16.775919
+37542,Lughughi_SLB_port2083,SLB,Oceania and Pacific,160.081157,-11.623613
+37574,Rosales_ARG_port2093,ARG,Americas,-62.051707,-38.92484
+37712,Loch_Striven_GBR_port2243,GBR,Europe,-5.044855,55.886728
+37713,Faslane_GBR_port2244,GBR,Europe,-4.825292,56.064374
+37335,Puerto_Cabezas_NIC_port1030,NIC,Americas,-83.388732,14.022371
+37450,Galeota_Point_Terminal_TTO_port372,TTO,Americas,-61.002097,10.138084
+37605,Zeit_Bay_EGY_port2131,EGY,Africa,33.580149,27.816162
+36410,Point_Murat_AUS_port918,AUS,Oceania and Pacific,114.138519,-21.957774
+37563,Mossel_Bay_ZAF_port2220,ZAF,Africa,22.146541,-34.178199
+37588,Pulandian_CHN_port2110,CHN,East and Southeast Asia,121.731583,39.375286
+37556,Ras_Al_Khafji_SAU_port2217,SAU,West Central and South Asia,48.52447,28.414732
+37633,Derna_LBY_port2188,LBY,Africa,22.655114,32.761648
+37657,Baniyas_SYR_port2228,SYR,West Central and South Asia,35.942161,35.185865
+37697,Muntok_IDN_port2154,IDN,East and Southeast Asia,105.170642,-2.074029

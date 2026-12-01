@@ -1,0 +1,17 @@
+[build-system]
+requires = ["scikit-build-core>=0.10"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "tides"
+version = "0.1.0"
+description = "The TIDES model for the manuscript Adaptive rerouting reshapes impacts of maritime chokepoint disruptions"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "TIDES contributors" }]
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES.md"]
+
+[tool.scikit-build]
+cmake.args = ["-DCMAKE_BUILD_TYPE=Release"]
+wheel.packages = []

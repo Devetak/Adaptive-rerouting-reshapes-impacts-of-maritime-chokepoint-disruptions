@@ -1,0 +1,350 @@
+{
+  "figures/figure_1/globe.pdf": {
+    "family": "art",
+    "source": "figures/figure_1/globe.pdf"
+  },
+  "figures/figure_1/markov.pdf": {
+    "family": "art",
+    "source": "figures/figure_1/markov.pdf"
+  },
+  "figures/figure_2/dynamic_net_loss_20d_raw_size.pdf": {
+    "family": "maps",
+    "source": "figures/figure_2/dynamic_net_loss_20d_raw_size.pdf"
+  },
+  "figures/figure_2/port_scenario_matrix.pdf": {
+    "family": "curves",
+    "source": "figures/figure_2/port_scenario_matrix.pdf"
+  },
+  "figures/figure_3/10_Global_max.pdf": {
+    "family": "curves",
+    "source": "figures/figure_3/10_Global_max.png"
+  },
+  "figures/figure_3/10_Global_net.pdf": {
+    "family": "curves",
+    "source": "figures/figure_3/10_Global_net.png"
+  },
+  "figures/figure_3/maximum_shortfall_30d_heatmap.pdf": {
+    "family": "maps",
+    "source": "figures/figure_3/maximum_shortfall_30d_heatmap.png"
+  },
+  "figures/figure_3/net_shipping_duration_slope_fit30plus_heatmap.pdf": {
+    "family": "maps",
+    "source": "figures/figure_3/net_shipping_duration_slope_fit30plus_heatmap.png"
+  },
+  "figures/figure_4/10_Global_max.pdf": {
+    "family": "curves",
+    "source": "figures/figure_4/10_Global_max.png"
+  },
+  "figures/figure_4/10_Global_net.pdf": {
+    "family": "curves",
+    "source": "figures/figure_4/10_Global_net.png"
+  },
+  "figures/figure_5/dynamic_static_net_loss_ratio_second_order_total_30d_lower.pdf": {
+    "family": "maps",
+    "source": "figures/figure_5/dynamic_static_net_loss_ratio_second_order_total_30d_lower.png"
+  },
+  "figures/figure_5/dynamic_vs_static_arrivals_all.pdf": {
+    "family": "maps",
+    "source": "figures/figure_5/dynamic_vs_static_arrivals_all.pdf"
+  },
+  "si/chokepoint_malacca.pdf": {
+    "family": "maps",
+    "source": "si/chokepoint_malacca.pdf"
+  },
+  "si/chokepoint_panama.pdf": {
+    "family": "maps",
+    "source": "si/chokepoint_panama.pdf"
+  },
+  "si/chokepoint_suez.pdf": {
+    "family": "maps",
+    "source": "si/chokepoint_suez.pdf"
+  },
+  "si/figure_validation/01_regional_response.pdf": {
+    "family": "other",
+    "source": "si/figure_validation/01_regional_response.pdf"
+  },
+  "si/figure_validation/03_portwatch_and_tides_maps.pdf": {
+    "family": "maps",
+    "source": "si/figure_validation/03_portwatch_and_tides_maps.pdf"
+  },
+  "si/figure_validation/04_port_calls.pdf": {
+    "family": "other",
+    "source": "si/figure_validation/04_port_calls.pdf"
+  },
+  "si/figure_validation/05_event_groups_world_map.pdf": {
+    "family": "maps",
+    "source": "si/figure_validation/05_event_groups_world_map.pdf"
+  },
+  "si/figure_validation/06_port_recovery.pdf": {
+    "family": "other",
+    "source": "si/figure_validation/06_port_recovery.pdf"
+  },
+  "si/figure_validation/five_type_calibration_figure.pdf": {
+    "family": "other",
+    "source": "si/figure_validation/five_type_calibration_figure.pdf"
+  },
+  "si/figure_validation/mean_median_waiting_time.pdf": {
+    "family": "other",
+    "source": "si/figure_validation/mean_median_waiting_time.pdf"
+  },
+  "si/hormuz/hormuz_net_loss_14d_map_robinson.pdf": {
+    "family": "maps",
+    "source": "si/hormuz/hormuz_net_loss_14d_map_robinson.pdf"
+  },
+  "si/hormuz/hormuz_net_loss_28d_map_robinson.pdf": {
+    "family": "maps",
+    "source": "si/hormuz/hormuz_net_loss_28d_map_robinson.pdf"
+  },
+  "si/hormuz/hormuz_net_loss_56d_map_robinson.pdf": {
+    "family": "maps",
+    "source": "si/hormuz/hormuz_net_loss_56d_map_robinson.pdf"
+  },
+  "si/markov_validation/markov_kl_all_k0.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_all_k0.pdf"
+  },
+  "si/markov_validation/markov_kl_all_k1.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_all_k1.pdf"
+  },
+  "si/markov_validation/markov_kl_all_k2.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_all_k2.pdf"
+  },
+  "si/markov_validation/markov_kl_all_k3.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_all_k3.pdf"
+  },
+  "si/markov_validation/markov_kl_top50_k0.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_top50_k0.pdf"
+  },
+  "si/markov_validation/markov_kl_top50_k1.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_top50_k1.pdf"
+  },
+  "si/markov_validation/markov_kl_top50_k2.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_top50_k2.pdf"
+  },
+  "si/markov_validation/markov_kl_top50_k3.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_kl_top50_k3.pdf"
+  },
+  "si/markov_validation/markov_order_all_ports.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_order_all_ports.pdf"
+  },
+  "si/markov_validation/markov_order_top50.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_order_top50.pdf"
+  },
+  "si/markov_validation/markov_perplexity.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_perplexity.pdf"
+  },
+  "si/markov_validation/markov_type_specific_gain.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_type_specific_gain.pdf"
+  },
+  "si/queues/malacca_30d_global_wait.pdf": {
+    "family": "other",
+    "source": "si/queues/malacca_30d_global_wait.pdf"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/01_Americas_Atlantic.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/01_Americas_Atlantic.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/02_Europe_and_Mediterranean.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/02_Europe_and_Mediterranean.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/03_Africa_and_Red_Sea.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/03_Africa_and_Red_Sea.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/04_West_Central_and_South_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/04_West_Central_and_South_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/05_East_and_Southeast_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/05_East_and_Southeast_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/06_Oceania_and_Pacific.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/06_Oceania_and_Pacific.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/07_European_Union_with_UK.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/07_European_Union_with_UK.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/08_USA.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/08_USA.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_maximum_shortfall/09_Mainland_China_HK_Macau.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_maximum_shortfall/09_Mainland_China_HK_Macau.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/01_Americas_Atlantic.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/01_Americas_Atlantic.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/02_Europe_and_Mediterranean.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/02_Europe_and_Mediterranean.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/03_Africa_and_Red_Sea.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/03_Africa_and_Red_Sea.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/04_West_Central_and_South_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/04_West_Central_and_South_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/05_East_and_Southeast_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/05_East_and_Southeast_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/06_Oceania_and_Pacific.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/06_Oceania_and_Pacific.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/07_European_Union_with_UK.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/07_European_Union_with_UK.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/08_USA.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/08_USA.png"
+  },
+  "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/09_Mainland_China_HK_Macau.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_predictability_net_shipping_days_lost/09_Mainland_China_HK_Macau.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/01_Americas_Atlantic.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/01_Americas_Atlantic.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/02_Europe_and_Mediterranean.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/02_Europe_and_Mediterranean.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/03_Africa_and_Red_Sea.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/03_Africa_and_Red_Sea.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/04_West_Central_and_South_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/04_West_Central_and_South_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/05_East_and_Southeast_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/05_East_and_Southeast_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/06_Oceania_and_Pacific.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/06_Oceania_and_Pacific.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/07_European_Union_with_UK.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/07_European_Union_with_UK.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/08_USA.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/08_USA.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_maximum_shortfall/09_Mainland_China_HK_Macau.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_maximum_shortfall/09_Mainland_China_HK_Macau.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/01_Americas_Atlantic.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/01_Americas_Atlantic.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/02_Europe_and_Mediterranean.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/02_Europe_and_Mediterranean.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/03_Africa_and_Red_Sea.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/03_Africa_and_Red_Sea.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/04_West_Central_and_South_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/04_West_Central_and_South_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/05_East_and_Southeast_Asia.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/05_East_and_Southeast_Asia.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/06_Oceania_and_Pacific.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/06_Oceania_and_Pacific.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/07_European_Union_with_UK.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/07_European_Union_with_UK.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/08_USA.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/08_USA.png"
+  },
+  "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/09_Mainland_China_HK_Macau.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/regional_tandem_net_shipping_days_lost/09_Mainland_China_HK_Macau.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/01_Singapore.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/01_Singapore.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/02_Rotterdam.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/02_Rotterdam.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/03_Houston.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_maximum_shortfall/03_Houston.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/01_Singapore.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/01_Singapore.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/02_Rotterdam.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/02_Rotterdam.png"
+  },
+  "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/03_Houston.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_predictability_net_shipping_days_lost/03_Houston.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/01_Singapore.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/01_Singapore.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/02_Rotterdam.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/02_Rotterdam.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/03_Houston.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_maximum_shortfall/03_Houston.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/01_Singapore.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/01_Singapore.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/02_Rotterdam.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/02_Rotterdam.png"
+  },
+  "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/03_Houston.pdf": {
+    "family": "curves",
+    "source": "si/regional_port_level_figures/selected_ports_tandem_net_shipping_days_lost/03_Houston.png"
+  },
+  "si/static_slope_comparison/adaptive_slope_to_max_static_exposure.pdf": {
+    "family": "maps",
+    "source": "si/static_slope_comparison/adaptive_slope_to_max_static_exposure.png"
+  }
+}
