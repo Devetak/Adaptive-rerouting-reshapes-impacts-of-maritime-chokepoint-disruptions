@@ -1,23 +1,43 @@
 [
   {
     "source": "main.tex",
-    "body": "\\centering\n\\begin{subfigure}{0.66\\linewidth}\n  \\centering\n  \\includegraphics[width=0.6\\linewidth]{figures/figure_1/globe.pdf}\n  \\caption{Model schematic}\n  \\label{fig:model_response_A}\n\\end{subfigure}\n\n\\medskip\n\n\\begin{subfigure}{0.64\\linewidth}\n  \\centering\n  \\includegraphics[width=\\linewidth]{figures/figure_1/markov.pdf}\n  \\caption{Next port choice model}\n  \\label{fig:model_response_B}\n\\end{subfigure}"
+    "body": "\\centering\n\\begin{subfigure}{0.66\\linewidth}\n  \\centering\n  \\includegraphics[width=0.6\\linewidth]{figures/figure_1/globe.pdf}\n  \\caption{Model schematic}\n\n\\end{subfigure}\n\n\\medskip\n\n\\begin{subfigure}{0.64\\linewidth}\n  \\centering\n  \\includegraphics[width=\\linewidth]{figures/figure_1/markov.pdf}\n  \\caption{Next port choice model}\n\n\\end{subfigure}"
   },
   {
     "source": "main.tex",
-    "body": "\\centering\n\\begin{tabular}{@{}c@{\\hspace{0.02\\linewidth}}c@{}}\n\\subcaptionbox{Normalized arrivals\\label{fig:model_example_A}}[0.49\\linewidth]{\n  \\includegraphics[width=0.98\\linewidth]{figures/figure_2/port_scenario_matrix.pdf}\n}\n&\n\\subcaptionbox{Panama closure\\label{fig:model_example_B}}[0.49\\linewidth]{\n  \\includegraphics[width=0.98\\linewidth]{figures/figure_2/dynamic_net_loss_20d_raw_size.pdf}\n}\n\\end{tabular}"
+    "body": "\\centering\n\\begin{tabular}{@{}c@{\\hspace{0.02\\linewidth}}c@{}}\n\\subcaptionbox{Normalised arrivals}[0.49\\linewidth]{\n  \\includegraphics[width=0.98\\linewidth]{figures/figure_2/port_scenario_matrix.pdf}\n}\n&\n\\subcaptionbox{Panama closure}[0.49\\linewidth]{\n  \\includegraphics[width=0.98\\linewidth]{figures/figure_2/dynamic_net_loss_20d_raw_size.pdf}\n}\n\\end{tabular}"
   },
   {
     "source": "main.tex",
-    "body": "\\centering\n\\setlength{\\tabcolsep}{8pt}\n\n\\begin{tabular}{@{}cc@{}}\n\n\\subcaptionbox{Global maximum arrival shortfall\\label{fig:baseline_A}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_3/10_Global_max.pdf}\n}\n&\n\\subcaptionbox{Global cumulative loss\\label{fig:baseline_B}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_3/10_Global_net.pdf}\n}\n\\\\[1.4em]\n\n\\subcaptionbox{Maximum arrival shortfall at 30 days\\label{fig:baseline_C}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth]{figures/figure_3/maximum_shortfall_30d_heatmap.pdf}\n}\n&\n\\subcaptionbox{Cumulative-loss slope\\label{fig:baseline_D}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth]{figures/figure_3/net_shipping_duration_slope_fit30plus_heatmap.pdf}\n}\n\n\\end{tabular}"
+    "body": "\\centering\n\\setlength{\\tabcolsep}{8pt}\n\n\\begin{tabular}{@{}cc@{}}\n\n\\subcaptionbox{Global maximum arrival shortfall}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_3/10_Global_max.pdf}\n}\n&\n\\subcaptionbox{Global cumulative loss}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_3/10_Global_net.pdf}\n}\n\\\\[1.4em]\n\n\\subcaptionbox{Maximum arrival shortfall at 30 days}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth]{figures/figure_3/maximum_shortfall_30d_heatmap.pdf}\n}\n&\n\\subcaptionbox{Cumulative-loss slope}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth]{figures/figure_3/net_shipping_duration_slope_fit30plus_heatmap.pdf}\n}\n\n\\end{tabular}"
   },
   {
     "source": "main.tex",
-    "body": "\\centering\n\\setlength{\\tabcolsep}{8pt}\n\n\\begin{tabular}{@{}cc@{}}\n\n\\subcaptionbox{Global maximum arrival shortfall\\label{fig:information_effects_A}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_4/10_Global_max.pdf}\n}\n&\n\\subcaptionbox{Global cumulative loss\\label{fig:information_effects_B}}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_4/10_Global_net.pdf}\n}\n\n\\end{tabular}"
+    "body": "\\centering\n\\setlength{\\tabcolsep}{8pt}\n\n\\begin{tabular}{@{}cc@{}}\n\n\\subcaptionbox{Global maximum arrival shortfall}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_4/10_Global_max.pdf}\n}\n&\n\\subcaptionbox{Global cumulative loss}[0.47\\linewidth]{\n  \\includegraphics[width=0.90\\linewidth,trim=8 8 8 8,clip]{figures/figure_4/10_Global_net.pdf}\n}\n\n\\end{tabular}"
   },
   {
     "source": "main.tex",
-    "body": "\\centering\n\\makebox[\\linewidth][c]{%\n  \\begin{subfigure}[b]{0.48\\linewidth}\n    \\centering\n    \\includegraphics[width=\\linewidth]{figures/figure_5/dynamic_vs_static_arrivals_all.pdf}\n    \\caption{Port-level comparison}\n    \\label{fig:static_adaptive_A}\n  \\end{subfigure}\\hspace{0.015\\linewidth}%\n  \\begin{subfigure}[b]{0.66\\linewidth}\n    \\centering\n    \\includegraphics[width=0.7\\linewidth]{figures/figure_5/dynamic_static_net_loss_ratio_second_order_total_30d_lower.pdf}\n    \\caption{Regional net loss relative to direct route exposure}\n    \\label{fig:static_adaptive_B}\n  \\end{subfigure}%\n}"
+    "body": "\\centering\n\\makebox[\\linewidth][c]{%\n  \\begin{subfigure}[b]{0.48\\linewidth}\n    \\centering\n    \\includegraphics[width=\\linewidth]{figures/figure_5/dynamic_vs_static_arrivals_all.pdf}\n    \\caption{Port-level comparison}\n\n  \\end{subfigure}\\hspace{0.015\\linewidth}%\n  \\begin{subfigure}[b]{0.66\\linewidth}\n    \\centering\n    \\includegraphics[width=0.7\\linewidth]{figures/figure_5/dynamic_static_net_loss_ratio_second_order_total_30d_lower.pdf}\n    \\caption{Regional net loss relative to direct route exposure}\n\n  \\end{subfigure}%\n}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_order_top50.pdf}\n\\small a. Order gains for the top 50 ports\n\\end{minipage}\\hfill\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_order_all_ports.pdf}\n\\small b. Order gains for all ports\n\\end{minipage}\n\n\\vspace{0.6em}\n\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_perplexity.pdf}\n\\small c. Perplexity by Markov order\n\\end{minipage}\\hfill\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_type_specific_gain.pdf}\n\\small d. Type-specific gain relative to pooled\n\\end{minipage}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{tabular}{cc}\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k0.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k1.pdf} \\\\\n\\small (a) Order 0 & \\small (b) Order 1 \\\\\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k2.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k3.pdf} \\\\\n\\small (c) Order 2 & \\small (d) Order 3\n\\end{tabular}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{tabular}{cc}\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k0.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k1.pdf} \\\\\n\\small (a) Order 0 & \\small (b) Order 1 \\\\\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k2.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k3.pdf} \\\\\n\\small (c) Order 2 & \\small (d) Order 3\n\\end{tabular}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_suez.pdf}\n\\caption{Suez Canal}\n\\end{subfigure}\\hfill\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_panama.pdf}\n\\caption{Panama Canal}\n\\end{subfigure}\\hfill\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_malacca.pdf}\n\\caption{Strait of Malacca}\n\\end{subfigure}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\includegraphics[width=0.96\\linewidth]{si/figure_validation/mean_median_waiting_time.pdf}"
   },
   {
     "source": "si.tex",
@@ -25,7 +45,7 @@
   },
   {
     "source": "si.tex",
-    "body": "\\centering\n\\includegraphics[width=\\linewidth]{si/figure_validation/01_regional_response.pdf}"
+    "body": "\\centering\n\\begin{overpic}[width=\\linewidth]{si/figure_validation/01_regional_response.pdf}\n  \\put(9.7,37.5){\\sffamily\\bfseries a}\n  \\put(71.9,37.5){\\sffamily\\bfseries b}\n\\end{overpic}"
   },
   {
     "source": "si.tex",
@@ -73,26 +93,18 @@
   },
   {
     "source": "si.tex",
-    "body": "\\centering\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_order_top50.pdf}\n\\small A. Order gains for the top 50 ports\n\\end{minipage}\\hfill\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_order_all_ports.pdf}\n\\small B. Order gains for all ports\n\\end{minipage}\n\n\\vspace{0.6em}\n\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_perplexity.pdf}\n\\small C. Perplexity by Markov order\n\\end{minipage}\\hfill\n\\begin{minipage}{0.48\\textwidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/markov_validation/markov_type_specific_gain.pdf}\n\\small D. Type-specific gain relative to pooled\n\\end{minipage}"
-  },
-  {
-    "source": "si.tex",
-    "body": "\\centering\n\\begin{tabular}{cc}\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k0.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k1.pdf} \\\\\n\\small (A) Order 0 & \\small (B) Order 1 \\\\\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k2.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_all_k3.pdf} \\\\\n\\small (C) Order 2 & \\small (D) Order 3\n\\end{tabular}"
-  },
-  {
-    "source": "si.tex",
-    "body": "\\centering\n\\begin{tabular}{cc}\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k0.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k1.pdf} \\\\\n\\small (A) Order 0 & \\small (B) Order 1 \\\\\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k2.pdf} &\n\\includegraphics[width=0.47\\linewidth]{si/markov_validation/markov_kl_top50_k3.pdf} \\\\\n\\small (C) Order 2 & \\small (D) Order 3\n\\end{tabular}"
-  },
-  {
-    "source": "si.tex",
-    "body": "\\centering\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_suez.pdf}\n\\caption*{Suez}\n\\end{subfigure}\\hfill\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_panama.pdf}\n\\caption*{Panama}\n\\end{subfigure}\\hfill\n\\begin{subfigure}[b]{0.325\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/chokepoint_malacca.pdf}\n\\caption*{Malacca}\n\\end{subfigure}"
-  },
-  {
-    "source": "si.tex",
-    "body": "\\centering\n\\includegraphics[width=0.96\\linewidth]{si/figure_validation/mean_median_waiting_time.pdf}"
-  },
-  {
-    "source": "si.tex",
     "body": "\\centering\n\\includegraphics[width=0.95\\linewidth]{si/queues/malacca_30d_global_wait.pdf}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/all_vessels_waiting_time_3x3.pdf}\n\\caption{All vessels}\n\\end{subfigure}\n\n\\medskip\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/tanker_waiting_time_3x3.pdf}\n\\caption{Tankers}\n\\end{subfigure}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/general_cargo_waiting_time_3x3.pdf}\n\\caption{General cargo ships}\n\\end{subfigure}\n\n\\medskip\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/container_waiting_time_3x3.pdf}\n\\caption{Container ships}\n\\end{subfigure}"
+  },
+  {
+    "source": "si.tex",
+    "body": "\\centering\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/ro_ro_waiting_time_3x3.pdf}\n\\caption{Ro-Ro ships}\n\\end{subfigure}\n\n\\medskip\n\\begin{subfigure}{0.90\\linewidth}\n\\centering\n\\includegraphics[width=\\linewidth]{si/queues/dry_bulk_waiting_time_3x3.pdf}\n\\caption{Dry bulk vessels}\n\\end{subfigure}"
   }
 ]

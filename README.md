@@ -39,11 +39,13 @@ PY
 
 ### Generate the figures
 
-Install pdfLaTeX with the `a4wide`, `graphicx`, `subcaption` and `preview` packages. Run these commands in the same Python environment.
+Install pdfLaTeX with the `a4wide`, `graphicx`, `overpic`, `subcaption` and `preview` packages. Run these commands in the same Python environment.
 
 ```sh
 python -m pip install -r plotting/requirements.txt
 python plotting/rebuild.py --output figures
 ```
 
-This command reproduces the 24 figures for *Adaptive rerouting reshapes impacts of maritime chokepoint disruptions*. It writes `Figure_01.pdf` through `Figure_24.pdf` to `figures/`. Figures 1–5 appear in the main text and Figures 6–24 in the supplementary information.
+This command reproduces all 27 figures in *Adaptive rerouting reshapes impacts of maritime chokepoint disruptions*. In `figures/`, files `Figure_01.pdf`–`Figure_05.pdf` are main Figures 1–5. Files `Figure_06.pdf`–`Figure_27.pdf` are Supplementary Figures 1–22, in manuscript order.
+
+Supplementary Figures 20–22 (`Figure_25.pdf`–`Figure_27.pdf`) show mean waiting time before port service at Singapore, Rotterdam and Houston during and after the 30-day Malacca, Suez and Panama closures. The scripts read the saved waiting times in hours from `plotting/data/modules/operations/data/port_wait_profiles.csv.gz`.

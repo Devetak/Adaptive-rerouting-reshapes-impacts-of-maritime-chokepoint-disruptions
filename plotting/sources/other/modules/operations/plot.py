@@ -1,3 +1,4 @@
+import argparse
 from pathlib import Path
 
 import matplotlib
@@ -26,7 +27,7 @@ def render_malacca_30d_saved(summary_path: Path, out: Path):
         for scenario in ("control", "malacca30"):
             q = values[(values.scenario == scenario) & (values.ship_type == ship_type)].sort_values("day")
             if len(q) != len(days) or not np.array_equal(q.day.to_numpy(), days) or (q.n_seeds != 50).any():
-                raise ValueError(f"Incomplete saved Figure 24 profile: {scenario}/{ship_type}")
+                raise ValueError(f"Incomplete global waiting-time profile: {scenario}/{ship_type}")
             profiles[scenario] = q
         ax.axvspan(0, 30, facecolor="#e6e6e6", zorder=0)
         for scenario, shade, label, linestyle, width, alpha in (
@@ -61,3 +62,67 @@ def render_malacca_30d_saved(summary_path: Path, out: Path):
     fig.savefig(out / "malacca_30d_global_wait.pdf", bbox_inches="tight",
                 metadata={"CreationDate": None})
     plt.close(fig)
+
+
+def render_port_wait_grid(data, path):
+    ports = ("Singapore", "Rotterdam", "Houston")
+    scenarios = (
+        ("Malacca", "malacca30", "#3B86A8", ":"),
+        ("Suez", "suez30", "#1769AA", "-"),
+        ("Panama", "panama30", "#183A5A", "--"),
+    )
+    days = np.arange(-30, 130)
+    fig, axes = plt.subplots(3, 3, figsize=(9.5, 5.8), sharex=True)
+    for row, port in enumerate(ports):
+        port_data = data[data.port == port]
+        upper = max(port_data.wait_hours.max() * 1.08, 0.05)
+        for column, (label, scenario, color, linestyle) in enumerate(scenarios):
+            profile = port_data[port_data.scenario == scenario].sort_values("day_since_closure")
+            if not np.array_equal(profile.day_since_closure.to_numpy(), days):
+                raise ValueError(f"Incomplete port waiting-time profile for {port}/{scenario}: {path.name}")
+            ax = axes[row, column]
+            ax.axvspan(0, 30, color="#d9d9d9", alpha=.75, linewidth=0, zorder=0)
+            ax.plot(days, profile.wait_hours, color=color, linewidth=2.0, linestyle=linestyle, zorder=2)
+            ax.set_xlim(-30, 129)
+            ax.set_ylim(0, upper)
+            ax.grid(True, linestyle="--", linewidth=.55, alpha=.35, zorder=1)
+            ax.set_xticks([-30, 0, 30, 60, 90, 120])
+            if row == 0:
+                ax.set_title(label, fontsize=16, pad=7)
+            if column == 0:
+                ax.set_ylabel(port, fontsize=16, rotation=90, labelpad=20)
+                if row < 2:
+                    ax.get_yticklabels()[-1].set_visible(False)
+            if row < 2:
+                ax.tick_params(labelbottom=False)
+            if column > 0:
+                ax.tick_params(labelleft=False)
+    fig.supylabel("Mean waiting time (hours)", fontsize=13, x=.018)
+    fig.supxlabel("Days relative to closure start", fontsize=14, y=.035)
+    fig.subplots_adjust(left=.14, right=.985, top=.90, bottom=.14, wspace=.02, hspace=.12)
+    for column, hidden in enumerate(((-1,), (0, -1), (0,))):
+        labels = axes[-1, column].get_xticklabels()
+        for index in hidden:
+            labels[index].set_visible(False)
+    fig.savefig(path, metadata={"CreationDate": None})
+    plt.close(fig)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output", type=Path)
+    output = parser.parse_args().output / "si/queues"
+    data = Path(__file__).parent / "data"
+    render_malacca_30d_saved(data / "figure24_global_wait_profiles.csv", output)
+    profiles = pd.read_csv(data / "port_wait_profiles.csv.gz")
+    vessel_groups = (
+        ("AllVessels", "all_vessels"), ("Tanker", "tanker"),
+        ("GeneralCargo", "general_cargo"), ("Container", "container"),
+        ("RoRo", "ro_ro"), ("DryBulk", "dry_bulk"),
+    )
+    for ship_type, slug in vessel_groups:
+        render_port_wait_grid(profiles[profiles.ship_type == ship_type], output / f"{slug}_waiting_time_3x3.pdf")
+
+
+if __name__ == "__main__":
+    main()

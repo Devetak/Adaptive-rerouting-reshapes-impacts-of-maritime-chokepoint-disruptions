@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 
 from __future__ import annotations
-MODULE_DESCRIPTION = 'Rebuild the 24 numbered paper figures from bundled plot inputs.'
+MODULE_DESCRIPTION = 'Rebuild the main and supplementary figures from the bundled data.'
 
 import argparse
-import importlib.util
 import json
 import os
 from pathlib import Path
@@ -47,7 +46,8 @@ def preflight(data: Path) -> None:
         "ever_given_geographic_dynamics.csv", "ever_given_global_region_series.csv",
         "ever_given_weekly_port_recovery.csv", "markov_validation_summary.csv",
         "markov_pairwise_kl.csv")]
-    required += [data / "modules/operations/data/figure24_global_wait_profiles.csv"]
+    required += [data / "modules/operations/data/figure24_global_wait_profiles.csv",
+                 data / "modules/operations/data/port_wait_profiles.csv.gz"]
     missing = [str(path.relative_to(ROOT)) for path in required if not path.is_file()]
     if missing:
         raise FileNotFoundError("Missing bundled plotting inputs:\n  " + "\n  ".join(missing))
@@ -103,18 +103,11 @@ def stage_validation(root: Path, family: str, data: Path) -> Path:
     return dest / "plot.py"
 
 
-def run_malacca_figure(root: Path, data: Path, output: Path, env: dict[str, str]) -> None:
-    op = root / "modules/operations"
-    copy_code(SOURCES / "other/modules/operations", op)
-    link_data(op / "data", data / "modules/operations/data")
-    spec = importlib.util.spec_from_file_location("bundled_operations_plot", op / "plot.py")
-    if spec is None or spec.loader is None:
-        raise RuntimeError("Cannot load the bundled operations renderer")
-    module = importlib.util.module_from_spec(spec)
-    sys.modules[spec.name] = module
-    spec.loader.exec_module(module)
-    module.render_malacca_30d_saved(op / "data/figure24_global_wait_profiles.csv",
-                                    output / "si/queues")
+def run_queue_figures(root: Path, data: Path, output: Path, env: dict[str, str]) -> None:
+    operations = root / "modules/operations"
+    copy_code(SOURCES / "other/modules/operations", operations)
+    link_data(operations / "data", data / "modules/operations/data")
+    run(operations / "plot.py", output, env)
 
 
 def main() -> None:
@@ -166,7 +159,7 @@ def main() -> None:
         other_root = work / "other_overlay"
         validation = stage_validation(other_root, "other", data)
         run(validation, roots["other"], env)
-        run_malacca_figure(other_root, data, roots["other"], env)
+        run_queue_figures(other_root, data, roots["other"], env)
 
         copied = work / "panels"
         copied.mkdir()
@@ -179,7 +172,6 @@ def main() -> None:
         subprocess.run([sys.executable, str(ROOT / "assemble.py"),
                         "--panels", str(copied), "--output", str(output)], check=True,
                        env=env)
-    print(f"Wrote 24 numbered PDFs under {output}")
 
 
 if __name__ == "__main__":

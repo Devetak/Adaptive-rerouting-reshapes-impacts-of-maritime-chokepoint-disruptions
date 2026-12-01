@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 from __future__ import annotations
-MODULE_DESCRIPTION = 'Assemble the saved vector panels into the 24 numbered figure PDFs.'
+MODULE_DESCRIPTION = 'Assemble the vector panels into main and supplementary figures.'
 
 import argparse
 import json
@@ -18,12 +18,13 @@ ROOT = Path(__file__).resolve().parent
 def main() -> None:
     parser = argparse.ArgumentParser(description=MODULE_DESCRIPTION)
     parser.add_argument("--panels", required=True, type=Path, help="root containing figures/ and si/")
-    parser.add_argument("--output", required=True, type=Path, help="destination for Figure_01.pdf through Figure_24.pdf")
+    parser.add_argument("--output", required=True, type=Path, help="directory for the numbered figure PDFs")
     args = parser.parse_args()
     panels = args.panels.resolve()
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     layouts = json.loads((ROOT / "figure_layouts.json").read_text())
+    main_count = sum(item["source"] == "main.tex" for item in layouts)
     temp = tempfile.TemporaryDirectory(prefix="tides-assemble-", dir=output)
     work = Path(temp.name)
     for folder in ("figures", "si"):
@@ -32,9 +33,10 @@ def main() -> None:
     preamble = r"""\documentclass{article}
 \usepackage{a4wide}
 \usepackage{graphicx}
+\usepackage[percent]{overpic}
 \usepackage{subcaption}
-\captionsetup[subfigure]{font=footnotesize,labelfont=bf,justification=centering,singlelinecheck=false,skip=4pt}
-\renewcommand{\thesubfigure}{\Alph{subfigure}}
+\captionsetup{labelsep=period}
+\renewcommand{\thesubfigure}{\alph{subfigure}}
 \usepackage[active,tightpage]{preview}
 \setlength\PreviewBorder{54bp}
 \pdfminorversion=7
@@ -46,8 +48,10 @@ def main() -> None:
 
         body = re.sub(r"\\label\{[^}]*\}", "", body)
         bodies += [r"\begin{preview}", r"\begin{minipage}{\textwidth}",
-                   r"\captionsetup{type=figure}", r"\setcounter{subfigure}{0}",
-                   body, r"\end{minipage}", r"\end{preview}"]
+                   r"\captionsetup{type=figure}", r"\setcounter{subfigure}{0}"]
+        if item["source"] == "main.tex":
+            bodies.append(r"\captionsetup[subfigure]{font=footnotesize,labelfont=bf,justification=centering,singlelinecheck=false,skip=4pt}")
+        bodies += [body, r"\par", r"\end{minipage}", r"\end{preview}"]
     tex = work / "assembled.tex"
     tex.write_text(preamble + "\n".join(bodies) + "\n\\end{document}\n")
     args_pdflatex = ["pdflatex", "-interaction=nonstopmode", "-halt-on-error",
@@ -69,7 +73,8 @@ def main() -> None:
             with fitz.open() as one:
                 target = one.new_page(width=clip.width, height=clip.height)
                 target.show_pdf_page(target.rect, doc, index, clip=clip, keep_proportion=False)
-                one.set_metadata({"title": f"Figure {index + 1}"})
+                title = f"Figure {index + 1}" if index < main_count else f"Supplementary Figure {index + 1 - main_count}"
+                one.set_metadata({"title": title})
                 one.save(output / f"Figure_{index + 1:02d}.pdf", garbage=4, deflate=True)
     temp.cleanup()
     print(f"Assembled {len(layouts)} individually numbered vector PDFs in {output}")
