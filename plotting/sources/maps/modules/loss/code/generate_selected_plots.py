@@ -233,8 +233,14 @@ def style_heatmap_axes(fig, ax, image, values: np.ndarray, groups: list[str], *,
     colorbar.outline.set_linewidth(0.8)
     ax.set_xticks(np.arange(len(REGION_ORDER)))
     ax.set_yticks(np.arange(len(groups)))
+    heatmap_labels = {
+        **REGION_LABELS,
+        "AMERICAS_ATLANTIC": "Americas",
+        "EUROPE_MEDITERRANEAN": "Europe",
+        "AFRICA_RED_SEA": "Africa",
+    }
     ax.set_xticklabels(
-        [wrap_label(REGION_LABELS[region]) for region in REGION_ORDER],
+        [wrap_label(heatmap_labels[region]) for region in REGION_ORDER],
         rotation=34,
         ha="right",
         rotation_mode="anchor",

@@ -385,7 +385,7 @@ inline bool is_end_known_at_query(const ShockWindow& window, double query_time) 
 
 inline const ShockWindow* find_window_for_arrival(
     const std::unordered_map<std::string, std::vector<ShockWindow>>& windows_by_edge, const std::string& edge_name,
-    double arrival_time) {
+    double query_time, double arrival_time) {
     auto it = windows_by_edge.find(edge_name);
     if (it == windows_by_edge.end()) {
         return nullptr;
@@ -396,9 +396,15 @@ inline const ShockWindow* find_window_for_arrival(
     }
     auto upper = std::upper_bound(windows.begin(), windows.end(), arrival_time,
                                   [](double value, const ShockWindow& window) { return value < window.start; });
+    // A warning-only closure has no known end until the passage reopens.
+    for (auto window = windows.begin(); window != upper; ++window) {
+        if (window->predictability == ShockPredictability::PredictableBeginning && query_time < window->end) {
+            return &*window;
+        }
+    }
     if (upper != windows.begin()) {
         const ShockWindow& candidate = *(upper - 1);
-        if (arrival_time >= candidate.start && arrival_time <= candidate.end) {
+        if (candidate.predictability != ShockPredictability::PredictableBeginning && arrival_time <= candidate.end) {
             return &candidate;
         }
     }
@@ -525,7 +531,7 @@ double GraphNetwork::getPassQueuingTime(const EdgeData& edge, double query_time,
         arrival_time = query_time;
     }
     const bool is_opt_in_chokepoint = isShockChokepointEdge(edge.name);
-    const ShockWindow* window = find_window_for_arrival(closure_windows_by_edge_, edge.name, arrival_time);
+    const ShockWindow* window = find_window_for_arrival(closure_windows_by_edge_, edge.name, query_time, arrival_time);
 
     if (window && is_closure_known_at_query(*window, query_time)) {
         if (is_end_known_at_query(*window, query_time)) {
@@ -536,7 +542,8 @@ double GraphNetwork::getPassQueuingTime(const EdgeData& edge, double query_time,
     }
 
     if (edge.max_passing_at_once == 0) {
-        const ShockWindow* active_at_query = find_window_for_arrival(closure_windows_by_edge_, edge.name, query_time);
+        const ShockWindow* active_at_query =
+            find_window_for_arrival(closure_windows_by_edge_, edge.name, query_time, query_time);
         if (active_at_query && is_closure_known_at_query(*active_at_query, query_time) &&
             is_end_known_at_query(*active_at_query, query_time)) {
             double wait = active_at_query->end - arrival_time;

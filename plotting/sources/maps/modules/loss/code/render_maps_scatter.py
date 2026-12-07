@@ -287,10 +287,8 @@ def render_scatter(counts, style_path):
                             'plot_df = gdf[(gdf[x_col] > 0) & ((gdf[y_col] > 0) if loglog else (gdf["static_upper"] > 0))].copy()')
     insertion = """    if not loglog:
         ax.vlines(plot_df[x_plot_col], plot_df[y_plot_col], plot_df["static_upper"].clip(upper=100.0), color="#555555", alpha=0.32, lw=0.55, zorder=2)
-        ax.plot([], [], color="#555555", lw=1, label="Static exposure bound")
 """
     source = source.replace('    if loglog:\n        ax.set_xscale', insertion + '    if loglog:\n        ax.set_xscale', 1)
-    source = source.replace('loc="upper left",', 'loc="upper center", bbox_to_anchor=(0.47, 1.0),')
     exec(compile(source, str(MAP_SOURCE / 'malacca_disruption_figures.py'), 'exec'), maps.__dict__)
     maps.plot_all_arrival_scatter(scatter, scatter_out, 220, 'PANAMA')
     maps.plot_all_arrival_scatter(scatter, scatter_out, 220, 'PANAMA', loglog=True)

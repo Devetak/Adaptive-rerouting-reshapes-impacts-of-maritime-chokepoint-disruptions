@@ -36,9 +36,11 @@ def main() -> None:
 \usepackage[percent]{overpic}
 \usepackage{subcaption}
 \captionsetup{labelsep=period}
+\newcommand{\figurelabel}[1]{\vphantom{#1}\smash{\scalebox{1.285}{#1}}}
+\DeclareCaptionFormat{largerpanel}{\figurelabel{#1#2#3}}
 \renewcommand{\thesubfigure}{\alph{subfigure}}
 \usepackage[active,tightpage]{preview}
-\setlength\PreviewBorder{54bp}
+\setlength\PreviewBorder{90pt}
 \pdfminorversion=7
 \begin{document}
 """
@@ -51,6 +53,8 @@ def main() -> None:
                    r"\captionsetup{type=figure}", r"\setcounter{subfigure}{0}"]
         if item["source"] == "main.tex":
             bodies.append(r"\captionsetup[subfigure]{font=footnotesize,labelfont=bf,justification=centering,singlelinecheck=false,skip=4pt}")
+        if number > 1:
+            bodies.append(r"\captionsetup[subfigure]{format=largerpanel}")
         bodies += [body, r"\par", r"\end{minipage}", r"\end{preview}"]
     tex = work / "assembled.tex"
     tex.write_text(preamble + "\n".join(bodies) + "\n\\end{document}\n")
@@ -62,8 +66,8 @@ def main() -> None:
         if doc.page_count != len(layouts):
             raise RuntimeError(f"Expected {len(layouts)} assembled pages; found {doc.page_count}")
         for index, page in enumerate(doc):
-            pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), colorspace=fitz.csGRAY)
-            gray = Image.frombytes("L", (pix.width, pix.height), pix.samples)
+            pix = page.get_pixmap(matrix=fitz.Matrix(2, 2), colorspace=fitz.csRGB)
+            gray = Image.frombytes("RGB", (pix.width, pix.height), pix.samples).convert("L")
             bbox = gray.point(lambda value: 255 if value < 248 else 0).getbbox()
             if bbox is None:
                 raise RuntimeError(f"Empty assembled figure {index + 1}")
@@ -71,7 +75,9 @@ def main() -> None:
             if not page.rect.contains(clip):
                 raise RuntimeError(f"Figure {index + 1} touches assembly bounds")
             with fitz.open() as one:
-                target = one.new_page(width=clip.width, height=clip.height)
+                # Uniformly scale wide or tall artwork to the submission page limits.
+                scale = min(1.0, (179 * 72 / 25.4) / clip.width, (260 * 72 / 25.4) / clip.height)
+                target = one.new_page(width=clip.width * scale, height=clip.height * scale)
                 target.show_pdf_page(target.rect, doc, index, clip=clip, keep_proportion=False)
                 title = f"Figure {index + 1}" if index < main_count else f"Supplementary Figure {index + 1 - main_count}"
                 one.set_metadata({"title": title})

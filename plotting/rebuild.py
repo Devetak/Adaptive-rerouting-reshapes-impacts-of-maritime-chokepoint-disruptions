@@ -120,6 +120,7 @@ def main() -> None:
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
     env = os.environ.copy()
+    env["PYTHONDONTWRITEBYTECODE"] = "1"
     for name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
         env.setdefault(name, "1")
     with tempfile.TemporaryDirectory(prefix="tides-plot-rebuild-") as temp_name:
@@ -169,6 +170,12 @@ def main() -> None:
         (copied / "figures/figure_1").mkdir(parents=True, exist_ok=True)
         shutil.copy2(ROOT / "assets/globe.pdf", copied / "figures/figure_1/globe.pdf")
         shutil.copy2(ROOT / "assets/markov.pdf", copied / "figures/figure_1/markov.pdf")
+        subprocess.run([sys.executable, str(ROOT / "information_figures.py"),
+                        str(data / "modules/loss/data"), str(copied)], check=True, env=env)
+        print_panels = work / "print_panels"
+        subprocess.run([sys.executable, str(ROOT / "print_labels.py"),
+                        str(copied), str(print_panels)], check=True, env=env)
+        shutil.copytree(print_panels, copied, dirs_exist_ok=True)
         subprocess.run([sys.executable, str(ROOT / "assemble.py"),
                         "--panels", str(copied), "--output", str(output)], check=True,
                        env=env)

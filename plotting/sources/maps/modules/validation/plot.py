@@ -48,7 +48,7 @@ def render_eg_map(out: Path):
     m0=project(axes[0])
     cmap=LinearSegmentedColormap.from_list("calls",["#e08214","#fdb863","#fff8ed","#92c5de","#2166ac"]);norm=Normalize(-1,1);halo=[pe.withStroke(linewidth=1.7,foreground=(.99,.98,.94,.82))];sea_halo=[pe.withStroke(linewidth=1,foreground=(.90,.95,.98,.8))]
     country=[("EGYPT",29.2,26.4),("TÜRKIYE",36,39.2),("SAUDI ARABIA",45.4,23.3),("IRAN",55,33.4),("SUDAN",29.9,15.9),("OMAN",55.9,20.4)];seas=[("Mediterranean\nSea",28.2,34,0),("Red Sea",37.4,20.6,-62),("Persian\nGulf",51.4,27.2,-16),("Arabian Sea",60.5,14.5,0)]
-    for i,(ax,change,label) in enumerate(zip(axes,[obs,sim],["PortWatch","Our Model"])):
+    for i,(ax,change,label) in enumerate(zip(axes,[obs,sim],["Observed arrivals","Our Model"])):
         m=m0 if i==0 else project(ax);m.drawmapboundary(fill_color="#e7f0f3",color="#a0aead",linewidth=.35,zorder=-2);m.fillcontinents(color="#e9e5d9",lake_color="#e7f0f3",zorder=0);m.drawcountries(color="#82877a",linewidth=.35,zorder=1);m.drawcoastlines(color="#788985",linewidth=.3,zorder=1)
         for name,lo,la in country:ax.text(*m(lo,la),name,ha="center",va="center",fontsize=6.5,color="#55574d",zorder=2,path_effects=halo,fontstretch="semi-expanded")
         for name,lo,la,rot in seas:ax.text(*m(lo,la),name,ha="center",va="center",rotation=rot,fontsize=7,fontfamily="DejaVu Serif",style="italic",color="#365b72",linespacing=.98,path_effects=sea_halo,zorder=2)

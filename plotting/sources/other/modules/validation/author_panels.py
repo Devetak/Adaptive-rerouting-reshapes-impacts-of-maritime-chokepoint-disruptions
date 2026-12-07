@@ -35,8 +35,8 @@ HATCH_EDGE = "#414141"
 HATCHES = {"Pooled": "", "GeneralCargo": "", "Container": "//", "RoRo": "..",
            "DryBulk": "xx", "Tanker": "\\"}
 SCENARIOS = [
-    ("through2023_to_2024", "2024 forward"),
-    ("cv_through2023", "Cross-validation"),
+    ("through2023_to_2024", "2024 forward validation"),
+    ("cv_through2023", "20-fold cross-validation"),
 ]
 PANELS = [
     {
@@ -48,7 +48,7 @@ PANELS = [
         "types": ["Pooled", *TYPES],
         "orders": [1, 2, 3],
         "order_labels": ["0 to 1", "1 to 2", "2 to 3"],
-        "ylabel": "Paired log-likelihood gain (nats/transition)",
+        "ylabel": "Log-likelihood gain (nats/call)",
     },
     {
         "key": "markov_order_all_ports",
@@ -59,7 +59,7 @@ PANELS = [
         "types": ["Pooled", *TYPES],
         "orders": [1, 2, 3],
         "order_labels": ["0 to 1", "1 to 2", "2 to 3"],
-        "ylabel": "Paired log-likelihood gain (nats/transition)",
+        "ylabel": "Log-likelihood gain (nats/call)",
     },
     {
         "key": "markov_perplexity",
@@ -81,7 +81,7 @@ PANELS = [
         "types": TYPES,
         "orders": [0, 1, 2, 3],
         "order_labels": ["0", "1", "2", "3"],
-        "ylabel": "Type-specific log-likelihood gain (nats/transition)",
+        "ylabel": "Type-specific gain (nats/call)",
     },
 ]
 
@@ -89,6 +89,7 @@ PANELS = [
 def select(data: pd.DataFrame, panel: dict, scenario: str) -> pd.DataFrame:
     subset = data[
         (data["mapping"] == "five")
+        & (data["loops"] == "with_loops")
         & (data["scenario"] == scenario)
         & (data["scope"] == panel["scope"])
         & (data["type"].isin(panel["types"]))
@@ -125,24 +126,22 @@ def draw_axis(ax: plt.Axes, data: pd.DataFrame, panel: dict, title: str,
         low = rows["ci_low"].to_numpy(dtype=float)
         high = rows["ci_high"].to_numpy(dtype=float)
         ax.bar(x, estimates, width=width * 0.92, color=COLORS[name], hatch=HATCHES[name],
-               edgecolor=HATCH_EDGE, linewidth=0.45, zorder=2)
-
-
-        ax.vlines(x, low, high, color="#202020", linewidth=0.85, zorder=4)
-        ax.hlines(low, x - cap, x + cap, color="#202020", linewidth=0.85, zorder=4)
-        ax.hlines(high, x - cap, x + cap, color="#202020", linewidth=0.85, zorder=4)
+               edgecolor=HATCH_EDGE, linewidth=0.55, zorder=2)
+        ax.vlines(x, low, high, color="#202020", linewidth=1.0, zorder=4)
+        ax.hlines(low, x - cap, x + cap, color="#202020", linewidth=1.0, zorder=4)
+        ax.hlines(high, x - cap, x + cap, color="#202020", linewidth=1.0, zorder=4)
     if show_title:
-        ax.set_title(title, fontsize=10 if compact else 11, pad=5)
+        ax.set_title(title, fontsize=13, pad=7)
     ax.set_xticks(centers, panel["order_labels"])
     ax.set_xlabel("History-order comparison" if panel["metric"] == "order_gain" else "Markov order",
-                  fontsize=9 if compact else 10)
-    ax.grid(axis="y", color="#d9d9d9", linewidth=0.6, alpha=0.7)
+                  fontsize=11.5)
+    ax.grid(axis="y", color="#d9d9d9", linewidth=0.65, alpha=0.7)
     ax.set_axisbelow(True)
     ax.spines[["top", "right"]].set_visible(False)
     ax.spines[["left", "bottom"]].set_color("#888888")
-    ax.tick_params(axis="both", labelsize=8 if compact else 9, length=3, color="#777777")
+    ax.tick_params(axis="both", labelsize=11, length=3.5, color="#777777")
     if panel["metric"] != "perplexity":
-        ax.axhline(0, color="#555555", linewidth=0.8, zorder=1)
+        ax.axhline(0, color="#555555", linewidth=0.9, zorder=1)
 
 
 def panel_rows(data: pd.DataFrame, panel: dict) -> pd.DataFrame:
@@ -177,20 +176,25 @@ def draw_component(fig: plt.Figure, axes, data: pd.DataFrame, panel: dict,
 
 
 def save_upload_component(data: pd.DataFrame, panel: dict, upload: Path) -> None:
-    fig, axes = plt.subplots(1, 2, figsize=(11.6, 4.7), sharey=True)
-    draw_component(fig, axes, data[data["loops"] == "with_loops"], panel,
-                   show_titles=False)
-    handles = legend_handles(panel["types"])
-    fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.035),
-               ncol=len(handles), frameon=False, fontsize=8.5,
-               columnspacing=1.35, handlelength=1.15)
-    fig.subplots_adjust(left=0.10, right=0.99, top=0.97, bottom=0.27, wspace=0.08)
-    fig.savefig(upload / f"{panel['key']}.pdf", dpi=240)
+    fig, axes = plt.subplots(1, 2, figsize=(6.45, 2.4), sharey=True)
+    selected = {scenario: select(data, panel, scenario) for scenario, _ in SCENARIOS}
+    for ax, (scenario, title) in zip(axes, SCENARIOS):
+        draw_axis(ax, selected[scenario], panel, title)
+    axes[0].set_ylabel(panel["ylabel"], fontsize=10.5)
+    low = float(min(0.0, min(values.ci_low.min() for values in selected.values())))
+    high = float(max(0.0, max(values.ci_high.max() for values in selected.values())))
+    padding = 0.07 * (high - low)
+    axes[0].set_ylim(0 if panel["metric"] == "perplexity" else low - padding,
+                     high + padding)
+    axes[1].set_ylabel("")
+    axes[1].tick_params(axis="y", labelleft=False)
+    fig.subplots_adjust(left=0.15, right=0.99, top=0.82, bottom=0.23, wspace=0.08)
+    fig.savefig(upload / f"{panel['key']}.pdf", facecolor="white")
     plt.close(fig)
 
 
 def legend_handles(categories: list[str]):
-    return [Patch(facecolor=COLORS[name], edgecolor=HATCH_EDGE, linewidth=0.45,
+    return [Patch(facecolor=COLORS[name], edgecolor=HATCH_EDGE, linewidth=0.55,
                   hatch=HATCHES[name], label=LABELS[name])
             for name in categories]
 
@@ -228,10 +232,18 @@ def render_markov(out: Path):
     directory = out / "si/markov_validation"
     directory.mkdir(parents=True, exist_ok=True)
     plt.rcdefaults()
-    plt.rcParams.update({"pdf.fonttype":42,"ps.fonttype":42,"hatch.linewidth":0.55})
+    plt.rcParams.update({"pdf.fonttype":42,"ps.fonttype":42,"hatch.linewidth":0.65})
     data = pd.read_csv(DATA / "markov_validation_summary.csv")
     for panel in PANELS:
         save_upload_component(data, panel, directory)
+    panel = PANELS[0]
+    fig = plt.figure(figsize=(6.45, 0.42))
+    handles = legend_handles(panel["types"])
+    fig.legend(handles=handles, loc="center", ncol=len(handles), frameon=False,
+               fontsize=10.5, columnspacing=1.1, handlelength=1.2, handletextpad=0.5)
+    fig.savefig(directory / "markov_type_legend.pdf", facecolor="white",
+                bbox_inches="tight", pad_inches=0.03)
+    plt.close(fig)
     data = pd.read_csv(DATA / "markov_pairwise_kl.csv")
     required = {"scope", "k", "model_x", "model_y", "kl_nats"}
     if required - set(data.columns):
@@ -311,7 +323,7 @@ def render_recovery(out: Path):
         ax.tick_params(labelsize=8)
     axes[0].set_ylabel('Weekly calls vs. fitted expectation (%)',fontsize=9)
     fig.supxlabel('Date in 2021',fontsize=9,y=.16)
-    handles=[Line2D([],[],color=BLACK,lw=1.6,marker='o',ms=3,label='PortWatch'),
+    handles=[Line2D([],[],color=BLACK,lw=1.6,marker='o',ms=3,label='Observed arrivals'),
              Line2D([],[],color=BLUE,lw=1.7,label='Model with shock'),
              Line2D([],[],color='#B76517',lw=1.25,ls=(0,(3,2)),label='Model without shock'),
              plt.Rectangle((0,0),1,1,facecolor='#EAEAEA',label='Ever Given incident')]

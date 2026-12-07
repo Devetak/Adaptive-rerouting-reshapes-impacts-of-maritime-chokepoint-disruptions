@@ -88,7 +88,7 @@ def render_waiting(out: Path):
     fig,axis=plt.subplots(figsize=(8.6,7.0));high=max(d.mean_wait_days.max(),d.median_wait_days.max())*1.05;size=lambda rate:5+15*np.power(rate,.6)
     for typ in order:
         g=d[d.vessel_type==typ];axis.scatter(g.median_wait_days,g.mean_wait_days,s=size(g.arrivals_per_day.to_numpy()),alpha=.68,color=colors[typ],marker=TYPE_MARKER[typ],edgecolor="white",linewidth=.3,label=labels[typ],rasterized=False)
-    axis.plot([0,high],[0,high],"--",color="#555555",linewidth=1,zorder=0);axis.set_xlim(0,high);axis.set_ylim(0,high);axis.set_aspect("equal",adjustable="box");axis.set_xlabel("Median waiting time (days)",fontsize=14);axis.set_ylabel("Mean waiting time (days)",fontsize=14);axis.tick_params(axis="both",which="major",labelsize=11);axis.grid(True,linestyle=":",linewidth=.55,alpha=.55)
+    axis.plot([0,high],[0,high],"--",color="#555555",linewidth=1,zorder=0);axis.set_xlim(0,high);axis.set_ylim(0,high);axis.set_aspect("equal",adjustable="box");axis.set_xlabel("Median idle gap (days)",fontsize=14);axis.set_ylabel("Mean idle gap (days)",fontsize=14);axis.tick_params(axis="both",which="major",labelsize=11);axis.grid(True,linestyle=":",linewidth=.55,alpha=.55)
     selected = []
     keys = set()
     highlights=((d.nlargest(2,"median_wait_days"),((-9,-15),(9,8))),(d[d.vessel_type=="Container"].nlargest(2,"mean_wait_days"),((8,13),(9,-14))))
@@ -136,7 +136,7 @@ def basemap(ax, extent):
 def render_region_series(out: Path):
 
     d=pd.read_csv(DATA/"ever_given_global_region_series.csv"); t=np.sort(d.day_offset.unique()); dates=pd.to_datetime(d.drop_duplicates("day_offset").set_index("day_offset").loc[t].date); pre=(t>=-60)&(t<0); short=(t>=-56)&(t<=30)
-    regions=[("Americas","Americas Atlantic","#0072B2", "-"),("Europe","Europe and Mediterranean","#D55E00", "-"),("Africa","Africa and Red Sea","#56B4E9", (0,(4,1.5))),("West Central and South Asia","West, Central, and South Asia","#E69F00", (0,(4,1.5))),("East and Southeast Asia","East and Southeast Asia","#193956", (0,(1.5,1.2))),("Oceania and Pacific","Oceania and Pacific","#B76517", (0,(1.5,1.2)))]
+    regions=[("Americas","Americas","#0072B2", "-"),("Europe","Europe","#D55E00", "-"),("Africa","Africa","#56B4E9", (0,(4,1.5))),("West Central and South Asia","West, Central, and South Asia","#E69F00", (0,(4,1.5))),("East and Southeast Asia","East and Southeast Asia","#193956", (0,(1.5,1.2))),("Oceania and Pacific","Oceania and Pacific","#B76517", (0,(1.5,1.2)))]
     shade="#e4e5e2";occasion="#746149";ink="#253035";muted="#516066"
     plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"pdf.fonttype":42,"axes.labelcolor":ink,"xtick.color":muted,"ytick.color":muted,"text.color":ink,"axes.spines.top":False,"axes.spines.right":False,"axes.spines.left":False})
     fig=plt.figure(figsize=(8,4.95));left,right,width=.08,.98,.422;top,gap,height=.745,.308,.206
@@ -154,7 +154,7 @@ def render_region_series(out: Path):
         for date,labeltext in announcements:
             ix=int(np.flatnonzero(dates==pd.Timestamp(date))[0]);val=smooth[ix];lo,hi=ax.get_ylim();end=(val-lo)/(hi-lo)+.045;ty=.94
             ax.plot([t[ix],t[ix]],[min(end,ty-.075),ty-.07],transform=ax.get_xaxis_transform(),color=occasion,ls=(0,(1.4,2)),lw=.6,zorder=4);ax.text(t[ix],ty,labeltext,transform=ax.get_xaxis_transform(),color=occasion,fontsize=7.1,ha="center",va="top",zorder=5,bbox={"facecolor":"white","edgecolor":"none","alpha":.9,"pad":.3})
-    fig.text(.013,.50,"Calls (pre-event mean = 100)",rotation=90,ha="center",va="center",fontsize=7.8);fig.legend(handles=[Line2D([],[],color="#355d70",lw=1.5,label="PortWatch"),Patch(fc=shade,label="Ever Given Incident")],loc="lower center",bbox_to_anchor=(.50,.013),ncol=2,frameon=False,fontsize=8,handlelength=1.6,handletextpad=.45,columnspacing=1.6)
+    fig.text(.013,.50,"Calls (pre-event mean = 100)",rotation=90,ha="center",va="center",fontsize=7.8);fig.legend(handles=[Line2D([],[],color="#355d70",lw=1.5,label="Observed arrivals"),Patch(fc=shade,label="Ever Given Incident")],loc="lower center",bbox_to_anchor=(.50,.013),ncol=2,frameon=False,fontsize=8,handlelength=1.6,handletextpad=1.8,columnspacing=3.0)
     save(fig,out/"si/figure_validation/04_port_calls.pdf")
 
 
@@ -183,7 +183,7 @@ def render_ever_given(out: Path):
             else:
                 lo=float(row.mean_ci95_low.iloc[0]);hi=float(row.mean_ci95_high.iloc[0]);right.errorbar(x,yp,xerr=[[x-lo],[hi-x]],color=color,marker=marker,markersize=4.5,ls="none",capsize=2,elinewidth=.85,capthick=.85,zorder=3)
     right.set_ylim(-.5,2.5);right.spines["left"].set_visible(False);right.axvline(0,color=".52",lw=.65,zorder=1);right.set_xlim(-16.3,4.5);right.set_xticks([-15,-10,-5,0]);right.set_xlabel("23–29 March vs. expected (%)",labelpad=4);right.tick_params(axis="y",length=0,pad=5);right.tick_params(axis="x",length=3,width=.7)
-    handles=[Line2D([],[],color=BLACK,lw=1.6,marker="o",ms=2.7,label="PortWatch"),Line2D([],[],color=BLUE,lw=1.7,marker="s",ms=2.7,label="Model with shock"),Line2D([],[],color=ORANGE,lw=1.35,ls=(0,(3,2)),marker="^",ms=2.8,label="Model without shock"),Patch(facecolor="#EAEAEA",label="Ever Given incident")]
+    handles=[Line2D([],[],color=BLACK,lw=1.6,marker="o",ms=2.7,label="Observed arrivals"),Line2D([],[],color=BLUE,lw=1.7,marker="s",ms=2.7,label="Model with shock"),Line2D([],[],color=ORANGE,lw=1.35,ls=(0,(3,2)),marker="^",ms=2.8,label="Model without shock"),Patch(facecolor="#EAEAEA",label="Ever Given incident")]
     fig.legend(handles=handles,ncol=4,loc="lower center",bbox_to_anchor=(.50,.035),frameon=False,fontsize=7.25,handlelength=1.55,columnspacing=1.05,handletextpad=.45)
     save(fig,out/"si/figure_validation/01_regional_response.pdf",tight=True)
     render_region_series(out)

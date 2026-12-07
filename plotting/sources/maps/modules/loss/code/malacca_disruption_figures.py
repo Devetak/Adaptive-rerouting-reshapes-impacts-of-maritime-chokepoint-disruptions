@@ -1302,8 +1302,8 @@ def plot_all_arrival_scatter(
     fig, ax = plt.subplots(figsize=fig_size(9.4, 6.4))
     static_larger = plot_df[y_col] >= plot_df[x_col]
     groups = [
-        (static_larger, "More static missed ships", "#2166ac", "#174a7e"),
-        (~static_larger, "More dynamic missed ships", "#e08214", "#a85e0a"),
+        (static_larger, "Higher loss in benchmark", "#2166ac", "#174a7e"),
+        (~static_larger, "Higher loss in simulation", "#e08214", "#a85e0a"),
     ]
     for mask, label, face, edge in groups:
         if not mask.any():
@@ -1337,7 +1337,7 @@ def plot_all_arrival_scatter(
             ax.set_ylim(0.0, y_hi)
         ax.margins(x=0, y=0)
         ax.yaxis.set_major_formatter(FuncFormatter(lambda value, pos: "" if math.isclose(value, 0.0) else f"{value:g}"))
-    add_visible_parity_line(ax)
+    add_visible_parity_line(ax, label="Equal losses")
 
     selected_indices = selected_scatter_point_indices(plot_df, x_col, y_col, scenario)
     if panama_linear:
@@ -1377,8 +1377,8 @@ def plot_all_arrival_scatter(
             zorder=5,
         )
 
-    ax.set_xlabel("Dynamic missed arrivals (ships)", fontsize=fs_scatter_axis(10))
-    ax.set_ylabel("Static missed arrivals (ships)", fontsize=fs_scatter_axis(10))
+    ax.set_xlabel("Dynamic missed port calls", fontsize=fs_scatter_axis(10))
+    ax.set_ylabel("Static missed port calls", fontsize=fs_scatter_axis(10))
     ax.grid(True, alpha=0.25)
     if not loglog:
         panama_inset = scenario_key == "PANAMA"
@@ -1392,16 +1392,13 @@ def plot_all_arrival_scatter(
             min_log=1e-1 if panama_inset else None,
             title="log-log",
         )
-    ax.legend(
-        loc="upper left",
-        frameon=True,
-        facecolor="white",
-        edgecolor="#c7c7c7",
-        fontsize=fs_scatter_legend(8),
-        borderpad=0.6,
-        handletextpad=0.5,
-    )
     fig.tight_layout()
+    ax.legend(
+        loc="upper center", bbox_to_anchor=(0.5, -0.15),
+        ncol=3, frameon=False, fontsize=25, markerscale=2.3,
+        handlelength=1.5, handletextpad=0.5, columnspacing=1.2,
+        borderaxespad=0, labelspacing=0.35,
+    )
     stem = "dynamic_vs_static_arrivals_all_loglog" if loglog else "dynamic_vs_static_arrivals_all"
     for suffix in ("png", "pdf"):
         fig.savefig(out_dir / f"{stem}.{suffix}", dpi=dpi if suffix == "png" else None, bbox_inches="tight")

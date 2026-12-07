@@ -147,6 +147,10 @@
     "family": "other",
     "source": "si/markov_validation/markov_type_specific_gain.pdf"
   },
+  "si/markov_validation/markov_type_legend.pdf": {
+    "family": "other",
+    "source": "si/markov_validation/markov_type_legend.pdf"
+  },
   "si/queues/all_vessels_waiting_time_3x3.pdf": {
     "family": "other",
     "source": "si/queues/all_vessels_waiting_time_3x3.pdf"
