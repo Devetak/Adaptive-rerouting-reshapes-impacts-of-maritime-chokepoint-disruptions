@@ -44,13 +44,9 @@ Install pdfLaTeX with the `a4wide`, `graphicx`, `overpic`, `subcaption` and `pre
 
 ```sh
 python -m pip install -r plotting/requirements.txt
-python plotting/rebuild.py --output rebuilt_figures
+python plotting/rebuild.py --output figures
 ```
 
-This command renders 27 figure PDFs from the bundled data in `rebuilt_figures/`. The [submission PDFs](figures/) preserve the final manuscript lettering and spacing. In both folders, files `Figure_01.pdf`–`Figure_05.pdf` are main Figures 1–5. Files `Figure_06.pdf`–`Figure_27.pdf` are Supplementary Figures 1–22, in manuscript order.
+This command reproduces all 27 figures in *Adaptive rerouting reshapes impacts of maritime chokepoint disruptions*. In `figures/`, files `Figure_01.pdf`–`Figure_05.pdf` are main Figures 1–5. Files `Figure_06.pdf`–`Figure_27.pdf` are Supplementary Figures 1–22, in manuscript order.
 
 Supplementary Figures 20–22 (`Figure_25.pdf`–`Figure_27.pdf`) show mean waiting time before port service at Singapore, Rotterdam and Houston during and after the 30-day Malacca, Suez and Panama closures. The scripts read the saved waiting times in hours from `plotting/data/modules/operations/data/port_wait_profiles.csv.gz`.
-
-Figure 4 and Supplementary Figures 15–17 use the corrected warning-only simulations. Ships know the closure start and plan for an indefinite closure until they observe reopening. The standard-speed runs cover 13 closure durations with 50 seeds each. The 20% higher-speed runs use the same 50 seeds for closures of 2, 10 and 30 days.
-
-The inputs for Supplementary Tables 7 and 10 are in `plotting/data/modules/loss/data/`. For the global 50-day information comparison in Table 7, use `peak_seed_summary.csv` (`plot_region=Total`, peak shortfall as a fraction) and `aggregate_loss.csv` (`region=World`, net loss in shipping-days). For Table 10, select `scenario=suez_panama_malacca`, `region=World` and `ship_class=Total` in `aggregate_loss.csv` and subtract the standard-speed loss from the higher-speed loss for each regime and duration. The corrected warning-only rows in this file have `knowledge=predictable-beginning` and `dataset=warning_only_v12`.
